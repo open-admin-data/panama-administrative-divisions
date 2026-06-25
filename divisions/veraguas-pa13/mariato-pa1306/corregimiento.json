@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PA130601",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Arenas",
+      "en": "Arenas",
+      "slug": "arenas-pa130601"
+    },
+    "code": {
+      "id": "PA130601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1306",
+      "level": 2,
+      "name": {
+        "local": "Mariato",
+        "en": "Mariato",
+        "slug": "mariato-pa1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1306",
+        "level": 2,
+        "name": {
+          "local": "Mariato",
+          "en": "Mariato",
+          "slug": "mariato-pa1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.313",
+      "lon": "-80.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130602",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano de Catival",
+      "en": "Llano de Catival",
+      "slug": "llano-de-catival-pa130602"
+    },
+    "code": {
+      "id": "PA130602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1306",
+      "level": 2,
+      "name": {
+        "local": "Mariato",
+        "en": "Mariato",
+        "slug": "mariato-pa1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1306",
+        "level": 2,
+        "name": {
+          "local": "Mariato",
+          "en": "Mariato",
+          "slug": "mariato-pa1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.586",
+      "lon": "-80.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130603",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Quebro",
+      "en": "Quebro",
+      "slug": "quebro-pa130603"
+    },
+    "code": {
+      "id": "PA130603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1306",
+      "level": 2,
+      "name": {
+        "local": "Mariato",
+        "en": "Mariato",
+        "slug": "mariato-pa1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1306",
+        "level": 2,
+        "name": {
+          "local": "Mariato",
+          "en": "Mariato",
+          "slug": "mariato-pa1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.471",
+      "lon": "-80.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130604",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tebario",
+      "en": "Tebario",
+      "slug": "tebario-pa130604"
+    },
+    "code": {
+      "id": "PA130604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1306",
+      "level": 2,
+      "name": {
+        "local": "Mariato",
+        "en": "Mariato",
+        "slug": "mariato-pa1306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1306",
+        "level": 2,
+        "name": {
+          "local": "Mariato",
+          "en": "Mariato",
+          "slug": "mariato-pa1306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.718",
+      "lon": "-80.977"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

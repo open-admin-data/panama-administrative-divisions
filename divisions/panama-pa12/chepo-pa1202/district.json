@@ -1,0 +1,47 @@
+{
+  "id": "PA1202",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chepo",
+    "en": "Chepo",
+    "slug": "chepo-pa1202"
+  },
+  "code": {
+    "id": "PA1202",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA12",
+    "level": 1,
+    "name": {
+      "local": "Panamá",
+      "en": "Panama",
+      "slug": "panama-pa12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.09",
+    "lon": "-78.599"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PA1102",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Capira",
+    "en": "Capira",
+    "slug": "capira-pa1102"
+  },
+  "code": {
+    "id": "PA1102",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA11",
+    "level": 1,
+    "name": {
+      "local": "Panamá Oeste",
+      "en": "Panama Oeste",
+      "slug": "panama-oeste-pa11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.807",
+    "lon": "-80.034"
+  },
+  "metadata": {},
+  "source": {}
+}

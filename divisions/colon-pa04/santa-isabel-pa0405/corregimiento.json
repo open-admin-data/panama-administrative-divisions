@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA040501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cuango",
+      "en": "Cuango",
+      "slug": "cuango-pa040501"
+    },
+    "code": {
+      "id": "PA040501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.531",
+      "lon": "-79.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Miramar",
+      "en": "Miramar",
+      "slug": "miramar-pa040502"
+    },
+    "code": {
+      "id": "PA040502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.557",
+      "lon": "-79.327"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nombre de Dios",
+      "en": "Nombre de Dios",
+      "slug": "nombre-de-dios-pa040503"
+    },
+    "code": {
+      "id": "PA040503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.547",
+      "lon": "-79.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Palenque",
+      "en": "Palenque",
+      "slug": "palenque-pa040504"
+    },
+    "code": {
+      "id": "PA040504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.511",
+      "lon": "-79.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Palmira",
+      "en": "Palmira",
+      "slug": "palmira-pa040505"
+    },
+    "code": {
+      "id": "PA040505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.452",
+      "lon": "-79.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040506",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Playa Chiquita",
+      "en": "Playa Chiquita",
+      "slug": "playa-chiquita-pa040506"
+    },
+    "code": {
+      "id": "PA040506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.496",
+      "lon": "-79.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040507",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Isabel",
+      "en": "Santa Isabel",
+      "slug": "santa-isabel-pa040507"
+    },
+    "code": {
+      "id": "PA040507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.5",
+      "lon": "-79.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040508",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Viento Frío",
+      "en": "Viento Frio",
+      "slug": "viento-frio-pa040508"
+    },
+    "code": {
+      "id": "PA040508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0405",
+      "level": 2,
+      "name": {
+        "local": "Santa Isabel",
+        "en": "Santa Isabel",
+        "slug": "santa-isabel-pa0405"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0405",
+        "level": 2,
+        "name": {
+          "local": "Santa Isabel",
+          "en": "Santa Isabel",
+          "slug": "santa-isabel-pa0405"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.547",
+      "lon": "-79.387"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

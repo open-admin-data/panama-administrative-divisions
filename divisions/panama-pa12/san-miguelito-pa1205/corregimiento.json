@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PA120501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Amelia Denis de Icaza",
+      "en": "Amelia Denis de Icaza",
+      "slug": "amelia-denis-de-icaza-pa120501"
+    },
+    "code": {
+      "id": "PA120501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.04",
+      "lon": "-79.504"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Arnulfo Arias",
+      "en": "Arnulfo Arias",
+      "slug": "arnulfo-arias-pa120502"
+    },
+    "code": {
+      "id": "PA120502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.063",
+      "lon": "-79.478"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Belisario Frías",
+      "en": "Belisario Frias",
+      "slug": "belisario-frias-pa120503"
+    },
+    "code": {
+      "id": "PA120503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.078",
+      "lon": "-79.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Belisario Porras",
+      "en": "Belisario Porras",
+      "slug": "belisario-porras-pa120504"
+    },
+    "code": {
+      "id": "PA120504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.056",
+      "lon": "-79.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "José Domingo Espinar",
+      "en": "Jose Domingo Espinar",
+      "slug": "jose-domingo-espinar-pa120505"
+    },
+    "code": {
+      "id": "PA120505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.049",
+      "lon": "-79.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120506",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Mateo Iturralde",
+      "en": "Mateo Iturralde",
+      "slug": "mateo-iturralde-pa120506"
+    },
+    "code": {
+      "id": "PA120506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.032",
+      "lon": "-79.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120507",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Omar Torrijos",
+      "en": "Omar Torrijos",
+      "slug": "omar-torrijos-pa120507"
+    },
+    "code": {
+      "id": "PA120507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.063",
+      "lon": "-79.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120508",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Rufina Alfaro",
+      "en": "Rufina Alfaro",
+      "slug": "rufina-alfaro-pa120508"
+    },
+    "code": {
+      "id": "PA120508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.073",
+      "lon": "-79.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120509",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Victoriano Lorenzo",
+      "en": "Victoriano Lorenzo",
+      "slug": "victoriano-lorenzo-pa120509"
+    },
+    "code": {
+      "id": "PA120509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1205",
+      "level": 2,
+      "name": {
+        "local": "San Miguelito",
+        "en": "San Miguelito",
+        "slug": "san-miguelito-pa1205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1205",
+        "level": 2,
+        "name": {
+          "local": "San Miguelito",
+          "en": "San Miguelito",
+          "slug": "san-miguelito-pa1205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.028",
+      "lon": "-79.5"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

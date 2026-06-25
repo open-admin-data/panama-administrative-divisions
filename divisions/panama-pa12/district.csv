@@ -1,0 +1,7 @@
+id,name.local,name.en,name.slug,code.id,children_count.corregimiento,geo.lat,geo.lon
+PA1201,Balboa,Balboa,balboa-pa1201,PA1201,6,8.347,-78.898
+PA1202,Chepo,Chepo,chepo-pa1202,PA1202,8,9.09,-78.599
+PA1203,Chimán,Chiman,chiman-pa1203,PA1203,5,8.662,-78.538
+PA1204,Panamá,Panama,panama-pa1204,PA1204,19,9.227,-79.373
+PA1205,San Miguelito,San Miguelito,san-miguelito-pa1205,PA1205,9,9.055,-79.489
+PA1206,Taboga,Taboga,taboga-pa1206,PA1206,3,8.789,-79.561

@@ -1,0 +1,331 @@
+[
+  {
+    "id": "PA1001",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Besiko",
+      "en": "Besiko",
+      "slug": "besiko-pa1001"
+    },
+    "code": {
+      "id": "PA1001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.547",
+      "lon": "-82.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1006",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kankintú",
+      "en": "Kankintu",
+      "slug": "kankintu-pa1006"
+    },
+    "code": {
+      "id": "PA1006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.813",
+      "lon": "-82.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1007",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kusapín",
+      "en": "Kusapin",
+      "slug": "kusapin-pa1007"
+    },
+    "code": {
+      "id": "PA1007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.85",
+      "lon": "-81.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1002",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mironó",
+      "en": "Mirono",
+      "slug": "mirono-pa1002"
+    },
+    "code": {
+      "id": "PA1002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.492",
+      "lon": "-81.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1003",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Müna",
+      "en": "Muna",
+      "slug": "muna-pa1003"
+    },
+    "code": {
+      "id": "PA1003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.449",
+      "lon": "-81.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1004",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nole Duima",
+      "en": "Nole Duima",
+      "slug": "nole-duima-pa1004"
+    },
+    "code": {
+      "id": "PA1004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.418",
+      "lon": "-81.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1005",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ñürüm",
+      "en": "Nurum",
+      "slug": "nurum-pa1005"
+    },
+    "code": {
+      "id": "PA1005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.521",
+      "lon": "-81.439"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

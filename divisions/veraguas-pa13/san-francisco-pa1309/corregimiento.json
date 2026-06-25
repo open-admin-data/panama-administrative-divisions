@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA130901",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Corral Falso",
+      "en": "Corral Falso",
+      "slug": "corral-falso-pa130901"
+    },
+    "code": {
+      "id": "PA130901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1309",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-pa1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1309",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-pa1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.212",
+      "lon": "-80.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130902",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Hatillos",
+      "en": "Los Hatillos",
+      "slug": "los-hatillos-pa130902"
+    },
+    "code": {
+      "id": "PA130902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1309",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-pa1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1309",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-pa1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "-80.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130903",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Remance",
+      "en": "Remance",
+      "slug": "remance-pa130903"
+    },
+    "code": {
+      "id": "PA130903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1309",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-pa1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1309",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-pa1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.324",
+      "lon": "-81.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130904",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-pa130904"
+    },
+    "code": {
+      "id": "PA130904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1309",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-pa1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1309",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-pa1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.262",
+      "lon": "-80.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130905",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-pa130905"
+    },
+    "code": {
+      "id": "PA130905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1309",
+      "level": 2,
+      "name": {
+        "local": "San Francisco",
+        "en": "San Francisco",
+        "slug": "san-francisco-pa1309"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1309",
+        "level": 2,
+        "name": {
+          "local": "San Francisco",
+          "en": "San Francisco",
+          "slug": "san-francisco-pa1309"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "-81.018"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

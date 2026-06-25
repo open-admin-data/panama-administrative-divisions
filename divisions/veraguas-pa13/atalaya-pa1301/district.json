@@ -1,0 +1,47 @@
+{
+  "id": "PA1301",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Atalaya",
+    "en": "Atalaya",
+    "slug": "atalaya-pa1301"
+  },
+  "code": {
+    "id": "PA1301",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA13",
+    "level": 1,
+    "name": {
+      "local": "Veraguas",
+      "en": "Veraguas",
+      "slug": "veraguas-pa13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.025",
+    "lon": "-80.885"
+  },
+  "metadata": {},
+  "source": {}
+}

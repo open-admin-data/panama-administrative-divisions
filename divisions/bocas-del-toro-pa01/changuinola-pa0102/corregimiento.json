@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA010201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Almirante",
+      "en": "Almirante",
+      "slug": "almirante-pa010201"
+    },
+    "code": {
+      "id": "PA010201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0102",
+      "level": 2,
+      "name": {
+        "local": "Changuinola",
+        "en": "Changuinola",
+        "slug": "changuinola-pa0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0102",
+        "level": 2,
+        "name": {
+          "local": "Changuinola",
+          "en": "Changuinola",
+          "slug": "changuinola-pa0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.26",
+      "lon": "-82.41"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Changuinola",
+      "en": "Changuinola",
+      "slug": "changuinola-pa010202"
+    },
+    "code": {
+      "id": "PA010202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0102",
+      "level": 2,
+      "name": {
+        "local": "Changuinola",
+        "en": "Changuinola",
+        "slug": "changuinola-pa0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0102",
+        "level": 2,
+        "name": {
+          "local": "Changuinola",
+          "en": "Changuinola",
+          "slug": "changuinola-pa0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.344",
+      "lon": "-82.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guabito",
+      "en": "Guabito",
+      "slug": "guabito-pa010203"
+    },
+    "code": {
+      "id": "PA010203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0102",
+      "level": 2,
+      "name": {
+        "local": "Changuinola",
+        "en": "Changuinola",
+        "slug": "changuinola-pa0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0102",
+        "level": 2,
+        "name": {
+          "local": "Changuinola",
+          "en": "Changuinola",
+          "slug": "changuinola-pa0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.389",
+      "lon": "-82.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Teribe",
+      "en": "Teribe",
+      "slug": "teribe-pa010204"
+    },
+    "code": {
+      "id": "PA010204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0102",
+      "level": 2,
+      "name": {
+        "local": "Changuinola",
+        "en": "Changuinola",
+        "slug": "changuinola-pa0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0102",
+        "level": 2,
+        "name": {
+          "local": "Changuinola",
+          "en": "Changuinola",
+          "slug": "changuinola-pa0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.283",
+      "lon": "-82.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Valle del Risco",
+      "en": "Valle del Risco",
+      "slug": "valle-del-risco-pa010205"
+    },
+    "code": {
+      "id": "PA010205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0102",
+      "level": 2,
+      "name": {
+        "local": "Changuinola",
+        "en": "Changuinola",
+        "slug": "changuinola-pa0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0102",
+        "level": 2,
+        "name": {
+          "local": "Changuinola",
+          "en": "Changuinola",
+          "slug": "changuinola-pa0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.057",
+      "lon": "-82.629"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

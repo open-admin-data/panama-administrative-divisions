@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA040301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Coclé del Norte",
+      "en": "Cocle del Norte",
+      "slug": "cocle-del-norte-pa040301"
+    },
+    "code": {
+      "id": "PA040301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0403",
+      "level": 2,
+      "name": {
+        "local": "Donoso",
+        "en": "Donoso",
+        "slug": "donoso-pa0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0403",
+        "level": 2,
+        "name": {
+          "local": "Donoso",
+          "en": "Donoso",
+          "slug": "donoso-pa0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.864",
+      "lon": "-80.761"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Guásimo",
+      "en": "El Guasimo",
+      "slug": "el-guasimo-pa040302"
+    },
+    "code": {
+      "id": "PA040302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0403",
+      "level": 2,
+      "name": {
+        "local": "Donoso",
+        "en": "Donoso",
+        "slug": "donoso-pa0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0403",
+        "level": 2,
+        "name": {
+          "local": "Donoso",
+          "en": "Donoso",
+          "slug": "donoso-pa0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.992",
+      "lon": "-80.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Gobea",
+      "en": "Gobea",
+      "slug": "gobea-pa040303"
+    },
+    "code": {
+      "id": "PA040303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0403",
+      "level": 2,
+      "name": {
+        "local": "Donoso",
+        "en": "Donoso",
+        "slug": "donoso-pa0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0403",
+        "level": 2,
+        "name": {
+          "local": "Donoso",
+          "en": "Donoso",
+          "slug": "donoso-pa0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.119",
+      "lon": "-80.237"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Miguel de la Borda",
+      "en": "Miguel de la Borda",
+      "slug": "miguel-de-la-borda-pa040304"
+    },
+    "code": {
+      "id": "PA040304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0403",
+      "level": 2,
+      "name": {
+        "local": "Donoso",
+        "en": "Donoso",
+        "slug": "donoso-pa0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0403",
+        "level": 2,
+        "name": {
+          "local": "Donoso",
+          "en": "Donoso",
+          "slug": "donoso-pa0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.089",
+      "lon": "-80.384"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Indio",
+      "en": "Rio Indio",
+      "slug": "rio-indio-pa040305"
+    },
+    "code": {
+      "id": "PA040305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0403",
+      "level": 2,
+      "name": {
+        "local": "Donoso",
+        "en": "Donoso",
+        "slug": "donoso-pa0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0403",
+        "level": 2,
+        "name": {
+          "local": "Donoso",
+          "en": "Donoso",
+          "slug": "donoso-pa0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.08",
+      "lon": "-80.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San José del General",
+      "en": "San Jose del General",
+      "slug": "san-jose-del-general-pa040306"
+    },
+    "code": {
+      "id": "PA040306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0403",
+      "level": 2,
+      "name": {
+        "local": "Donoso",
+        "en": "Donoso",
+        "slug": "donoso-pa0403"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0403",
+        "level": 2,
+        "name": {
+          "local": "Donoso",
+          "en": "Donoso",
+          "slug": "donoso-pa0403"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.884",
+      "lon": "-80.6"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

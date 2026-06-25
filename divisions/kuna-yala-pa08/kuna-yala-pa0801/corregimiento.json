@@ -1,0 +1,218 @@
+[
+  {
+    "id": "PA080101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Ailigandí",
+      "en": "Ailigandi",
+      "slug": "ailigandi-pa080101"
+    },
+    "code": {
+      "id": "PA080101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0801",
+      "level": 2,
+      "name": {
+        "local": "Kuna Yala",
+        "en": "Kuna Yala",
+        "slug": "kuna-yala-pa0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA08",
+        "level": 1,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa08"
+        }
+      },
+      {
+        "id": "PA0801",
+        "level": 2,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.208",
+      "lon": "-78.146"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA080102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Narganá",
+      "en": "Nargana",
+      "slug": "nargana-pa080102"
+    },
+    "code": {
+      "id": "PA080102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0801",
+      "level": 2,
+      "name": {
+        "local": "Kuna Yala",
+        "en": "Kuna Yala",
+        "slug": "kuna-yala-pa0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA08",
+        "level": 1,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa08"
+        }
+      },
+      {
+        "id": "PA0801",
+        "level": 2,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.402",
+      "lon": "-78.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA080103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Puerto Obaldía",
+      "en": "Puerto Obaldia",
+      "slug": "puerto-obaldia-pa080103"
+    },
+    "code": {
+      "id": "PA080103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0801",
+      "level": 2,
+      "name": {
+        "local": "Kuna Yala",
+        "en": "Kuna Yala",
+        "slug": "kuna-yala-pa0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA08",
+        "level": 1,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa08"
+        }
+      },
+      {
+        "id": "PA0801",
+        "level": 2,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.601",
+      "lon": "-77.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA080104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tubualá",
+      "en": "Tubuala",
+      "slug": "tubuala-pa080104"
+    },
+    "code": {
+      "id": "PA080104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0801",
+      "level": 2,
+      "name": {
+        "local": "Kuna Yala",
+        "en": "Kuna Yala",
+        "slug": "kuna-yala-pa0801"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA08",
+        "level": 1,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa08"
+        }
+      },
+      {
+        "id": "PA0801",
+        "level": 2,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa0801"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.854",
+      "lon": "-77.704"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PA020601",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bijagual",
+      "en": "Bijagual",
+      "slug": "bijagual-pa020601"
+    },
+    "code": {
+      "id": "PA020601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.497",
+      "lon": "-82.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020602",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa020602"
+    },
+    "code": {
+      "id": "PA020602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.361",
+      "lon": "-82.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020603",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cochea",
+      "en": "Cochea",
+      "slug": "cochea-pa020603"
+    },
+    "code": {
+      "id": "PA020603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.541",
+      "lon": "-82.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020604",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "David",
+      "en": "David",
+      "slug": "david-pa020604"
+    },
+    "code": {
+      "id": "PA020604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.399",
+      "lon": "-82.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020605",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guacá",
+      "en": "Guaca",
+      "slug": "guaca-pa020605"
+    },
+    "code": {
+      "id": "PA020605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.624",
+      "lon": "-82.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020606",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Lomas",
+      "en": "Las Lomas",
+      "slug": "las-lomas-pa020606"
+    },
+    "code": {
+      "id": "PA020606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.431",
+      "lon": "-82.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020607",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pedregal",
+      "en": "Pedregal",
+      "slug": "pedregal-pa020607"
+    },
+    "code": {
+      "id": "PA020607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.25",
+      "lon": "-82.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020608",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-pa020608"
+    },
+    "code": {
+      "id": "PA020608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.534",
+      "lon": "-82.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020609",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Pablo Nuevo",
+      "en": "San Pablo Nuevo",
+      "slug": "san-pablo-nuevo-pa020609"
+    },
+    "code": {
+      "id": "PA020609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.375",
+      "lon": "-82.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020610",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Pablo Viejo",
+      "en": "San Pablo Viejo",
+      "slug": "san-pablo-viejo-pa020610"
+    },
+    "code": {
+      "id": "PA020610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0206",
+      "level": 2,
+      "name": {
+        "local": "David",
+        "en": "David",
+        "slug": "david-pa0206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0206",
+        "level": 2,
+        "name": {
+          "local": "David",
+          "en": "David",
+          "slug": "david-pa0206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.45",
+      "lon": "-82.484"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

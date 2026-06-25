@@ -1,0 +1,47 @@
+{
+  "id": "PA0707",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Santa María",
+    "en": "Santa Maria",
+    "slug": "santa-maria-pa0707"
+  },
+  "code": {
+    "id": "PA0707",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA07",
+    "level": 1,
+    "name": {
+      "local": "Herrera",
+      "en": "Herrera",
+      "slug": "herrera-pa07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA07",
+      "level": 1,
+      "name": {
+        "local": "Herrera",
+        "en": "Herrera",
+        "slug": "herrera-pa07"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.078",
+    "lon": "-80.658"
+  },
+  "metadata": {},
+  "source": {}
+}

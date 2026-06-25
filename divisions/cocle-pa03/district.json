@@ -1,0 +1,284 @@
+[
+  {
+    "id": "PA0301",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Aguadulce",
+      "en": "Aguadulce",
+      "slug": "aguadulce-pa0301"
+    },
+    "code": {
+      "id": "PA0301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.206",
+      "lon": "-80.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0302",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Antón",
+      "en": "Anton",
+      "slug": "anton-pa0302"
+    },
+    "code": {
+      "id": "PA0302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.464",
+      "lon": "-80.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0303",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Pintada",
+      "en": "La Pintada",
+      "slug": "la-pintada-pa0303"
+    },
+    "code": {
+      "id": "PA0303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.724",
+      "lon": "-80.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0304",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Natá",
+      "en": "Nata",
+      "slug": "nata-pa0304"
+    },
+    "code": {
+      "id": "PA0304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.412",
+      "lon": "-80.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0305",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Olá",
+      "en": "Ola",
+      "slug": "ola-pa0305"
+    },
+    "code": {
+      "id": "PA0305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.502",
+      "lon": "-80.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0306",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Penonomé",
+      "en": "Penonome",
+      "slug": "penonome-pa0306"
+    },
+    "code": {
+      "id": "PA0306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.684",
+      "lon": "-80.249"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

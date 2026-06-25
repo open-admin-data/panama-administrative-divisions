@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PA131001",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Calovébora",
+      "en": "Calovebora",
+      "slug": "calovebora-pa131001"
+    },
+    "code": {
+      "id": "PA131001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1310",
+      "level": 2,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-pa1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1310",
+        "level": 2,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-pa1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.716",
+      "lon": "-80.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131002",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Alto",
+      "en": "El Alto",
+      "slug": "el-alto-pa131002"
+    },
+    "code": {
+      "id": "PA131002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1310",
+      "level": 2,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-pa1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1310",
+        "level": 2,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-pa1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.522",
+      "lon": "-81.015"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131003",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cuay",
+      "en": "El Cuay",
+      "slug": "el-cuay-pa131003"
+    },
+    "code": {
+      "id": "PA131003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1310",
+      "level": 2,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-pa1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1310",
+        "level": 2,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-pa1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.46",
+      "lon": "-81.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131004",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Pantano",
+      "en": "El Pantano",
+      "slug": "el-pantano-pa131004"
+    },
+    "code": {
+      "id": "PA131004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1310",
+      "level": 2,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-pa1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1310",
+        "level": 2,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-pa1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.577",
+      "lon": "-81.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131005",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Gatú o Gatucito",
+      "en": "Gatu o Gatucito",
+      "slug": "gatu-o-gatucito-pa131005"
+    },
+    "code": {
+      "id": "PA131005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1310",
+      "level": 2,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-pa1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1310",
+        "level": 2,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-pa1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.519",
+      "lon": "-80.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131006",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Luis",
+      "en": "Rio Luis",
+      "slug": "rio-luis-pa131006"
+    },
+    "code": {
+      "id": "PA131006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1310",
+      "level": 2,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-pa1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1310",
+        "level": 2,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-pa1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.635",
+      "lon": "-81.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131007",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-pa131007"
+    },
+    "code": {
+      "id": "PA131007",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1310",
+      "level": 2,
+      "name": {
+        "local": "Santa Fe",
+        "en": "Santa Fe",
+        "slug": "santa-fe-pa1310"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1310",
+        "level": 2,
+        "name": {
+          "local": "Santa Fe",
+          "en": "Santa Fe",
+          "slug": "santa-fe-pa1310"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.511",
+      "lon": "-81.117"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

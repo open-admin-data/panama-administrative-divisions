@@ -1,0 +1,758 @@
+[
+  {
+    "id": "PA040201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Barrio Norte",
+      "en": "Barrio Norte",
+      "slug": "barrio-norte-pa040201"
+    },
+    "code": {
+      "id": "PA040201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.36",
+      "lon": "-79.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Barrio Sur",
+      "en": "Barrio Sur",
+      "slug": "barrio-sur-pa040202"
+    },
+    "code": {
+      "id": "PA040202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.346",
+      "lon": "-79.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Buena Vista",
+      "en": "Buena Vista",
+      "slug": "buena-vista-pa040203"
+    },
+    "code": {
+      "id": "PA040203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.277",
+      "lon": "-79.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cativá",
+      "en": "Cativa",
+      "slug": "cativa-pa040204"
+    },
+    "code": {
+      "id": "PA040204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.365",
+      "lon": "-79.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Ciricito",
+      "en": "Ciricito",
+      "slug": "ciricito-pa040205"
+    },
+    "code": {
+      "id": "PA040205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.039",
+      "lon": "-80.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cristóbal",
+      "en": "Cristobal",
+      "slug": "cristobal-pa040206"
+    },
+    "code": {
+      "id": "PA040206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.185",
+      "lon": "-79.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Escobal",
+      "en": "Escobal",
+      "slug": "escobal-pa040207"
+    },
+    "code": {
+      "id": "PA040207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.134",
+      "lon": "-80.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Limón",
+      "en": "Limon",
+      "slug": "limon-pa040208"
+    },
+    "code": {
+      "id": "PA040208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.262",
+      "lon": "-79.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040209",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nueva Providencia",
+      "en": "Nueva Providencia",
+      "slug": "nueva-providencia-pa040209"
+    },
+    "code": {
+      "id": "PA040209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.29",
+      "lon": "-79.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040210",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Puerto Pilón",
+      "en": "Puerto Pilon",
+      "slug": "puerto-pilon-pa040210"
+    },
+    "code": {
+      "id": "PA040210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.354",
+      "lon": "-79.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040211",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sabanitas",
+      "en": "Sabanitas",
+      "slug": "sabanitas-pa040211"
+    },
+    "code": {
+      "id": "PA040211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.336",
+      "lon": "-79.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040212",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Salamanca",
+      "en": "Salamanca",
+      "slug": "salamanca-pa040212"
+    },
+    "code": {
+      "id": "PA040212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.365",
+      "lon": "-79.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040213",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-pa040213"
+    },
+    "code": {
+      "id": "PA040213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.243",
+      "lon": "-79.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040214",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pa040214"
+    },
+    "code": {
+      "id": "PA040214",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0402",
+      "level": 2,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa0402"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0402",
+        "level": 2,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa0402"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.203",
+      "lon": "-79.68"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

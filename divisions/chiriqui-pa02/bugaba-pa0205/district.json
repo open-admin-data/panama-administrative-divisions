@@ -1,0 +1,47 @@
+{
+  "id": "PA0205",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bugaba",
+    "en": "Bugaba",
+    "slug": "bugaba-pa0205"
+  },
+  "code": {
+    "id": "PA0205",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.674",
+    "lon": "-82.669"
+  },
+  "metadata": {},
+  "source": {}
+}

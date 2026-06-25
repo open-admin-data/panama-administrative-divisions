@@ -1,0 +1,119 @@
+# Darien — Panama Administrative Divisions
+
+> 2 districts, 25 corregimientos
+> Code: PA05
+> Coordinates: 8.156, -77.927
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Chepigana
+
+Code: PA0501, Coordinates: 8.078, -77.967
+Corregimientos: 16
+
+#### Agua Fría (Agua Fria)
+
+Code: PA050101, Coordinates: 8.851, -78.172
+
+#### Camogantí (Camoganti)
+
+Code: PA050102, Coordinates: 8.079, -77.853
+
+#### Chepigana
+
+Code: PA050103, Coordinates: 8.146, -78.025
+
+#### Cucunatí (Cucunati)
+
+Code: PA050104, Coordinates: 8.554, -78.239
+
+#### Garachiné (Garachine)
+
+Code: PA050105, Coordinates: 8.023, -78.337
+
+#### Jaqué (Jaque)
+
+Code: PA050106, Coordinates: 7.449, -77.958
+
+#### La Palma
+
+Code: PA050107, Coordinates: 8.199, -78.144
+
+#### Puerto Piña (Puerto Pina)
+
+Code: PA050108, Coordinates: 7.762, -78.276
+
+#### Río Congo (Rio Congo)
+
+Code: PA050110, Coordinates: 8.522, -78.343
+
+#### Río Congo Arriba (Rio Congo Arriba)
+
+Code: PA050109, Coordinates: 8.749, -78.392
+
+#### Río Iglesias (Rio Iglesias)
+
+Code: PA050111, Coordinates: 8.388, -77.991
+
+#### Sambú (Sambu)
+
+Code: PA050112, Coordinates: 8.024, -78.23
+
+#### Santa Fé (Santa Fe)
+
+Code: PA050113, Coordinates: 8.653, -78.148
+
+#### Setegantí (Seteganti)
+
+Code: PA050114, Coordinates: 8.26, -78.096
+
+#### Taimatí (Taimati)
+
+Code: PA050115, Coordinates: 8.139, -78.212
+
+#### Tucutí (Tucuti)
+
+Code: PA050116, Coordinates: 7.746, -77.844
+
+### Pinogana
+
+Code: PA0502, Coordinates: 8.303, -77.815
+Corregimientos: 9
+
+#### Boca de Cupé (Boca de Cupe)
+
+Code: PA050201, Coordinates: 7.806, -77.666
+
+#### El Real de Santa María (El Real de Santa Maria)
+
+Code: PA050202, Coordinates: 8.062, -77.715
+
+#### Kuna de Wargandí (Kuna de Wargandi)
+
+Code: PA050203, Coordinates: 8.913, -77.975
+
+#### Metetí (Meteti)
+
+Code: PA050204, Coordinates: 8.596, -77.975
+
+#### Paya
+
+Code: PA050206, Coordinates: 7.807, -77.476
+
+#### Pinogana
+
+Code: PA050207, Coordinates: 8.105, -77.655
+
+#### Púcuro (Pucuro)
+
+Code: PA050205, Coordinates: 8.005, -77.512
+
+#### Yape
+
+Code: PA050208, Coordinates: 8.074, -77.342
+
+#### Yaviza
+
+Code: PA050209, Coordinates: 8.217, -77.746
+

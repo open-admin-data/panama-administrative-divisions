@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA030101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Aguadulce",
+      "en": "Aguadulce",
+      "slug": "aguadulce-pa030101"
+    },
+    "code": {
+      "id": "PA030101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0301",
+      "level": 2,
+      "name": {
+        "local": "Aguadulce",
+        "en": "Aguadulce",
+        "slug": "aguadulce-pa0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0301",
+        "level": 2,
+        "name": {
+          "local": "Aguadulce",
+          "en": "Aguadulce",
+          "slug": "aguadulce-pa0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.225",
+      "lon": "-80.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Barrios Unidos",
+      "en": "Barrios Unidos",
+      "slug": "barrios-unidos-pa030102"
+    },
+    "code": {
+      "id": "PA030102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0301",
+      "level": 2,
+      "name": {
+        "local": "Aguadulce",
+        "en": "Aguadulce",
+        "slug": "aguadulce-pa0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0301",
+        "level": 2,
+        "name": {
+          "local": "Aguadulce",
+          "en": "Aguadulce",
+          "slug": "aguadulce-pa0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.197",
+      "lon": "-80.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cristo",
+      "en": "El Cristo",
+      "slug": "el-cristo-pa030103"
+    },
+    "code": {
+      "id": "PA030103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0301",
+      "level": 2,
+      "name": {
+        "local": "Aguadulce",
+        "en": "Aguadulce",
+        "slug": "aguadulce-pa0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0301",
+        "level": 2,
+        "name": {
+          "local": "Aguadulce",
+          "en": "Aguadulce",
+          "slug": "aguadulce-pa0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.258",
+      "lon": "-80.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Roble",
+      "en": "El Roble",
+      "slug": "el-roble-pa030104"
+    },
+    "code": {
+      "id": "PA030104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0301",
+      "level": 2,
+      "name": {
+        "local": "Aguadulce",
+        "en": "Aguadulce",
+        "slug": "aguadulce-pa0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0301",
+        "level": 2,
+        "name": {
+          "local": "Aguadulce",
+          "en": "Aguadulce",
+          "slug": "aguadulce-pa0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.181",
+      "lon": "-80.649"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pocrí",
+      "en": "Pocri",
+      "slug": "pocri-pa030105"
+    },
+    "code": {
+      "id": "PA030105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0301",
+      "level": 2,
+      "name": {
+        "local": "Aguadulce",
+        "en": "Aguadulce",
+        "slug": "aguadulce-pa0301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0301",
+        "level": 2,
+        "name": {
+          "local": "Aguadulce",
+          "en": "Aguadulce",
+          "slug": "aguadulce-pa0301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.252",
+      "lon": "-80.555"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

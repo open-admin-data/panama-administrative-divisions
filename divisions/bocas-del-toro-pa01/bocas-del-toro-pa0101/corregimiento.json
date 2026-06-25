@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA010101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bastimentos",
+      "en": "Bastimentos",
+      "slug": "bastimentos-pa010101"
+    },
+    "code": {
+      "id": "PA010101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0101",
+      "level": 2,
+      "name": {
+        "local": "Bocas del Toro",
+        "en": "Bocas del Toro",
+        "slug": "bocas-del-toro-pa0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0101",
+        "level": 2,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.304",
+      "lon": "-82.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bocas del Toro",
+      "en": "Bocas del Toro",
+      "slug": "bocas-del-toro-pa010102"
+    },
+    "code": {
+      "id": "PA010102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0101",
+      "level": 2,
+      "name": {
+        "local": "Bocas del Toro",
+        "en": "Bocas del Toro",
+        "slug": "bocas-del-toro-pa0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0101",
+        "level": 2,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.386",
+      "lon": "-82.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cauchero",
+      "en": "Cauchero",
+      "slug": "cauchero-pa010103"
+    },
+    "code": {
+      "id": "PA010103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0101",
+      "level": 2,
+      "name": {
+        "local": "Bocas del Toro",
+        "en": "Bocas del Toro",
+        "slug": "bocas-del-toro-pa0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0101",
+        "level": 2,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.112",
+      "lon": "-82.382"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Punta Laurel",
+      "en": "Punta Laurel",
+      "slug": "punta-laurel-pa010104"
+    },
+    "code": {
+      "id": "PA010104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0101",
+      "level": 2,
+      "name": {
+        "local": "Bocas del Toro",
+        "en": "Bocas del Toro",
+        "slug": "bocas-del-toro-pa0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0101",
+        "level": 2,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.183",
+      "lon": "-82.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tierra Oscura",
+      "en": "Tierra Oscura",
+      "slug": "tierra-oscura-pa010105"
+    },
+    "code": {
+      "id": "PA010105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0101",
+      "level": 2,
+      "name": {
+        "local": "Bocas del Toro",
+        "en": "Bocas del Toro",
+        "slug": "bocas-del-toro-pa0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0101",
+        "level": 2,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.188",
+      "lon": "-82.218"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

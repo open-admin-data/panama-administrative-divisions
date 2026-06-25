@@ -1,0 +1,284 @@
+[
+  {
+    "id": "PA1201",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Balboa",
+      "en": "Balboa",
+      "slug": "balboa-pa1201"
+    },
+    "code": {
+      "id": "PA1201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "-78.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1202",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chepo",
+      "en": "Chepo",
+      "slug": "chepo-pa1202"
+    },
+    "code": {
+      "id": "PA1202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.09",
+      "lon": "-78.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1203",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chimán",
+      "en": "Chiman",
+      "slug": "chiman-pa1203"
+    },
+    "code": {
+      "id": "PA1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.662",
+      "lon": "-78.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1204",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Panamá",
+      "en": "Panama",
+      "slug": "panama-pa1204"
+    },
+    "code": {
+      "id": "PA1204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.227",
+      "lon": "-79.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1205",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Miguelito",
+      "en": "San Miguelito",
+      "slug": "san-miguelito-pa1205"
+    },
+    "code": {
+      "id": "PA1205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.055",
+      "lon": "-79.489"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1206",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Taboga",
+      "en": "Taboga",
+      "slug": "taboga-pa1206"
+    },
+    "code": {
+      "id": "PA1206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.789",
+      "lon": "-79.561"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA021201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Boca Chica",
+      "en": "Boca Chica",
+      "slug": "boca-chica-pa021201"
+    },
+    "code": {
+      "id": "PA021201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0212",
+      "level": 2,
+      "name": {
+        "local": "San Lorenzo",
+        "en": "San Lorenzo",
+        "slug": "san-lorenzo-pa0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0212",
+        "level": 2,
+        "name": {
+          "local": "San Lorenzo",
+          "en": "San Lorenzo",
+          "slug": "san-lorenzo-pa0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.231",
+      "lon": "-82.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Boca del Monte",
+      "en": "Boca del Monte",
+      "slug": "boca-del-monte-pa021202"
+    },
+    "code": {
+      "id": "PA021202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0212",
+      "level": 2,
+      "name": {
+        "local": "San Lorenzo",
+        "en": "San Lorenzo",
+        "slug": "san-lorenzo-pa0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0212",
+        "level": 2,
+        "name": {
+          "local": "San Lorenzo",
+          "en": "San Lorenzo",
+          "slug": "san-lorenzo-pa0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.4",
+      "lon": "-82.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Horconcitos",
+      "en": "Horconcitos",
+      "slug": "horconcitos-pa021203"
+    },
+    "code": {
+      "id": "PA021203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0212",
+      "level": 2,
+      "name": {
+        "local": "San Lorenzo",
+        "en": "San Lorenzo",
+        "slug": "san-lorenzo-pa0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0212",
+        "level": 2,
+        "name": {
+          "local": "San Lorenzo",
+          "en": "San Lorenzo",
+          "slug": "san-lorenzo-pa0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.29",
+      "lon": "-82.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Juan",
+      "en": "San Juan",
+      "slug": "san-juan-pa021204"
+    },
+    "code": {
+      "id": "PA021204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0212",
+      "level": 2,
+      "name": {
+        "local": "San Lorenzo",
+        "en": "San Lorenzo",
+        "slug": "san-lorenzo-pa0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0212",
+        "level": 2,
+        "name": {
+          "local": "San Lorenzo",
+          "en": "San Lorenzo",
+          "slug": "san-lorenzo-pa0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.281",
+      "lon": "-82.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-pa021205"
+    },
+    "code": {
+      "id": "PA021205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0212",
+      "level": 2,
+      "name": {
+        "local": "San Lorenzo",
+        "en": "San Lorenzo",
+        "slug": "san-lorenzo-pa0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0212",
+        "level": 2,
+        "name": {
+          "local": "San Lorenzo",
+          "en": "San Lorenzo",
+          "slug": "san-lorenzo-pa0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.314",
+      "lon": "-82.096"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

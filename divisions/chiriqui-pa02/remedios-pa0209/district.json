@@ -1,0 +1,47 @@
+{
+  "id": "PA0209",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Remedios",
+    "en": "Remedios",
+    "slug": "remedios-pa0209"
+  },
+  "code": {
+    "id": "PA0209",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.221",
+    "lon": "-81.776"
+  },
+  "metadata": {},
+  "source": {}
+}

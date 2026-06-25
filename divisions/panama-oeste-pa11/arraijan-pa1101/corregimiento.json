@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA110101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Arraiján",
+      "en": "Arraijan",
+      "slug": "arraijan-pa110101"
+    },
+    "code": {
+      "id": "PA110101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1101",
+      "level": 2,
+      "name": {
+        "local": "Arraiján",
+        "en": "Arraijan",
+        "slug": "arraijan-pa1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1101",
+        "level": 2,
+        "name": {
+          "local": "Arraiján",
+          "en": "Arraijan",
+          "slug": "arraijan-pa1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.949",
+      "lon": "-79.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Juan Demóstenes Arosemena",
+      "en": "Juan Demostenes Arosemena",
+      "slug": "juan-demostenes-arosemena-pa110102"
+    },
+    "code": {
+      "id": "PA110102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1101",
+      "level": 2,
+      "name": {
+        "local": "Arraiján",
+        "en": "Arraijan",
+        "slug": "arraijan-pa1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1101",
+        "level": 2,
+        "name": {
+          "local": "Arraiján",
+          "en": "Arraijan",
+          "slug": "arraijan-pa1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.942",
+      "lon": "-79.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nuevo Emperador",
+      "en": "Nuevo Emperador",
+      "slug": "nuevo-emperador-pa110103"
+    },
+    "code": {
+      "id": "PA110103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1101",
+      "level": 2,
+      "name": {
+        "local": "Arraiján",
+        "en": "Arraijan",
+        "slug": "arraijan-pa1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1101",
+        "level": 2,
+        "name": {
+          "local": "Arraiján",
+          "en": "Arraijan",
+          "slug": "arraijan-pa1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.038",
+      "lon": "-79.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Clara",
+      "en": "Santa Clara",
+      "slug": "santa-clara-pa110104"
+    },
+    "code": {
+      "id": "PA110104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1101",
+      "level": 2,
+      "name": {
+        "local": "Arraiján",
+        "en": "Arraijan",
+        "slug": "arraijan-pa1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1101",
+        "level": 2,
+        "name": {
+          "local": "Arraiján",
+          "en": "Arraijan",
+          "slug": "arraijan-pa1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.068",
+      "lon": "-79.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Veracruz",
+      "en": "Veracruz",
+      "slug": "veracruz-pa110105"
+    },
+    "code": {
+      "id": "PA110105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1101",
+      "level": 2,
+      "name": {
+        "local": "Arraiján",
+        "en": "Arraijan",
+        "slug": "arraijan-pa1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1101",
+        "level": 2,
+        "name": {
+          "local": "Arraiján",
+          "en": "Arraijan",
+          "slug": "arraijan-pa1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.925",
+      "lon": "-79.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Vista Alegre",
+      "en": "Vista Alegre",
+      "slug": "vista-alegre-pa110106"
+    },
+    "code": {
+      "id": "PA110106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1101",
+      "level": 2,
+      "name": {
+        "local": "Arraiján",
+        "en": "Arraijan",
+        "slug": "arraijan-pa1101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1101",
+        "level": 2,
+        "name": {
+          "local": "Arraiján",
+          "en": "Arraijan",
+          "slug": "arraijan-pa1101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.91",
+      "lon": "-79.695"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

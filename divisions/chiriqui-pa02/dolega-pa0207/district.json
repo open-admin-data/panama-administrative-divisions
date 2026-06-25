@@ -1,0 +1,47 @@
+{
+  "id": "PA0207",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Dolega",
+    "en": "Dolega",
+    "slug": "dolega-pa0207"
+  },
+  "code": {
+    "id": "PA0207",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.616",
+    "lon": "-82.47"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA070401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Largo",
+      "en": "Cerro Largo",
+      "slug": "cerro-largo-pa070401"
+    },
+    "code": {
+      "id": "PA070401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0704",
+      "level": 2,
+      "name": {
+        "local": "Ocú",
+        "en": "Ocu",
+        "slug": "ocu-pa0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0704",
+        "level": 2,
+        "name": {
+          "local": "Ocú",
+          "en": "Ocu",
+          "slug": "ocu-pa0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.843",
+      "lon": "-80.855"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Tijera",
+      "en": "El Tijera",
+      "slug": "el-tijera-pa070402"
+    },
+    "code": {
+      "id": "PA070402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0704",
+      "level": 2,
+      "name": {
+        "local": "Ocú",
+        "en": "Ocu",
+        "slug": "ocu-pa0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0704",
+        "level": 2,
+        "name": {
+          "local": "Ocú",
+          "en": "Ocu",
+          "slug": "ocu-pa0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.827",
+      "lon": "-80.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano Grande",
+      "en": "Llano Grande",
+      "slug": "llano-grande-pa070403"
+    },
+    "code": {
+      "id": "PA070403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0704",
+      "level": 2,
+      "name": {
+        "local": "Ocú",
+        "en": "Ocu",
+        "slug": "ocu-pa0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0704",
+        "level": 2,
+        "name": {
+          "local": "Ocú",
+          "en": "Ocu",
+          "slug": "ocu-pa0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.968",
+      "lon": "-80.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Llanos",
+      "en": "Los Llanos",
+      "slug": "los-llanos-pa070404"
+    },
+    "code": {
+      "id": "PA070404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0704",
+      "level": 2,
+      "name": {
+        "local": "Ocú",
+        "en": "Ocu",
+        "slug": "ocu-pa0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0704",
+        "level": 2,
+        "name": {
+          "local": "Ocú",
+          "en": "Ocu",
+          "slug": "ocu-pa0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.922",
+      "lon": "-80.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Ocú",
+      "en": "Ocu",
+      "slug": "ocu-pa070405"
+    },
+    "code": {
+      "id": "PA070405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0704",
+      "level": 2,
+      "name": {
+        "local": "Ocú",
+        "en": "Ocu",
+        "slug": "ocu-pa0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0704",
+        "level": 2,
+        "name": {
+          "local": "Ocú",
+          "en": "Ocu",
+          "slug": "ocu-pa0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.927",
+      "lon": "-80.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070406",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Peñas Chatas",
+      "en": "Penas Chatas",
+      "slug": "penas-chatas-pa070406"
+    },
+    "code": {
+      "id": "PA070406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0704",
+      "level": 2,
+      "name": {
+        "local": "Ocú",
+        "en": "Ocu",
+        "slug": "ocu-pa0704"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0704",
+        "level": 2,
+        "name": {
+          "local": "Ocú",
+          "en": "Ocu",
+          "slug": "ocu-pa0704"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.024",
+      "lon": "-80.757"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

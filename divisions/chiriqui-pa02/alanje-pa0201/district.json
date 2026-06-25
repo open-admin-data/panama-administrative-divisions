@@ -1,0 +1,47 @@
+{
+  "id": "PA0201",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Alanje",
+    "en": "Alanje",
+    "slug": "alanje-pa0201"
+  },
+  "code": {
+    "id": "PA0201",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.366",
+    "lon": "-82.631"
+  },
+  "metadata": {},
+  "source": {}
+}

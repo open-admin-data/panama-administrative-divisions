@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PA021301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bella Vista",
+      "en": "Bella Vista",
+      "slug": "bella-vista-pa021301"
+    },
+    "code": {
+      "id": "PA021301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.201",
+      "lon": "-81.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Viejo",
+      "en": "Cerro Viejo",
+      "slug": "cerro-viejo-pa021302"
+    },
+    "code": {
+      "id": "PA021302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.264",
+      "lon": "-81.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cristo",
+      "en": "El Cristo",
+      "slug": "el-cristo-pa021303"
+    },
+    "code": {
+      "id": "PA021303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.333",
+      "lon": "-81.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Justo Fidel Palacios",
+      "en": "Justo Fidel Palacios",
+      "slug": "justo-fidel-palacios-pa021304"
+    },
+    "code": {
+      "id": "PA021304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.345",
+      "lon": "-81.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Lajas de Tolé",
+      "en": "Lajas de Tole",
+      "slug": "lajas-de-tole-pa021305"
+    },
+    "code": {
+      "id": "PA021305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.166",
+      "lon": "-81.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Potrero de Caña",
+      "en": "Potrero de Cana",
+      "slug": "potrero-de-cana-pa021306"
+    },
+    "code": {
+      "id": "PA021306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.286",
+      "lon": "-81.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021307",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Quebrada de Piedra",
+      "en": "Quebrada de Piedra",
+      "slug": "quebrada-de-piedra-pa021307"
+    },
+    "code": {
+      "id": "PA021307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.072",
+      "lon": "-81.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021308",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tolé",
+      "en": "Tole",
+      "slug": "tole-pa021308"
+    },
+    "code": {
+      "id": "PA021308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.216",
+      "lon": "-81.702"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021309",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Veladero",
+      "en": "Veladero",
+      "slug": "veladero-pa021309"
+    },
+    "code": {
+      "id": "PA021309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0213",
+      "level": 2,
+      "name": {
+        "local": "Tolé",
+        "en": "Tole",
+        "slug": "tole-pa0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0213",
+        "level": 2,
+        "name": {
+          "local": "Tolé",
+          "en": "Tole",
+          "slug": "tole-pa0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.246",
+      "lon": "-81.631"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

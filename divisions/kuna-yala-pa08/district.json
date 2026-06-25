@@ -1,0 +1,49 @@
+[
+  {
+    "id": "PA0801",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kuna Yala",
+      "en": "Kuna Yala",
+      "slug": "kuna-yala-pa0801"
+    },
+    "code": {
+      "id": "PA0801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA08",
+      "level": 1,
+      "name": {
+        "local": "Kuna Yala",
+        "en": "Kuna Yala",
+        "slug": "kuna-yala-pa08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA08",
+        "level": 1,
+        "name": {
+          "local": "Kuna Yala",
+          "en": "Kuna Yala",
+          "slug": "kuna-yala-pa08"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.047",
+      "lon": "-77.886"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

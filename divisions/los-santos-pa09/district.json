@@ -1,0 +1,331 @@
+[
+  {
+    "id": "PA0901",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Guararé",
+      "en": "Guarare",
+      "slug": "guarare-pa0901"
+    },
+    "code": {
+      "id": "PA0901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.769",
+      "lon": "-80.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0902",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Las Tablas",
+      "en": "Las Tablas",
+      "slug": "las-tablas-pa0902"
+    },
+    "code": {
+      "id": "PA0902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 24
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.653",
+      "lon": "-80.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0903",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-pa0903"
+    },
+    "code": {
+      "id": "PA0903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.868",
+      "lon": "-80.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0904",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Macaracas",
+      "en": "Macaracas",
+      "slug": "macaracas-pa0904"
+    },
+    "code": {
+      "id": "PA0904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.653",
+      "lon": "-80.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0905",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pedasí",
+      "en": "Pedasi",
+      "slug": "pedasi-pa0905"
+    },
+    "code": {
+      "id": "PA0905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.529",
+      "lon": "-80.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0906",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pocrí",
+      "en": "Pocri",
+      "slug": "pocri-pa0906"
+    },
+    "code": {
+      "id": "PA0906",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.638",
+      "lon": "-80.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0907",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tonosí",
+      "en": "Tonosi",
+      "slug": "tonosi-pa0907"
+    },
+    "code": {
+      "id": "PA0907",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.383",
+      "lon": "-80.532"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

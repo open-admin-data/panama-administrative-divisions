@@ -1,0 +1,34 @@
+{
+  "id": "PA09",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Los Santos",
+    "en": "Los Santos",
+    "slug": "los-santos-pa09"
+  },
+  "code": {
+    "id": "PA09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "corregimiento": 79
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.616",
+    "lon": "-80.347"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/los-santos-pa09/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PA0208",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gualaca",
+    "en": "Gualaca",
+    "slug": "gualaca-pa0208"
+  },
+  "code": {
+    "id": "PA0208",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.6",
+    "lon": "-82.239"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PA1201",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Balboa",
+    "en": "Balboa",
+    "slug": "balboa-pa1201"
+  },
+  "code": {
+    "id": "PA1201",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA12",
+    "level": 1,
+    "name": {
+      "local": "Panamá",
+      "en": "Panama",
+      "slug": "panama-pa12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.347",
+    "lon": "-78.898"
+  },
+  "metadata": {},
+  "source": {}
+}

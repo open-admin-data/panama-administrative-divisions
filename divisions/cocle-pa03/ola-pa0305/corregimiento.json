@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA030501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Copé",
+      "en": "El Cope",
+      "slug": "el-cope-pa030501"
+    },
+    "code": {
+      "id": "PA030501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0305",
+      "level": 2,
+      "name": {
+        "local": "Olá",
+        "en": "Ola",
+        "slug": "ola-pa0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0305",
+        "level": 2,
+        "name": {
+          "local": "Olá",
+          "en": "Ola",
+          "slug": "ola-pa0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.478",
+      "lon": "-80.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Palmar",
+      "en": "El Palmar",
+      "slug": "el-palmar-pa030502"
+    },
+    "code": {
+      "id": "PA030502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0305",
+      "level": 2,
+      "name": {
+        "local": "Olá",
+        "en": "Ola",
+        "slug": "ola-pa0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0305",
+        "level": 2,
+        "name": {
+          "local": "Olá",
+          "en": "Ola",
+          "slug": "ola-pa0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.569",
+      "lon": "-80.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Picacho",
+      "en": "El Picacho",
+      "slug": "el-picacho-pa030503"
+    },
+    "code": {
+      "id": "PA030503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0305",
+      "level": 2,
+      "name": {
+        "local": "Olá",
+        "en": "Ola",
+        "slug": "ola-pa0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0305",
+        "level": 2,
+        "name": {
+          "local": "Olá",
+          "en": "Ola",
+          "slug": "ola-pa0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.392",
+      "lon": "-80.637"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Pava",
+      "en": "La Pava",
+      "slug": "la-pava-pa030504"
+    },
+    "code": {
+      "id": "PA030504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0305",
+      "level": 2,
+      "name": {
+        "local": "Olá",
+        "en": "Ola",
+        "slug": "ola-pa0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0305",
+        "level": 2,
+        "name": {
+          "local": "Olá",
+          "en": "Ola",
+          "slug": "ola-pa0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.475",
+      "lon": "-80.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Olá",
+      "en": "Ola",
+      "slug": "ola-pa030505"
+    },
+    "code": {
+      "id": "PA030505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0305",
+      "level": 2,
+      "name": {
+        "local": "Olá",
+        "en": "Ola",
+        "slug": "ola-pa0305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0305",
+        "level": 2,
+        "name": {
+          "local": "Olá",
+          "en": "Ola",
+          "slug": "ola-pa0305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.471",
+      "lon": "-80.644"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

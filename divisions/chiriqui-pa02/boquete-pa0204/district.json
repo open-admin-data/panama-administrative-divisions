@@ -1,0 +1,47 @@
+{
+  "id": "PA0204",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Boquete",
+    "en": "Boquete",
+    "slug": "boquete-pa0204"
+  },
+  "code": {
+    "id": "PA0204",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.742",
+    "lon": "-82.366"
+  },
+  "metadata": {},
+  "source": {}
+}

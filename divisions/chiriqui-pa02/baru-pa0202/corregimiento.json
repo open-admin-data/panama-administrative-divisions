@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA020201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Baco",
+      "en": "Baco",
+      "slug": "baco-pa020201"
+    },
+    "code": {
+      "id": "PA020201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0202",
+      "level": 2,
+      "name": {
+        "local": "Barú",
+        "en": "Baru",
+        "slug": "baru-pa0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0202",
+        "level": 2,
+        "name": {
+          "local": "Barú",
+          "en": "Baru",
+          "slug": "baru-pa0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.369",
+      "lon": "-82.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Limones",
+      "en": "Limones",
+      "slug": "limones-pa020202"
+    },
+    "code": {
+      "id": "PA020202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0202",
+      "level": 2,
+      "name": {
+        "local": "Barú",
+        "en": "Baru",
+        "slug": "baru-pa0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0202",
+        "level": 2,
+        "name": {
+          "local": "Barú",
+          "en": "Baru",
+          "slug": "baru-pa0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.11",
+      "lon": "-82.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Progreso",
+      "en": "Progreso",
+      "slug": "progreso-pa020203"
+    },
+    "code": {
+      "id": "PA020203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0202",
+      "level": 2,
+      "name": {
+        "local": "Barú",
+        "en": "Baru",
+        "slug": "baru-pa0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0202",
+        "level": 2,
+        "name": {
+          "local": "Barú",
+          "en": "Baru",
+          "slug": "baru-pa0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.479",
+      "lon": "-82.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Puerto Armuelles",
+      "en": "Puerto Armuelles",
+      "slug": "puerto-armuelles-pa020204"
+    },
+    "code": {
+      "id": "PA020204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0202",
+      "level": 2,
+      "name": {
+        "local": "Barú",
+        "en": "Baru",
+        "slug": "baru-pa0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0202",
+        "level": 2,
+        "name": {
+          "local": "Barú",
+          "en": "Baru",
+          "slug": "baru-pa0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.266",
+      "lon": "-82.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Rodolfo Aguilar Delgado",
+      "en": "Rodolfo Aguilar Delgado",
+      "slug": "rodolfo-aguilar-delgado-pa020205"
+    },
+    "code": {
+      "id": "PA020205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0202",
+      "level": 2,
+      "name": {
+        "local": "Barú",
+        "en": "Baru",
+        "slug": "baru-pa0202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0202",
+        "level": 2,
+        "name": {
+          "local": "Barú",
+          "en": "Baru",
+          "slug": "baru-pa0202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.369",
+      "lon": "-82.905"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

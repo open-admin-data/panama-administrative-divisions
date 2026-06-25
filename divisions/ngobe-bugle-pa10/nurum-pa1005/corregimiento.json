@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PA100501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Agua De Salud",
+      "en": "Agua De Salud",
+      "slug": "agua-de-salud-pa100501"
+    },
+    "code": {
+      "id": "PA100501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.51",
+      "lon": "-81.435"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Alto de Jesús",
+      "en": "Alto de Jesus",
+      "slug": "alto-de-jesus-pa100502"
+    },
+    "code": {
+      "id": "PA100502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.282",
+      "lon": "-81.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-pa100503"
+    },
+    "code": {
+      "id": "PA100503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.465",
+      "lon": "-81.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Pelado",
+      "en": "Cerro Pelado",
+      "slug": "cerro-pelado-pa100504"
+    },
+    "code": {
+      "id": "PA100504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.173",
+      "lon": "-81.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Bale",
+      "en": "El Bale",
+      "slug": "el-bale-pa100505"
+    },
+    "code": {
+      "id": "PA100505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.364",
+      "lon": "-81.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100506",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Paredón",
+      "en": "El Paredon",
+      "slug": "el-paredon-pa100506"
+    },
+    "code": {
+      "id": "PA100506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.5",
+      "lon": "-81.213"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100507",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Piro",
+      "en": "El Piro",
+      "slug": "el-piro-pa100507"
+    },
+    "code": {
+      "id": "PA100507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.239",
+      "lon": "-81.514"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100509",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guayabito",
+      "en": "Guayabito",
+      "slug": "guayabito-pa100509"
+    },
+    "code": {
+      "id": "PA100509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.58",
+      "lon": "-81.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100508",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Güibale",
+      "en": "Guibale",
+      "slug": "guibale-pa100508"
+    },
+    "code": {
+      "id": "PA100508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1005",
+      "level": 2,
+      "name": {
+        "local": "Ñürüm",
+        "en": "Nurum",
+        "slug": "nurum-pa1005"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1005",
+        "level": 2,
+        "name": {
+          "local": "Ñürüm",
+          "en": "Nurum",
+          "slug": "nurum-pa1005"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.521",
+      "lon": "-81.377"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

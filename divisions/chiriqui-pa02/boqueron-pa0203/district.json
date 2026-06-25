@@ -1,0 +1,47 @@
+{
+  "id": "PA0203",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Boquerón",
+    "en": "Boqueron",
+    "slug": "boqueron-pa0203"
+  },
+  "code": {
+    "id": "PA0203",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.619",
+    "lon": "-82.571"
+  },
+  "metadata": {},
+  "source": {}
+}

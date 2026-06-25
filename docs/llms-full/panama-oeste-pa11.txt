@@ -1,0 +1,262 @@
+# Panama Oeste — Panama Administrative Divisions
+
+> 5 districts, 57 corregimientos
+> Code: PA11
+> Coordinates: 8.791, -79.963
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Arraiján (Arraijan)
+
+Code: PA1101, Coordinates: 8.989, -79.68
+Corregimientos: 6
+
+#### Arraiján (Arraijan)
+
+Code: PA110101, Coordinates: 8.949, -79.653
+
+#### Juan Demóstenes Arosemena (Juan Demostenes Arosemena)
+
+Code: PA110102, Coordinates: 8.942, -79.723
+
+#### Nuevo Emperador
+
+Code: PA110103, Coordinates: 9.038, -79.697
+
+#### Santa Clara
+
+Code: PA110104, Coordinates: 9.068, -79.76
+
+#### Veracruz
+
+Code: PA110105, Coordinates: 8.925, -79.596
+
+#### Vista Alegre
+
+Code: PA110106, Coordinates: 8.91, -79.695
+
+### Capira
+
+Code: PA1102, Coordinates: 8.807, -80.034
+Corregimientos: 13
+
+#### Caimito
+
+Code: PA110201, Coordinates: 8.805, -79.961
+
+#### Campana
+
+Code: PA110202, Coordinates: 8.686, -79.909
+
+#### Capira
+
+Code: PA110203, Coordinates: 8.763, -79.85
+
+#### Cermeño (Cermeno)
+
+Code: PA110204, Coordinates: 8.723, -79.801
+
+#### Cirí de los Sotos (Ciri de los Sotos)
+
+Code: PA110205, Coordinates: 8.933, -80.101
+
+#### Cirí Grande (Ciri Grande)
+
+Code: PA110206, Coordinates: 8.745, -80.107
+
+#### El Cacao
+
+Code: PA110207, Coordinates: 8.732, -80.024
+
+#### La Trinidad
+
+Code: PA110208, Coordinates: 8.9, -80.018
+
+#### Las Ollas Arriba
+
+Code: PA110210, Coordinates: 8.794, -79.905
+
+#### Lídice (Lidice)
+
+Code: PA110209, Coordinates: 8.744, -79.929
+
+#### Santa Rosa
+
+Code: PA110211, Coordinates: 8.858, -80.11
+
+#### Villa Carmen
+
+Code: PA110212, Coordinates: 8.803, -79.864
+
+#### Villa Rosario
+
+Code: PA110213, Coordinates: 8.794, -79.839
+
+### Chame
+
+Code: PA1103, Coordinates: 8.61, -79.886
+Corregimientos: 11
+
+#### Bejuco
+
+Code: PA110301, Coordinates: 8.626, -79.876
+
+#### Buenos Aires
+
+Code: PA110302, Coordinates: 8.646, -79.93
+
+#### Cabuya
+
+Code: PA110303, Coordinates: 8.584, -79.952
+
+#### Chame
+
+Code: PA110304, Coordinates: 8.589, -79.85
+
+#### Chicá (Chica)
+
+Code: PA110305, Coordinates: 8.672, -79.938
+
+#### El Libano
+
+Code: PA110306, Coordinates: 8.615, -79.82
+
+#### Las Lajas
+
+Code: PA110307, Coordinates: 8.546, -79.901
+
+#### Nueva Gorgona
+
+Code: PA110308, Coordinates: 8.564, -79.864
+
+#### Punta Chame
+
+Code: PA110309, Coordinates: 8.613, -79.743
+
+#### Sajalices
+
+Code: PA110310, Coordinates: 8.672, -79.876
+
+#### Sorá (Sora)
+
+Code: PA110311, Coordinates: 8.648, -80.025
+
+### La Chorrera
+
+Code: PA1104, Coordinates: 8.979, -79.872
+Corregimientos: 18
+
+#### Amador
+
+Code: PA110401, Coordinates: 9.078, -79.891
+
+#### Arosemena
+
+Code: PA110402, Coordinates: 8.954, -79.951
+
+#### Barrio Balboa
+
+Code: PA110403, Coordinates: 8.878, -79.787
+
+#### Barrio Colón (Barrio Colon)
+
+Code: PA110404, Coordinates: 8.888, -79.764
+
+#### El Arado
+
+Code: PA110405, Coordinates: 8.988, -79.785
+
+#### El Coco
+
+Code: PA110406, Coordinates: 8.882, -79.825
+
+#### Feuillet
+
+Code: PA110407, Coordinates: 8.837, -79.862
+
+#### Guadalupe
+
+Code: PA110408, Coordinates: 8.853, -79.814
+
+#### Herrera
+
+Code: PA110409, Coordinates: 8.946, -79.848
+
+#### Hurtado
+
+Code: PA110410, Coordinates: 8.908, -79.891
+
+#### Iturralde
+
+Code: PA110411, Coordinates: 9.012, -79.933
+
+#### La Represa
+
+Code: PA110412, Coordinates: 9.021, -79.82
+
+#### Los Díaz (Los Diaz)
+
+Code: PA110413, Coordinates: 8.847, -79.92
+
+#### Mendoza
+
+Code: PA110414, Coordinates: 9.025, -79.871
+
+#### Obaldía (Obaldia)
+
+Code: PA110415, Coordinates: 8.882, -79.96
+
+#### Playa Leona
+
+Code: PA110416, Coordinates: 8.821, -79.791
+
+#### Puerto Caimito
+
+Code: PA110417, Coordinates: 8.873, -79.732
+
+#### Santa Rita
+
+Code: PA110418, Coordinates: 8.875, -79.887
+
+### San Carlos
+
+Code: PA1105, Coordinates: 8.52, -79.999
+Corregimientos: 9
+
+#### El Espino
+
+Code: PA110501, Coordinates: 8.496, -80.026
+
+#### El Higo
+
+Code: PA110502, Coordinates: 8.464, -80.04
+
+#### Guayabito
+
+Code: PA110503, Coordinates: 8.534, -79.993
+
+#### La Ermita
+
+Code: PA110504, Coordinates: 8.462, -80.075
+
+#### La Laguna
+
+Code: PA110505, Coordinates: 8.601, -80.044
+
+#### Las Uvas
+
+Code: PA110506, Coordinates: 8.468, -79.995
+
+#### Los Llanitos
+
+Code: PA110507, Coordinates: 8.571, -80.08
+
+#### San Carlos
+
+Code: PA110508, Coordinates: 8.488, -79.966
+
+#### San José (San Jose)
+
+Code: PA110509, Coordinates: 8.539, -79.938
+

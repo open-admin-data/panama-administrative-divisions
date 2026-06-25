@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "PA090201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bajo Corral",
+      "en": "Bajo Corral",
+      "slug": "bajo-corral-pa090201"
+    },
+    "code": {
+      "id": "PA090201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.582",
+      "lon": "-80.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bayano",
+      "en": "Bayano",
+      "slug": "bayano-pa090202"
+    },
+    "code": {
+      "id": "PA090202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.607",
+      "lon": "-80.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Carate",
+      "en": "El Carate",
+      "slug": "el-carate-pa090203"
+    },
+    "code": {
+      "id": "PA090203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.726",
+      "lon": "-80.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cocal",
+      "en": "El Cocal",
+      "slug": "el-cocal-pa090204"
+    },
+    "code": {
+      "id": "PA090204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.736",
+      "lon": "-80.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Manantial",
+      "en": "El Manantial",
+      "slug": "el-manantial-pa090205"
+    },
+    "code": {
+      "id": "PA090205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.79",
+      "lon": "-80.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Muñoz",
+      "en": "El Munoz",
+      "slug": "el-munoz-pa090206"
+    },
+    "code": {
+      "id": "PA090206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.668",
+      "lon": "-80.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Pedregoso",
+      "en": "El Pedregoso",
+      "slug": "el-pedregoso-pa090207"
+    },
+    "code": {
+      "id": "PA090207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.701",
+      "lon": "-80.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Laja",
+      "en": "La Laja",
+      "slug": "la-laja-pa090208"
+    },
+    "code": {
+      "id": "PA090208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.729",
+      "lon": "-80.251"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090209",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Miel",
+      "en": "La Miel",
+      "slug": "la-miel-pa090209"
+    },
+    "code": {
+      "id": "PA090209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.562",
+      "lon": "-80.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090210",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Palma",
+      "en": "La Palma",
+      "slug": "la-palma-pa090210"
+    },
+    "code": {
+      "id": "PA090210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.702",
+      "lon": "-80.198"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090211",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Tiza",
+      "en": "La Tiza",
+      "slug": "la-tiza-pa090211"
+    },
+    "code": {
+      "id": "PA090211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.747",
+      "lon": "-80.29"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090212",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Palmitas",
+      "en": "Las Palmitas",
+      "slug": "las-palmitas-pa090212"
+    },
+    "code": {
+      "id": "PA090212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.763",
+      "lon": "-80.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090214",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Tablas",
+      "en": "Las Tablas",
+      "slug": "las-tablas-pa090214"
+    },
+    "code": {
+      "id": "PA090214",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.768",
+      "lon": "-80.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090213",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Tablas Abajo",
+      "en": "Las Tablas Abajo",
+      "slug": "las-tablas-abajo-pa090213"
+    },
+    "code": {
+      "id": "PA090213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.804",
+      "lon": "-80.241"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090215",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nuario",
+      "en": "Nuario",
+      "slug": "nuario-pa090215"
+    },
+    "code": {
+      "id": "PA090215",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.52",
+      "lon": "-80.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090216",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Palmira",
+      "en": "Palmira",
+      "slug": "palmira-pa090216"
+    },
+    "code": {
+      "id": "PA090216",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.675",
+      "lon": "-80.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090217",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Peña Blanca",
+      "en": "Pena Blanca",
+      "slug": "pena-blanca-pa090217"
+    },
+    "code": {
+      "id": "PA090217",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.712",
+      "lon": "-80.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090218",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Hondo",
+      "en": "Rio Hondo",
+      "slug": "rio-hondo-pa090218"
+    },
+    "code": {
+      "id": "PA090218",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.712",
+      "lon": "-80.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090219",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-pa090219"
+    },
+    "code": {
+      "id": "PA090219",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.675",
+      "lon": "-80.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090220",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-pa090220"
+    },
+    "code": {
+      "id": "PA090220",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.645",
+      "lon": "-80.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090221",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santo Domingo",
+      "en": "Santo Domingo",
+      "slug": "santo-domingo-pa090221"
+    },
+    "code": {
+      "id": "PA090221",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.743",
+      "lon": "-80.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090222",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sesteadero",
+      "en": "Sesteadero",
+      "slug": "sesteadero-pa090222"
+    },
+    "code": {
+      "id": "PA090222",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.744",
+      "lon": "-80.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090223",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Valle Rico",
+      "en": "Valle Rico",
+      "slug": "valle-rico-pa090223"
+    },
+    "code": {
+      "id": "PA090223",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.608",
+      "lon": "-80.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090224",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Vallerriquito",
+      "en": "Vallerriquito",
+      "slug": "vallerriquito-pa090224"
+    },
+    "code": {
+      "id": "PA090224",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0902",
+      "level": 2,
+      "name": {
+        "local": "Las Tablas",
+        "en": "Las Tablas",
+        "slug": "las-tablas-pa0902"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0902",
+        "level": 2,
+        "name": {
+          "local": "Las Tablas",
+          "en": "Las Tablas",
+          "slug": "las-tablas-pa0902"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.627",
+      "lon": "-80.317"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

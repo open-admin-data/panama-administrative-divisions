@@ -1,0 +1,47 @@
+{
+  "id": "PA1203",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chimán",
+    "en": "Chiman",
+    "slug": "chiman-pa1203"
+  },
+  "code": {
+    "id": "PA1203",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA12",
+    "level": 1,
+    "name": {
+      "local": "Panamá",
+      "en": "Panama",
+      "slug": "panama-pa12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.662",
+    "lon": "-78.538"
+  },
+  "metadata": {},
+  "source": {}
+}

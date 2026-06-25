@@ -1,0 +1,47 @@
+{
+  "id": "PA1101",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Arraiján",
+    "en": "Arraijan",
+    "slug": "arraijan-pa1101"
+  },
+  "code": {
+    "id": "PA1101",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA11",
+    "level": 1,
+    "name": {
+      "local": "Panamá Oeste",
+      "en": "Panama Oeste",
+      "slug": "panama-oeste-pa11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.989",
+    "lon": "-79.68"
+  },
+  "metadata": {},
+  "source": {}
+}

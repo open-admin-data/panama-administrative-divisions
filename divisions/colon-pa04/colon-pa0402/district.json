@@ -1,0 +1,47 @@
+{
+  "id": "PA0402",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Colón",
+    "en": "Colon",
+    "slug": "colon-pa0402"
+  },
+  "code": {
+    "id": "PA0402",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA04",
+    "level": 1,
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-pa04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA04",
+      "level": 1,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa04"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.228",
+    "lon": "-79.722"
+  },
+  "metadata": {},
+  "source": {}
+}

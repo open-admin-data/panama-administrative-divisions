@@ -1,0 +1,974 @@
+[
+  {
+    "id": "PA110401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Amador",
+      "en": "Amador",
+      "slug": "amador-pa110401"
+    },
+    "code": {
+      "id": "PA110401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.078",
+      "lon": "-79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Arosemena",
+      "en": "Arosemena",
+      "slug": "arosemena-pa110402"
+    },
+    "code": {
+      "id": "PA110402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.954",
+      "lon": "-79.951"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Barrio Balboa",
+      "en": "Barrio Balboa",
+      "slug": "barrio-balboa-pa110403"
+    },
+    "code": {
+      "id": "PA110403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.878",
+      "lon": "-79.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Barrio Colón",
+      "en": "Barrio Colon",
+      "slug": "barrio-colon-pa110404"
+    },
+    "code": {
+      "id": "PA110404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.888",
+      "lon": "-79.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Arado",
+      "en": "El Arado",
+      "slug": "el-arado-pa110405"
+    },
+    "code": {
+      "id": "PA110405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.988",
+      "lon": "-79.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110406",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Coco",
+      "en": "El Coco",
+      "slug": "el-coco-pa110406"
+    },
+    "code": {
+      "id": "PA110406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.882",
+      "lon": "-79.825"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110407",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Feuillet",
+      "en": "Feuillet",
+      "slug": "feuillet-pa110407"
+    },
+    "code": {
+      "id": "PA110407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.837",
+      "lon": "-79.862"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110408",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guadalupe",
+      "en": "Guadalupe",
+      "slug": "guadalupe-pa110408"
+    },
+    "code": {
+      "id": "PA110408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.853",
+      "lon": "-79.814"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110409",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Herrera",
+      "en": "Herrera",
+      "slug": "herrera-pa110409"
+    },
+    "code": {
+      "id": "PA110409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.946",
+      "lon": "-79.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110410",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hurtado",
+      "en": "Hurtado",
+      "slug": "hurtado-pa110410"
+    },
+    "code": {
+      "id": "PA110410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.908",
+      "lon": "-79.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110411",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Iturralde",
+      "en": "Iturralde",
+      "slug": "iturralde-pa110411"
+    },
+    "code": {
+      "id": "PA110411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.012",
+      "lon": "-79.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110412",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Represa",
+      "en": "La Represa",
+      "slug": "la-represa-pa110412"
+    },
+    "code": {
+      "id": "PA110412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.021",
+      "lon": "-79.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110413",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Díaz",
+      "en": "Los Diaz",
+      "slug": "los-diaz-pa110413"
+    },
+    "code": {
+      "id": "PA110413",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.847",
+      "lon": "-79.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110414",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Mendoza",
+      "en": "Mendoza",
+      "slug": "mendoza-pa110414"
+    },
+    "code": {
+      "id": "PA110414",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.025",
+      "lon": "-79.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110415",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Obaldía",
+      "en": "Obaldia",
+      "slug": "obaldia-pa110415"
+    },
+    "code": {
+      "id": "PA110415",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.882",
+      "lon": "-79.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110416",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Playa Leona",
+      "en": "Playa Leona",
+      "slug": "playa-leona-pa110416"
+    },
+    "code": {
+      "id": "PA110416",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.821",
+      "lon": "-79.791"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110417",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Puerto Caimito",
+      "en": "Puerto Caimito",
+      "slug": "puerto-caimito-pa110417"
+    },
+    "code": {
+      "id": "PA110417",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.873",
+      "lon": "-79.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110418",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Rita",
+      "en": "Santa Rita",
+      "slug": "santa-rita-pa110418"
+    },
+    "code": {
+      "id": "PA110418",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1104",
+      "level": 2,
+      "name": {
+        "local": "La Chorrera",
+        "en": "La Chorrera",
+        "slug": "la-chorrera-pa1104"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1104",
+        "level": 2,
+        "name": {
+          "local": "La Chorrera",
+          "en": "La Chorrera",
+          "slug": "la-chorrera-pa1104"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.875",
+      "lon": "-79.887"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

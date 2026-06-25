@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA040401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cacique",
+      "en": "Cacique",
+      "slug": "cacique-pa040401"
+    },
+    "code": {
+      "id": "PA040401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0404",
+      "level": 2,
+      "name": {
+        "local": "Portobelo",
+        "en": "Portobelo",
+        "slug": "portobelo-pa0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0404",
+        "level": 2,
+        "name": {
+          "local": "Portobelo",
+          "en": "Portobelo",
+          "slug": "portobelo-pa0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.601",
+      "lon": "-79.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Garrote",
+      "en": "Garrote",
+      "slug": "garrote-pa040402"
+    },
+    "code": {
+      "id": "PA040402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0404",
+      "level": 2,
+      "name": {
+        "local": "Portobelo",
+        "en": "Portobelo",
+        "slug": "portobelo-pa0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0404",
+        "level": 2,
+        "name": {
+          "local": "Portobelo",
+          "en": "Portobelo",
+          "slug": "portobelo-pa0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.587",
+      "lon": "-79.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Isla Grande",
+      "en": "Isla Grande",
+      "slug": "isla-grande-pa040403"
+    },
+    "code": {
+      "id": "PA040403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0404",
+      "level": 2,
+      "name": {
+        "local": "Portobelo",
+        "en": "Portobelo",
+        "slug": "portobelo-pa0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0404",
+        "level": 2,
+        "name": {
+          "local": "Portobelo",
+          "en": "Portobelo",
+          "slug": "portobelo-pa0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.601",
+      "lon": "-79.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "María Chiquita",
+      "en": "Maria Chiquita",
+      "slug": "maria-chiquita-pa040404"
+    },
+    "code": {
+      "id": "PA040404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0404",
+      "level": 2,
+      "name": {
+        "local": "Portobelo",
+        "en": "Portobelo",
+        "slug": "portobelo-pa0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0404",
+        "level": 2,
+        "name": {
+          "local": "Portobelo",
+          "en": "Portobelo",
+          "slug": "portobelo-pa0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.409",
+      "lon": "-79.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Portobelo",
+      "en": "Portobelo",
+      "slug": "portobelo-pa040405"
+    },
+    "code": {
+      "id": "PA040405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0404",
+      "level": 2,
+      "name": {
+        "local": "Portobelo",
+        "en": "Portobelo",
+        "slug": "portobelo-pa0404"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0404",
+        "level": 2,
+        "name": {
+          "local": "Portobelo",
+          "en": "Portobelo",
+          "slug": "portobelo-pa0404"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.507",
+      "lon": "-79.608"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

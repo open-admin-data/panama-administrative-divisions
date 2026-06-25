@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PA090701",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Altos de Güera",
+      "en": "Altos de Guera",
+      "slug": "altos-de-guera-pa090701"
+    },
+    "code": {
+      "id": "PA090701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.499",
+      "lon": "-80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090703",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cambutal",
+      "en": "Cambutal",
+      "slug": "cambutal-pa090703"
+    },
+    "code": {
+      "id": "PA090703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.287",
+      "lon": "-80.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090702",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cañas",
+      "en": "Canas",
+      "slug": "canas-pa090702"
+    },
+    "code": {
+      "id": "PA090702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.44",
+      "lon": "-80.282"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090704",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Bebedero",
+      "en": "El Bebedero",
+      "slug": "el-bebedero-pa090704"
+    },
+    "code": {
+      "id": "PA090704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.415",
+      "lon": "-80.505"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090705",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cacao",
+      "en": "El Cacao",
+      "slug": "el-cacao-pa090705"
+    },
+    "code": {
+      "id": "PA090705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.444",
+      "lon": "-80.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090706",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cortezo",
+      "en": "El Cortezo",
+      "slug": "el-cortezo-pa090706"
+    },
+    "code": {
+      "id": "PA090706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.406",
+      "lon": "-80.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090707",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Flores",
+      "en": "Flores",
+      "slug": "flores-pa090707"
+    },
+    "code": {
+      "id": "PA090707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.5",
+      "lon": "-80.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090708",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guánico",
+      "en": "Guanico",
+      "slug": "guanico-pa090708"
+    },
+    "code": {
+      "id": "PA090708",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.321",
+      "lon": "-80.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090709",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Tronosa",
+      "en": "La Tronosa",
+      "slug": "la-tronosa-pa090709"
+    },
+    "code": {
+      "id": "PA090709",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.433",
+      "lon": "-80.579"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090710",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tonosí",
+      "en": "Tonosi",
+      "slug": "tonosi-pa090710"
+    },
+    "code": {
+      "id": "PA090710",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0907",
+      "level": 2,
+      "name": {
+        "local": "Tonosí",
+        "en": "Tonosi",
+        "slug": "tonosi-pa0907"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0907",
+        "level": 2,
+        "name": {
+          "local": "Tonosí",
+          "en": "Tonosi",
+          "slug": "tonosi-pa0907"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.368",
+      "lon": "-80.403"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "PA08",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Kuna Yala",
+    "en": "Kuna Yala",
+    "slug": "kuna-yala-pa08"
+  },
+  "code": {
+    "id": "PA08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 1,
+    "corregimiento": 4
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.047",
+    "lon": "-77.886"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/kuna-yala-pa08/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

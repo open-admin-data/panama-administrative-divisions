@@ -1,0 +1,47 @@
+{
+  "id": "PA1103",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Chame",
+    "en": "Chame",
+    "slug": "chame-pa1103"
+  },
+  "code": {
+    "id": "PA1103",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA11",
+    "level": 1,
+    "name": {
+      "local": "Panamá Oeste",
+      "en": "Panama Oeste",
+      "slug": "panama-oeste-pa11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.61",
+    "lon": "-79.886"
+  },
+  "metadata": {},
+  "source": {}
+}

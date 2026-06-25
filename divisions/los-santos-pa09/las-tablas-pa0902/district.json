@@ -1,0 +1,47 @@
+{
+  "id": "PA0902",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Las Tablas",
+    "en": "Las Tablas",
+    "slug": "las-tablas-pa0902"
+  },
+  "code": {
+    "id": "PA0902",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA09",
+    "level": 1,
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-pa09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 24
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.653",
+    "lon": "-80.307"
+  },
+  "metadata": {},
+  "source": {}
+}

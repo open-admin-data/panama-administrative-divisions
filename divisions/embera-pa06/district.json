@@ -1,0 +1,96 @@
+[
+  {
+    "id": "PA0601",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cémaco",
+      "en": "Cemaco",
+      "slug": "cemaco-pa0601"
+    },
+    "code": {
+      "id": "PA0601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA06",
+      "level": 1,
+      "name": {
+        "local": "Emberá",
+        "en": "Embera",
+        "slug": "embera-pa06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA06",
+        "level": 1,
+        "name": {
+          "local": "Emberá",
+          "en": "Embera",
+          "slug": "embera-pa06"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.427",
+      "lon": "-77.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0602",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Sambú",
+      "en": "Sambu",
+      "slug": "sambu-pa0602"
+    },
+    "code": {
+      "id": "PA0602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA06",
+      "level": 1,
+      "name": {
+        "local": "Emberá",
+        "en": "Embera",
+        "slug": "embera-pa06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA06",
+        "level": 1,
+        "name": {
+          "local": "Emberá",
+          "en": "Embera",
+          "slug": "embera-pa06"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 2
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.839",
+      "lon": "-78.142"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

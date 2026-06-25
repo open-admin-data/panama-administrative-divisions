@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PA110301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bejuco",
+      "en": "Bejuco",
+      "slug": "bejuco-pa110301"
+    },
+    "code": {
+      "id": "PA110301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.626",
+      "lon": "-79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Buenos Aires",
+      "en": "Buenos Aires",
+      "slug": "buenos-aires-pa110302"
+    },
+    "code": {
+      "id": "PA110302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.646",
+      "lon": "-79.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cabuya",
+      "en": "Cabuya",
+      "slug": "cabuya-pa110303"
+    },
+    "code": {
+      "id": "PA110303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.584",
+      "lon": "-79.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chame",
+      "en": "Chame",
+      "slug": "chame-pa110304"
+    },
+    "code": {
+      "id": "PA110304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.589",
+      "lon": "-79.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chicá",
+      "en": "Chica",
+      "slug": "chica-pa110305"
+    },
+    "code": {
+      "id": "PA110305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.672",
+      "lon": "-79.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Libano",
+      "en": "El Libano",
+      "slug": "el-libano-pa110306"
+    },
+    "code": {
+      "id": "PA110306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.615",
+      "lon": "-79.82"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110307",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Lajas",
+      "en": "Las Lajas",
+      "slug": "las-lajas-pa110307"
+    },
+    "code": {
+      "id": "PA110307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.546",
+      "lon": "-79.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110308",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nueva Gorgona",
+      "en": "Nueva Gorgona",
+      "slug": "nueva-gorgona-pa110308"
+    },
+    "code": {
+      "id": "PA110308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.564",
+      "lon": "-79.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110309",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Punta Chame",
+      "en": "Punta Chame",
+      "slug": "punta-chame-pa110309"
+    },
+    "code": {
+      "id": "PA110309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.613",
+      "lon": "-79.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110310",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sajalices",
+      "en": "Sajalices",
+      "slug": "sajalices-pa110310"
+    },
+    "code": {
+      "id": "PA110310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.672",
+      "lon": "-79.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110311",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sorá",
+      "en": "Sora",
+      "slug": "sora-pa110311"
+    },
+    "code": {
+      "id": "PA110311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1103",
+      "level": 2,
+      "name": {
+        "local": "Chame",
+        "en": "Chame",
+        "slug": "chame-pa1103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1103",
+        "level": 2,
+        "name": {
+          "local": "Chame",
+          "en": "Chame",
+          "slug": "chame-pa1103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.648",
+      "lon": "-80.025"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

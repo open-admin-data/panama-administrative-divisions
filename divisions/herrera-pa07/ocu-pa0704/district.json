@@ -1,0 +1,47 @@
+{
+  "id": "PA0704",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ocú",
+    "en": "Ocu",
+    "slug": "ocu-pa0704"
+  },
+  "code": {
+    "id": "PA0704",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA07",
+    "level": 1,
+    "name": {
+      "local": "Herrera",
+      "en": "Herrera",
+      "slug": "herrera-pa07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA07",
+      "level": 1,
+      "name": {
+        "local": "Herrera",
+        "en": "Herrera",
+        "slug": "herrera-pa07"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.914",
+    "lon": "-80.816"
+  },
+  "metadata": {},
+  "source": {}
+}

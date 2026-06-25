@@ -1,0 +1,37 @@
+# Panama Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Per-Province Data Files
+
+- [Bocas del Toro](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/bocas-del-toro-pa01.txt) — 3 districts, 15 corregimientos
+- [Chiriqui](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/chiriqui-pa02.txt) — 13 districts, 91 corregimientos
+- [Cocle](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/cocle-pa03.txt) — 6 districts, 42 corregimientos
+- [Colon](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/colon-pa04.txt) — 5 districts, 40 corregimientos
+- [Darien](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/darien-pa05.txt) — 2 districts, 25 corregimientos
+- [Embera](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/embera-pa06.txt) — 2 districts, 5 corregimientos
+- [Herrera](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/herrera-pa07.txt) — 7 districts, 45 corregimientos
+- [Kuna Yala](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/kuna-yala-pa08.txt) — 1 districts, 4 corregimientos
+- [Los Santos](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/los-santos-pa09.txt) — 7 districts, 79 corregimientos
+- [Ngobe Bugle](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/ngobe-bugle-pa10.txt) — 7 districts, 57 corregimientos
+- [Panama Oeste](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/panama-oeste-pa11.txt) — 5 districts, 57 corregimientos
+- [Panama](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/panama-pa12.txt) — 6 districts, 50 corregimientos
+- [Veraguas](https://github.com/open-admin-data/panama-administrative-divisions/blob/main/docs/llms-full/veraguas-pa13.txt) — 12 districts, 84 corregimientos
+
+## Summary
+
+| Province | Districts | Corregimientos | 
+|---|---|---|
+| Bocas del Toro | 3 | 15 | 
+| Chiriqui | 13 | 91 | 
+| Cocle | 6 | 42 | 
+| Colon | 5 | 40 | 
+| Darien | 2 | 25 | 
+| Embera | 2 | 5 | 
+| Herrera | 7 | 45 | 
+| Kuna Yala | 1 | 4 | 
+| Los Santos | 7 | 79 | 
+| Ngobe Bugle | 7 | 57 | 
+| Panama Oeste | 5 | 57 | 
+| Panama | 6 | 50 | 
+| Veraguas | 12 | 84 | 

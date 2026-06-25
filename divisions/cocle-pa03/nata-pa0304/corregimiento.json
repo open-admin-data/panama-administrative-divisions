@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA030401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Capellania",
+      "en": "Capellania",
+      "slug": "capellania-pa030401"
+    },
+    "code": {
+      "id": "PA030401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0304",
+      "level": 2,
+      "name": {
+        "local": "Natá",
+        "en": "Nata",
+        "slug": "nata-pa0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0304",
+        "level": 2,
+        "name": {
+          "local": "Natá",
+          "en": "Nata",
+          "slug": "nata-pa0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.323",
+      "lon": "-80.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Caño",
+      "en": "El Cano",
+      "slug": "el-cano-pa030402"
+    },
+    "code": {
+      "id": "PA030402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0304",
+      "level": 2,
+      "name": {
+        "local": "Natá",
+        "en": "Nata",
+        "slug": "nata-pa0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0304",
+        "level": 2,
+        "name": {
+          "local": "Natá",
+          "en": "Nata",
+          "slug": "nata-pa0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.449",
+      "lon": "-80.539"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guzmán",
+      "en": "Guzman",
+      "slug": "guzman-pa030403"
+    },
+    "code": {
+      "id": "PA030403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0304",
+      "level": 2,
+      "name": {
+        "local": "Natá",
+        "en": "Nata",
+        "slug": "nata-pa0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0304",
+        "level": 2,
+        "name": {
+          "local": "Natá",
+          "en": "Nata",
+          "slug": "nata-pa0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.551",
+      "lon": "-80.581"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Huacas",
+      "en": "Las Huacas",
+      "slug": "las-huacas-pa030404"
+    },
+    "code": {
+      "id": "PA030404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0304",
+      "level": 2,
+      "name": {
+        "local": "Natá",
+        "en": "Nata",
+        "slug": "nata-pa0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0304",
+        "level": 2,
+        "name": {
+          "local": "Natá",
+          "en": "Nata",
+          "slug": "nata-pa0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.466",
+      "lon": "-80.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Natá",
+      "en": "Nata",
+      "slug": "nata-pa030405"
+    },
+    "code": {
+      "id": "PA030405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0304",
+      "level": 2,
+      "name": {
+        "local": "Natá",
+        "en": "Nata",
+        "slug": "nata-pa0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0304",
+        "level": 2,
+        "name": {
+          "local": "Natá",
+          "en": "Nata",
+          "slug": "nata-pa0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.31",
+      "lon": "-80.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030406",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Toza",
+      "en": "Toza",
+      "slug": "toza-pa030406"
+    },
+    "code": {
+      "id": "PA030406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0304",
+      "level": 2,
+      "name": {
+        "local": "Natá",
+        "en": "Nata",
+        "slug": "nata-pa0304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0304",
+        "level": 2,
+        "name": {
+          "local": "Natá",
+          "en": "Nata",
+          "slug": "nata-pa0304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.368",
+      "lon": "-80.652"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

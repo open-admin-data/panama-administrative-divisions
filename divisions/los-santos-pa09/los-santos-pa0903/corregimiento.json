@@ -1,0 +1,758 @@
+[
+  {
+    "id": "PA090301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Agua Buena",
+      "en": "Agua Buena",
+      "slug": "agua-buena-pa090301"
+    },
+    "code": {
+      "id": "PA090301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.815",
+      "lon": "-80.399"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Guásimo",
+      "en": "El Guasimo",
+      "slug": "el-guasimo-pa090302"
+    },
+    "code": {
+      "id": "PA090302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.816",
+      "lon": "-80.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Colorada",
+      "en": "La Colorada",
+      "slug": "la-colorada-pa090303"
+    },
+    "code": {
+      "id": "PA090303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.812",
+      "lon": "-80.561"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Espigadilla",
+      "en": "La Espigadilla",
+      "slug": "la-espigadilla-pa090304"
+    },
+    "code": {
+      "id": "PA090304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.878",
+      "lon": "-80.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Villa de Los Santos",
+      "en": "La Villa de Los Santos",
+      "slug": "la-villa-de-los-santos-pa090305"
+    },
+    "code": {
+      "id": "PA090305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.899",
+      "lon": "-80.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Cruces",
+      "en": "Las Cruces",
+      "slug": "las-cruces-pa090306"
+    },
+    "code": {
+      "id": "PA090306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.794",
+      "lon": "-80.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090307",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Guabas",
+      "en": "Las Guabas",
+      "slug": "las-guabas-pa090307"
+    },
+    "code": {
+      "id": "PA090307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.806",
+      "lon": "-80.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090308",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano Largo",
+      "en": "Llano Largo",
+      "slug": "llano-largo-pa090308"
+    },
+    "code": {
+      "id": "PA090308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.907",
+      "lon": "-80.414"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090309",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Angeles",
+      "en": "Los Angeles",
+      "slug": "los-angeles-pa090309"
+    },
+    "code": {
+      "id": "PA090309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.885",
+      "lon": "-80.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090310",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Olivos",
+      "en": "Los Olivos",
+      "slug": "los-olivos-pa090310"
+    },
+    "code": {
+      "id": "PA090310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.896",
+      "lon": "-80.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090311",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sabanagrande",
+      "en": "Sabanagrande",
+      "slug": "sabanagrande-pa090311"
+    },
+    "code": {
+      "id": "PA090311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.832",
+      "lon": "-80.36"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090312",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-pa090312"
+    },
+    "code": {
+      "id": "PA090312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.951",
+      "lon": "-80.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090313",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tres Quebradas",
+      "en": "Tres Quebradas",
+      "slug": "tres-quebradas-pa090313"
+    },
+    "code": {
+      "id": "PA090313",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.839",
+      "lon": "-80.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090314",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Villa Lourdes",
+      "en": "Villa Lourdes",
+      "slug": "villa-lourdes-pa090314"
+    },
+    "code": {
+      "id": "PA090314",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0903",
+      "level": 2,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa0903"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0903",
+        "level": 2,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa0903"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.806",
+      "lon": "-80.46"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

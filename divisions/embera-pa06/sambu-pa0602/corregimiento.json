@@ -1,0 +1,110 @@
+[
+  {
+    "id": "PA060201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Jingurudó",
+      "en": "Jingurudo",
+      "slug": "jingurudo-pa060201"
+    },
+    "code": {
+      "id": "PA060201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0602",
+      "level": 2,
+      "name": {
+        "local": "Sambú",
+        "en": "Sambu",
+        "slug": "sambu-pa0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA06",
+        "level": 1,
+        "name": {
+          "local": "Emberá",
+          "en": "Embera",
+          "slug": "embera-pa06"
+        }
+      },
+      {
+        "id": "PA0602",
+        "level": 2,
+        "name": {
+          "local": "Sambú",
+          "en": "Sambu",
+          "slug": "sambu-pa0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.783",
+      "lon": "-78.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA060202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Sábalo",
+      "en": "Rio Sabalo",
+      "slug": "rio-sabalo-pa060202"
+    },
+    "code": {
+      "id": "PA060202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0602",
+      "level": 2,
+      "name": {
+        "local": "Sambú",
+        "en": "Sambu",
+        "slug": "sambu-pa0602"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA06",
+        "level": 1,
+        "name": {
+          "local": "Emberá",
+          "en": "Embera",
+          "slug": "embera-pa06"
+        }
+      },
+      {
+        "id": "PA0602",
+        "level": 2,
+        "name": {
+          "local": "Sambú",
+          "en": "Sambu",
+          "slug": "sambu-pa0602"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.881",
+      "lon": "-78.234"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

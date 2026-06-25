@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA090501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Asientos",
+      "en": "Los Asientos",
+      "slug": "los-asientos-pa090501"
+    },
+    "code": {
+      "id": "PA090501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0905",
+      "level": 2,
+      "name": {
+        "local": "Pedasí",
+        "en": "Pedasi",
+        "slug": "pedasi-pa0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0905",
+        "level": 2,
+        "name": {
+          "local": "Pedasí",
+          "en": "Pedasi",
+          "slug": "pedasi-pa0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.502",
+      "lon": "-80.125"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Mariabé",
+      "en": "Mariabe",
+      "slug": "mariabe-pa090502"
+    },
+    "code": {
+      "id": "PA090502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0905",
+      "level": 2,
+      "name": {
+        "local": "Pedasí",
+        "en": "Pedasi",
+        "slug": "pedasi-pa0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0905",
+        "level": 2,
+        "name": {
+          "local": "Pedasí",
+          "en": "Pedasi",
+          "slug": "pedasi-pa0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.593",
+      "lon": "-80.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Oria Arriba",
+      "en": "Oria Arriba",
+      "slug": "oria-arriba-pa090503"
+    },
+    "code": {
+      "id": "PA090503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0905",
+      "level": 2,
+      "name": {
+        "local": "Pedasí",
+        "en": "Pedasi",
+        "slug": "pedasi-pa0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0905",
+        "level": 2,
+        "name": {
+          "local": "Pedasí",
+          "en": "Pedasi",
+          "slug": "pedasi-pa0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.485",
+      "lon": "-80.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pedasí",
+      "en": "Pedasi",
+      "slug": "pedasi-pa090504"
+    },
+    "code": {
+      "id": "PA090504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0905",
+      "level": 2,
+      "name": {
+        "local": "Pedasí",
+        "en": "Pedasi",
+        "slug": "pedasi-pa0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0905",
+        "level": 2,
+        "name": {
+          "local": "Pedasí",
+          "en": "Pedasi",
+          "slug": "pedasi-pa0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.503",
+      "lon": "-80.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Purio",
+      "en": "Purio",
+      "slug": "purio-pa090505"
+    },
+    "code": {
+      "id": "PA090505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0905",
+      "level": 2,
+      "name": {
+        "local": "Pedasí",
+        "en": "Pedasi",
+        "slug": "pedasi-pa0905"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0905",
+        "level": 2,
+        "name": {
+          "local": "Pedasí",
+          "en": "Pedasi",
+          "slug": "pedasi-pa0905"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.6",
+      "lon": "-80.076"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,13 @@
+id,name.local,name.en,name.slug,code.id,children_count.corregimiento,geo.lat,geo.lon
+PA1301,Atalaya,Atalaya,atalaya-pa1301,PA1301,5,8.025,-80.885
+PA1302,Calobre,Calobre,calobre-pa1302,PA1302,12,8.381,-80.811
+PA1303,Cañazas,Canazas,canazas-pa1303,PA1303,6,8.399,-81.243
+PA1304,La Mesa,La Mesa,la-mesa-pa1304,PA1304,5,8.172,-81.216
+PA1305,Las Palmas,Las Palmas,las-palmas-pa1305,PA1305,12,8.119,-81.494
+PA1306,Mariato,Mariato,mariato-pa1306,PA1306,4,7.482,-80.837
+PA1307,Montijo,Montijo,montijo-pa1307,PA1307,5,7.483,-81.797
+PA1308,Río de Jesús,Rio de Jesus,rio-de-jesus-pa1308,PA1308,5,7.969,-81.153
+PA1309,San Francisco,San Francisco,san-francisco-pa1309,PA1309,5,8.301,-80.973
+PA1310,Santa Fe,Santa Fe,santa-fe-pa1310,PA1310,7,8.648,-80.985
+PA1311,Santiago,Santiago,santiago-pa1311,PA1311,8,8.004,-80.972
+PA1312,Soná,Sona,sona-pa1312,PA1312,10,7.888,-81.345

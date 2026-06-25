@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA010301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chiriquí Grande",
+      "en": "Chiriqui Grande",
+      "slug": "chiriqui-grande-pa010301"
+    },
+    "code": {
+      "id": "PA010301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0103",
+      "level": 2,
+      "name": {
+        "local": "Chiriquí Grande",
+        "en": "Chiriqui Grande",
+        "slug": "chiriqui-grande-pa0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0103",
+        "level": 2,
+        "name": {
+          "local": "Chiriquí Grande",
+          "en": "Chiriqui Grande",
+          "slug": "chiriqui-grande-pa0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.927",
+      "lon": "-82.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Miramar",
+      "en": "Miramar",
+      "slug": "miramar-pa010302"
+    },
+    "code": {
+      "id": "PA010302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0103",
+      "level": 2,
+      "name": {
+        "local": "Chiriquí Grande",
+        "en": "Chiriqui Grande",
+        "slug": "chiriqui-grande-pa0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0103",
+        "level": 2,
+        "name": {
+          "local": "Chiriquí Grande",
+          "en": "Chiriqui Grande",
+          "slug": "chiriqui-grande-pa0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.978",
+      "lon": "-82.223"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Punta Peña",
+      "en": "Punta Pena",
+      "slug": "punta-pena-pa010303"
+    },
+    "code": {
+      "id": "PA010303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0103",
+      "level": 2,
+      "name": {
+        "local": "Chiriquí Grande",
+        "en": "Chiriqui Grande",
+        "slug": "chiriqui-grande-pa0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0103",
+        "level": 2,
+        "name": {
+          "local": "Chiriquí Grande",
+          "en": "Chiriqui Grande",
+          "slug": "chiriqui-grande-pa0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.887",
+      "lon": "-82.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Punta Robalo",
+      "en": "Punta Robalo",
+      "slug": "punta-robalo-pa010304"
+    },
+    "code": {
+      "id": "PA010304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0103",
+      "level": 2,
+      "name": {
+        "local": "Chiriquí Grande",
+        "en": "Chiriqui Grande",
+        "slug": "chiriqui-grande-pa0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0103",
+        "level": 2,
+        "name": {
+          "local": "Chiriquí Grande",
+          "en": "Chiriqui Grande",
+          "slug": "chiriqui-grande-pa0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.065",
+      "lon": "-82.264"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA010305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Rambala",
+      "en": "Rambala",
+      "slug": "rambala-pa010305"
+    },
+    "code": {
+      "id": "PA010305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0103",
+      "level": 2,
+      "name": {
+        "local": "Chiriquí Grande",
+        "en": "Chiriqui Grande",
+        "slug": "chiriqui-grande-pa0103"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA01",
+        "level": 1,
+        "name": {
+          "local": "Bocas del Toro",
+          "en": "Bocas del Toro",
+          "slug": "bocas-del-toro-pa01"
+        }
+      },
+      {
+        "id": "PA0103",
+        "level": 2,
+        "name": {
+          "local": "Chiriquí Grande",
+          "en": "Chiriqui Grande",
+          "slug": "chiriqui-grande-pa0103"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.946",
+      "lon": "-82.18"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

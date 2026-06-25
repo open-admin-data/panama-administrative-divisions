@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PA020701",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Dolega",
+      "en": "Dolega",
+      "slug": "dolega-pa020701"
+    },
+    "code": {
+      "id": "PA020701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0207",
+      "level": 2,
+      "name": {
+        "local": "Dolega",
+        "en": "Dolega",
+        "slug": "dolega-pa0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0207",
+        "level": 2,
+        "name": {
+          "local": "Dolega",
+          "en": "Dolega",
+          "slug": "dolega-pa0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.54",
+      "lon": "-82.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020702",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Dos Ríos",
+      "en": "Dos Rios",
+      "slug": "dos-rios-pa020702"
+    },
+    "code": {
+      "id": "PA020702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0207",
+      "level": 2,
+      "name": {
+        "local": "Dolega",
+        "en": "Dolega",
+        "slug": "dolega-pa0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0207",
+        "level": 2,
+        "name": {
+          "local": "Dolega",
+          "en": "Dolega",
+          "slug": "dolega-pa0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.542",
+      "lon": "-82.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020703",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Anastacios",
+      "en": "Los Anastacios",
+      "slug": "los-anastacios-pa020703"
+    },
+    "code": {
+      "id": "PA020703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0207",
+      "level": 2,
+      "name": {
+        "local": "Dolega",
+        "en": "Dolega",
+        "slug": "dolega-pa0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0207",
+        "level": 2,
+        "name": {
+          "local": "Dolega",
+          "en": "Dolega",
+          "slug": "dolega-pa0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.524",
+      "lon": "-82.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020705",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Potrerillos",
+      "en": "Potrerillos",
+      "slug": "potrerillos-pa020705"
+    },
+    "code": {
+      "id": "PA020705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0207",
+      "level": 2,
+      "name": {
+        "local": "Dolega",
+        "en": "Dolega",
+        "slug": "dolega-pa0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0207",
+        "level": 2,
+        "name": {
+          "local": "Dolega",
+          "en": "Dolega",
+          "slug": "dolega-pa0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.712",
+      "lon": "-82.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020704",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Potrerillos Abajo",
+      "en": "Potrerillos Abajo",
+      "slug": "potrerillos-abajo-pa020704"
+    },
+    "code": {
+      "id": "PA020704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0207",
+      "level": 2,
+      "name": {
+        "local": "Dolega",
+        "en": "Dolega",
+        "slug": "dolega-pa0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0207",
+        "level": 2,
+        "name": {
+          "local": "Dolega",
+          "en": "Dolega",
+          "slug": "dolega-pa0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.635",
+      "lon": "-82.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020706",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Rovira",
+      "en": "Rovira",
+      "slug": "rovira-pa020706"
+    },
+    "code": {
+      "id": "PA020706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0207",
+      "level": 2,
+      "name": {
+        "local": "Dolega",
+        "en": "Dolega",
+        "slug": "dolega-pa0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0207",
+        "level": 2,
+        "name": {
+          "local": "Dolega",
+          "en": "Dolega",
+          "slug": "dolega-pa0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.684",
+      "lon": "-82.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020707",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tinajas",
+      "en": "Tinajas",
+      "slug": "tinajas-pa020707"
+    },
+    "code": {
+      "id": "PA020707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0207",
+      "level": 2,
+      "name": {
+        "local": "Dolega",
+        "en": "Dolega",
+        "slug": "dolega-pa0207"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0207",
+        "level": 2,
+        "name": {
+          "local": "Dolega",
+          "en": "Dolega",
+          "slug": "dolega-pa0207"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.557",
+      "lon": "-82.468"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

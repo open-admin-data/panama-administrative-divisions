@@ -1,0 +1,47 @@
+{
+  "id": "PA1002",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Mironó",
+    "en": "Mirono",
+    "slug": "mirono-pa1002"
+  },
+  "code": {
+    "id": "PA1002",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA10",
+    "level": 1,
+    "name": {
+      "local": "Ngöbe Buglé",
+      "en": "Ngobe Bugle",
+      "slug": "ngobe-bugle-pa10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.492",
+    "lon": "-81.863"
+  },
+  "metadata": {},
+  "source": {}
+}

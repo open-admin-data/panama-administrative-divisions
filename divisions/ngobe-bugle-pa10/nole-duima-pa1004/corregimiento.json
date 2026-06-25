@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA100401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Iglesias",
+      "en": "Cerro Iglesias",
+      "slug": "cerro-iglesias-pa100401"
+    },
+    "code": {
+      "id": "PA100401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1004",
+      "level": 2,
+      "name": {
+        "local": "Nole Duima",
+        "en": "Nole Duima",
+        "slug": "nole-duima-pa1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1004",
+        "level": 2,
+        "name": {
+          "local": "Nole Duima",
+          "en": "Nole Duima",
+          "slug": "nole-duima-pa1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.298",
+      "lon": "-81.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hato Chamí",
+      "en": "Hato Chami",
+      "slug": "hato-chami-pa100402"
+    },
+    "code": {
+      "id": "PA100402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1004",
+      "level": 2,
+      "name": {
+        "local": "Nole Duima",
+        "en": "Nole Duima",
+        "slug": "nole-duima-pa1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1004",
+        "level": 2,
+        "name": {
+          "local": "Nole Duima",
+          "en": "Nole Duima",
+          "slug": "nole-duima-pa1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.408",
+      "lon": "-81.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Jädeberi",
+      "en": "Jadeberi",
+      "slug": "jadeberi-pa100403"
+    },
+    "code": {
+      "id": "PA100403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1004",
+      "level": 2,
+      "name": {
+        "local": "Nole Duima",
+        "en": "Nole Duima",
+        "slug": "nole-duima-pa1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1004",
+        "level": 2,
+        "name": {
+          "local": "Nole Duima",
+          "en": "Nole Duima",
+          "slug": "nole-duima-pa1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.503",
+      "lon": "-81.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Lajero",
+      "en": "Lajero",
+      "slug": "lajero-pa100404"
+    },
+    "code": {
+      "id": "PA100404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1004",
+      "level": 2,
+      "name": {
+        "local": "Nole Duima",
+        "en": "Nole Duima",
+        "slug": "nole-duima-pa1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1004",
+        "level": 2,
+        "name": {
+          "local": "Nole Duima",
+          "en": "Nole Duima",
+          "slug": "nole-duima-pa1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.283",
+      "lon": "-81.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Susama",
+      "en": "Susama",
+      "slug": "susama-pa100405"
+    },
+    "code": {
+      "id": "PA100405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1004",
+      "level": 2,
+      "name": {
+        "local": "Nole Duima",
+        "en": "Nole Duima",
+        "slug": "nole-duima-pa1004"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1004",
+        "level": 2,
+        "name": {
+          "local": "Nole Duima",
+          "en": "Nole Duima",
+          "slug": "nole-duima-pa1004"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.346",
+      "lon": "-81.785"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

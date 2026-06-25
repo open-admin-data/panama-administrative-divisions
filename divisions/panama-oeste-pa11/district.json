@@ -1,0 +1,237 @@
+[
+  {
+    "id": "PA1101",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Arraiján",
+      "en": "Arraijan",
+      "slug": "arraijan-pa1101"
+    },
+    "code": {
+      "id": "PA1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.989",
+      "lon": "-79.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1102",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Capira",
+      "en": "Capira",
+      "slug": "capira-pa1102"
+    },
+    "code": {
+      "id": "PA1102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.807",
+      "lon": "-80.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1103",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chame",
+      "en": "Chame",
+      "slug": "chame-pa1103"
+    },
+    "code": {
+      "id": "PA1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 11
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.61",
+      "lon": "-79.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1104",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Chorrera",
+      "en": "La Chorrera",
+      "slug": "la-chorrera-pa1104"
+    },
+    "code": {
+      "id": "PA1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.979",
+      "lon": "-79.872"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1105",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-pa1105"
+    },
+    "code": {
+      "id": "PA1105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.52",
+      "lon": "-79.999"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

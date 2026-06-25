@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA090601",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cañafístulo",
+      "en": "El Canafistulo",
+      "slug": "el-canafistulo-pa090601"
+    },
+    "code": {
+      "id": "PA090601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0906",
+      "level": 2,
+      "name": {
+        "local": "Pocrí",
+        "en": "Pocri",
+        "slug": "pocri-pa0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0906",
+        "level": 2,
+        "name": {
+          "local": "Pocrí",
+          "en": "Pocri",
+          "slug": "pocri-pa0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.601",
+      "lon": "-80.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090602",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Lajamina",
+      "en": "Lajamina",
+      "slug": "lajamina-pa090602"
+    },
+    "code": {
+      "id": "PA090602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0906",
+      "level": 2,
+      "name": {
+        "local": "Pocrí",
+        "en": "Pocri",
+        "slug": "pocri-pa0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0906",
+        "level": 2,
+        "name": {
+          "local": "Pocrí",
+          "en": "Pocri",
+          "slug": "pocri-pa0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.572",
+      "lon": "-80.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090603",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Paraíso",
+      "en": "Paraiso",
+      "slug": "paraiso-pa090603"
+    },
+    "code": {
+      "id": "PA090603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0906",
+      "level": 2,
+      "name": {
+        "local": "Pocrí",
+        "en": "Pocri",
+        "slug": "pocri-pa0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0906",
+        "level": 2,
+        "name": {
+          "local": "Pocrí",
+          "en": "Pocri",
+          "slug": "pocri-pa0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.698",
+      "lon": "-80.149"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090604",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Paritilla",
+      "en": "Paritilla",
+      "slug": "paritilla-pa090604"
+    },
+    "code": {
+      "id": "PA090604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0906",
+      "level": 2,
+      "name": {
+        "local": "Pocrí",
+        "en": "Pocri",
+        "slug": "pocri-pa0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0906",
+        "level": 2,
+        "name": {
+          "local": "Pocrí",
+          "en": "Pocri",
+          "slug": "pocri-pa0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.582",
+      "lon": "-80.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090605",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pocrí",
+      "en": "Pocri",
+      "slug": "pocri-pa090605"
+    },
+    "code": {
+      "id": "PA090605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0906",
+      "level": 2,
+      "name": {
+        "local": "Pocrí",
+        "en": "Pocri",
+        "slug": "pocri-pa0906"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0906",
+        "level": 2,
+        "name": {
+          "local": "Pocrí",
+          "en": "Pocri",
+          "slug": "pocri-pa0906"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.654",
+      "lon": "-80.114"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

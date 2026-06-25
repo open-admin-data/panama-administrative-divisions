@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PA070501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cabuya",
+      "en": "Cabuya",
+      "slug": "cabuya-pa070501"
+    },
+    "code": {
+      "id": "PA070501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0705",
+      "level": 2,
+      "name": {
+        "local": "Parita",
+        "en": "Parita",
+        "slug": "parita-pa0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0705",
+        "level": 2,
+        "name": {
+          "local": "Parita",
+          "en": "Parita",
+          "slug": "parita-pa0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.005",
+      "lon": "-80.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano de la Cruz",
+      "en": "Llano de la Cruz",
+      "slug": "llano-de-la-cruz-pa070502"
+    },
+    "code": {
+      "id": "PA070502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0705",
+      "level": 2,
+      "name": {
+        "local": "Parita",
+        "en": "Parita",
+        "slug": "parita-pa0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0705",
+        "level": 2,
+        "name": {
+          "local": "Parita",
+          "en": "Parita",
+          "slug": "parita-pa0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.945",
+      "lon": "-80.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Castillos",
+      "en": "Los Castillos",
+      "slug": "los-castillos-pa070503"
+    },
+    "code": {
+      "id": "PA070503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0705",
+      "level": 2,
+      "name": {
+        "local": "Parita",
+        "en": "Parita",
+        "slug": "parita-pa0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0705",
+        "level": 2,
+        "name": {
+          "local": "Parita",
+          "en": "Parita",
+          "slug": "parita-pa0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.967",
+      "lon": "-80.62"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "París",
+      "en": "Paris",
+      "slug": "paris-pa070504"
+    },
+    "code": {
+      "id": "PA070504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0705",
+      "level": 2,
+      "name": {
+        "local": "Parita",
+        "en": "Parita",
+        "slug": "parita-pa0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0705",
+        "level": 2,
+        "name": {
+          "local": "Parita",
+          "en": "Parita",
+          "slug": "parita-pa0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.063",
+      "lon": "-80.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Parita",
+      "en": "Parita",
+      "slug": "parita-pa070505"
+    },
+    "code": {
+      "id": "PA070505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0705",
+      "level": 2,
+      "name": {
+        "local": "Parita",
+        "en": "Parita",
+        "slug": "parita-pa0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0705",
+        "level": 2,
+        "name": {
+          "local": "Parita",
+          "en": "Parita",
+          "slug": "parita-pa0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.016",
+      "lon": "-80.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070506",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Portobelillo",
+      "en": "Portobelillo",
+      "slug": "portobelillo-pa070506"
+    },
+    "code": {
+      "id": "PA070506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0705",
+      "level": 2,
+      "name": {
+        "local": "Parita",
+        "en": "Parita",
+        "slug": "parita-pa0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0705",
+        "level": 2,
+        "name": {
+          "local": "Parita",
+          "en": "Parita",
+          "slug": "parita-pa0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.999",
+      "lon": "-80.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070507",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Potuga",
+      "en": "Potuga",
+      "slug": "potuga-pa070507"
+    },
+    "code": {
+      "id": "PA070507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0705",
+      "level": 2,
+      "name": {
+        "local": "Parita",
+        "en": "Parita",
+        "slug": "parita-pa0705"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0705",
+        "level": 2,
+        "name": {
+          "local": "Parita",
+          "en": "Parita",
+          "slug": "parita-pa0705"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.045",
+      "lon": "-80.614"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

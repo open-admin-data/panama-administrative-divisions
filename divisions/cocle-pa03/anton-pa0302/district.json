@@ -1,0 +1,47 @@
+{
+  "id": "PA0302",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Antón",
+    "en": "Anton",
+    "slug": "anton-pa0302"
+  },
+  "code": {
+    "id": "PA0302",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA03",
+    "level": 1,
+    "name": {
+      "local": "Coclé",
+      "en": "Cocle",
+      "slug": "cocle-pa03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.464",
+    "lon": "-80.199"
+  },
+  "metadata": {},
+  "source": {}
+}

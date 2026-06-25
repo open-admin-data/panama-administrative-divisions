@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA020901",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Nancito",
+      "en": "El Nancito",
+      "slug": "el-nancito-pa020901"
+    },
+    "code": {
+      "id": "PA020901",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0209",
+      "level": 2,
+      "name": {
+        "local": "Remedios",
+        "en": "Remedios",
+        "slug": "remedios-pa0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0209",
+        "level": 2,
+        "name": {
+          "local": "Remedios",
+          "en": "Remedios",
+          "slug": "remedios-pa0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.243",
+      "lon": "-81.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020902",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Porvenir",
+      "en": "El Porvenir",
+      "slug": "el-porvenir-pa020902"
+    },
+    "code": {
+      "id": "PA020902",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0209",
+      "level": 2,
+      "name": {
+        "local": "Remedios",
+        "en": "Remedios",
+        "slug": "remedios-pa0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0209",
+        "level": 2,
+        "name": {
+          "local": "Remedios",
+          "en": "Remedios",
+          "slug": "remedios-pa0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.264",
+      "lon": "-81.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020903",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Puerto",
+      "en": "El Puerto",
+      "slug": "el-puerto-pa020903"
+    },
+    "code": {
+      "id": "PA020903",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0209",
+      "level": 2,
+      "name": {
+        "local": "Remedios",
+        "en": "Remedios",
+        "slug": "remedios-pa0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0209",
+        "level": 2,
+        "name": {
+          "local": "Remedios",
+          "en": "Remedios",
+          "slug": "remedios-pa0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.181",
+      "lon": "-81.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020904",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Remedios",
+      "en": "Remedios",
+      "slug": "remedios-pa020904"
+    },
+    "code": {
+      "id": "PA020904",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0209",
+      "level": 2,
+      "name": {
+        "local": "Remedios",
+        "en": "Remedios",
+        "slug": "remedios-pa0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0209",
+        "level": 2,
+        "name": {
+          "local": "Remedios",
+          "en": "Remedios",
+          "slug": "remedios-pa0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.21",
+      "lon": "-81.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020905",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Lucía",
+      "en": "Santa Lucia",
+      "slug": "santa-lucia-pa020905"
+    },
+    "code": {
+      "id": "PA020905",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0209",
+      "level": 2,
+      "name": {
+        "local": "Remedios",
+        "en": "Remedios",
+        "slug": "remedios-pa0209"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0209",
+        "level": 2,
+        "name": {
+          "local": "Remedios",
+          "en": "Remedios",
+          "slug": "remedios-pa0209"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.248",
+      "lon": "-81.789"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

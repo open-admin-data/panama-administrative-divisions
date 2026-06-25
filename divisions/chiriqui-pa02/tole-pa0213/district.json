@@ -1,0 +1,47 @@
+{
+  "id": "PA0213",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tolé",
+    "en": "Tole",
+    "slug": "tole-pa0213"
+  },
+  "code": {
+    "id": "PA0213",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.19",
+    "lon": "-81.665"
+  },
+  "metadata": {},
+  "source": {}
+}

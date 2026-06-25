@@ -1,0 +1,47 @@
+{
+  "id": "PA0905",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pedasí",
+    "en": "Pedasi",
+    "slug": "pedasi-pa0905"
+  },
+  "code": {
+    "id": "PA0905",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA09",
+    "level": 1,
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-pa09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.529",
+    "lon": "-80.071"
+  },
+  "metadata": {},
+  "source": {}
+}

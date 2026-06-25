@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA100201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cascabel",
+      "en": "Cascabel",
+      "slug": "cascabel-pa100201"
+    },
+    "code": {
+      "id": "PA100201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.571",
+      "lon": "-81.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hato Corotú",
+      "en": "Hato Corotu",
+      "slug": "hato-corotu-pa100202"
+    },
+    "code": {
+      "id": "PA100202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.349",
+      "lon": "-81.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hato Culantro",
+      "en": "Hato Culantro",
+      "slug": "hato-culantro-pa100203"
+    },
+    "code": {
+      "id": "PA100203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.457",
+      "lon": "-81.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hato Jobo",
+      "en": "Hato Jobo",
+      "slug": "hato-jobo-pa100204"
+    },
+    "code": {
+      "id": "PA100204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.398",
+      "lon": "-81.89"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hato Julí",
+      "en": "Hato Juli",
+      "slug": "hato-juli-pa100205"
+    },
+    "code": {
+      "id": "PA100205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.348",
+      "lon": "-81.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hato Pilón",
+      "en": "Hato Pilon",
+      "slug": "hato-pilon-pa100206"
+    },
+    "code": {
+      "id": "PA100206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.38",
+      "lon": "-81.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Quebrada de Loro",
+      "en": "Quebrada de Loro",
+      "slug": "quebrada-de-loro-pa100207"
+    },
+    "code": {
+      "id": "PA100207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.354",
+      "lon": "-81.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Salto Dupí",
+      "en": "Salto Dupi",
+      "slug": "salto-dupi-pa100208"
+    },
+    "code": {
+      "id": "PA100208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1002",
+      "level": 2,
+      "name": {
+        "local": "Mironó",
+        "en": "Mirono",
+        "slug": "mirono-pa1002"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1002",
+        "level": 2,
+        "name": {
+          "local": "Mironó",
+          "en": "Mirono",
+          "slug": "mirono-pa1002"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.351",
+      "lon": "-81.882"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

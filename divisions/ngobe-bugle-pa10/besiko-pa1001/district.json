@@ -1,0 +1,47 @@
+{
+  "id": "PA1001",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Besiko",
+    "en": "Besiko",
+    "slug": "besiko-pa1001"
+  },
+  "code": {
+    "id": "PA1001",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA10",
+    "level": 1,
+    "name": {
+      "local": "Ngöbe Buglé",
+      "en": "Ngobe Bugle",
+      "slug": "ngobe-bugle-pa10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.547",
+    "lon": "-82.017"
+  },
+  "metadata": {},
+  "source": {}
+}

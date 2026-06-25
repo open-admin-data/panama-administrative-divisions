@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA120301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Brujas",
+      "en": "Brujas",
+      "slug": "brujas-pa120301"
+    },
+    "code": {
+      "id": "PA120301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1203",
+      "level": 2,
+      "name": {
+        "local": "Chimán",
+        "en": "Chiman",
+        "slug": "chiman-pa1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1203",
+        "level": 2,
+        "name": {
+          "local": "Chimán",
+          "en": "Chiman",
+          "slug": "chiman-pa1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.571",
+      "lon": "-78.521"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chimán",
+      "en": "Chiman",
+      "slug": "chiman-pa120302"
+    },
+    "code": {
+      "id": "PA120302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1203",
+      "level": 2,
+      "name": {
+        "local": "Chimán",
+        "en": "Chiman",
+        "slug": "chiman-pa1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1203",
+        "level": 2,
+        "name": {
+          "local": "Chimán",
+          "en": "Chiman",
+          "slug": "chiman-pa1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.759",
+      "lon": "-78.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Gonzalo Vasquez",
+      "en": "Gonzalo Vasquez",
+      "slug": "gonzalo-vasquez-pa120303"
+    },
+    "code": {
+      "id": "PA120303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1203",
+      "level": 2,
+      "name": {
+        "local": "Chimán",
+        "en": "Chiman",
+        "slug": "chiman-pa1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1203",
+        "level": 2,
+        "name": {
+          "local": "Chimán",
+          "en": "Chiman",
+          "slug": "chiman-pa1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.419",
+      "lon": "-78.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pasiga",
+      "en": "Pasiga",
+      "slug": "pasiga-pa120304"
+    },
+    "code": {
+      "id": "PA120304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1203",
+      "level": 2,
+      "name": {
+        "local": "Chimán",
+        "en": "Chiman",
+        "slug": "chiman-pa1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1203",
+        "level": 2,
+        "name": {
+          "local": "Chimán",
+          "en": "Chiman",
+          "slug": "chiman-pa1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.896",
+      "lon": "-78.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Unión Santeña",
+      "en": "Union Santena",
+      "slug": "union-santena-pa120305"
+    },
+    "code": {
+      "id": "PA120305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1203",
+      "level": 2,
+      "name": {
+        "local": "Chimán",
+        "en": "Chiman",
+        "slug": "chiman-pa1203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1203",
+        "level": 2,
+        "name": {
+          "local": "Chimán",
+          "en": "Chiman",
+          "slug": "chiman-pa1203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.817",
+      "lon": "-78.673"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

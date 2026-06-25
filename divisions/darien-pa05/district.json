@@ -1,0 +1,96 @@
+[
+  {
+    "id": "PA0501",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Chepigana",
+      "en": "Chepigana",
+      "slug": "chepigana-pa0501"
+    },
+    "code": {
+      "id": "PA0501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA05",
+      "level": 1,
+      "name": {
+        "local": "Darién",
+        "en": "Darien",
+        "slug": "darien-pa05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 16
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.078",
+      "lon": "-77.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0502",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Pinogana",
+      "en": "Pinogana",
+      "slug": "pinogana-pa0502"
+    },
+    "code": {
+      "id": "PA0502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA05",
+      "level": 1,
+      "name": {
+        "local": "Darién",
+        "en": "Darien",
+        "slug": "darien-pa05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.303",
+      "lon": "-77.815"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

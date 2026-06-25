@@ -1,0 +1,47 @@
+{
+  "id": "PA1004",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nole Duima",
+    "en": "Nole Duima",
+    "slug": "nole-duima-pa1004"
+  },
+  "code": {
+    "id": "PA1004",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA10",
+    "level": 1,
+    "name": {
+      "local": "Ngöbe Buglé",
+      "en": "Ngobe Bugle",
+      "slug": "ngobe-bugle-pa10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.418",
+    "lon": "-81.768"
+  },
+  "metadata": {},
+  "source": {}
+}

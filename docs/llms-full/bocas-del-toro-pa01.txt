@@ -1,0 +1,84 @@
+# Bocas del Toro — Panama Administrative Divisions
+
+> 3 districts, 15 corregimientos
+> Code: PA01
+> Coordinates: 9.222, -82.65
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Bocas del Toro
+
+Code: PA0101, Coordinates: 9.128, -82.37
+Corregimientos: 5
+
+#### Bastimentos
+
+Code: PA010101, Coordinates: 9.304, -82.135
+
+#### Bocas del Toro
+
+Code: PA010102, Coordinates: 9.386, -82.27
+
+#### Cauchero
+
+Code: PA010103, Coordinates: 9.112, -82.382
+
+#### Punta Laurel
+
+Code: PA010104, Coordinates: 9.183, -82.132
+
+#### Tierra Oscura
+
+Code: PA010105, Coordinates: 9.188, -82.218
+
+### Changuinola
+
+Code: PA0102, Coordinates: 9.222, -82.65
+Corregimientos: 5
+
+#### Almirante
+
+Code: PA010201, Coordinates: 9.26, -82.41
+
+#### Changuinola
+
+Code: PA010202, Coordinates: 9.344, -82.516
+
+#### Guabito
+
+Code: PA010203, Coordinates: 9.389, -82.855
+
+#### Teribe
+
+Code: PA010204, Coordinates: 9.283, -82.747
+
+#### Valle del Risco
+
+Code: PA010205, Coordinates: 9.057, -82.629
+
+### Chiriquí Grande (Chiriqui Grande)
+
+Code: PA0103, Coordinates: 8.995, -82.249
+Corregimientos: 5
+
+#### Chiriquí Grande (Chiriqui Grande)
+
+Code: PA010301, Coordinates: 8.927, -82.045
+
+#### Miramar
+
+Code: PA010302, Coordinates: 8.978, -82.223
+
+#### Punta Peña (Punta Pena)
+
+Code: PA010303, Coordinates: 8.887, -82.174
+
+#### Punta Robalo
+
+Code: PA010304, Coordinates: 9.065, -82.264
+
+#### Rambala
+
+Code: PA010305, Coordinates: 8.946, -82.18
+

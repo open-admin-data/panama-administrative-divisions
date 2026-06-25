@@ -1,0 +1,272 @@
+# Ngobe Bugle — Panama Administrative Divisions
+
+> 7 districts, 57 corregimientos
+> Code: PA10
+> Coordinates: 8.723, -81.684
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Besiko
+
+Code: PA1001, Coordinates: 8.547, -82.017
+Corregimientos: 8
+
+#### Boca De Balsa
+
+Code: PA100101, Coordinates: 8.577, -82.031
+
+#### Camarón Arriba (Camaron Arriba)
+
+Code: PA100102, Coordinates: 8.389, -81.988
+
+#### Cerro Banco
+
+Code: PA100103, Coordinates: 8.465, -82.008
+
+#### Cerro De Patena
+
+Code: PA100104, Coordinates: 8.444, -81.928
+
+#### Emplanada de Chorcha
+
+Code: PA100105, Coordinates: 8.498, -82.147
+
+#### Nämnoni (Namnoni)
+
+Code: PA100106, Coordinates: 8.371, -81.96
+
+#### Niba
+
+Code: PA100107, Coordinates: 8.566, -81.944
+
+#### Soloy
+
+Code: PA100108, Coordinates: 8.55, -82.091
+
+### Kankintú (Kankintu)
+
+Code: PA1006, Coordinates: 8.813, -82.019
+Corregimientos: 8
+
+#### Bisira
+
+Code: PA100602, Coordinates: 8.915, -81.852
+
+#### Büri (Buri)
+
+Code: PA100601, Coordinates: 8.856, -82.267
+
+#### Guariviara
+
+Code: PA100603, Coordinates: 8.789, -82.019
+
+#### Guoroní (Guoroni)
+
+Code: PA100604, Coordinates: 8.695, -81.743
+
+#### Kankintú (Kankintu)
+
+Code: PA100605, Coordinates: 8.782, -81.87
+
+#### Mününi (Mununi)
+
+Code: PA100606, Coordinates: 8.568, -81.697
+
+#### Piedra Roja
+
+Code: PA100607, Coordinates: 8.581, -81.775
+
+#### Tuwai
+
+Code: PA100608, Coordinates: 9.015, -82.368
+
+### Kusapín (Kusapin)
+
+Code: PA1007, Coordinates: 8.85, -81.664
+Corregimientos: 7
+
+#### Bahía Azul (Bahia Azul)
+
+Code: PA100701, Coordinates: 9.065, -81.846
+
+#### Calavébora o Santa Catalina (Calavebora o Santa Catalina)
+
+Code: PA100702, Coordinates: 8.742, -81.305
+
+#### Kusapín (Kusapin)
+
+Code: PA100703, Coordinates: 9.158, -81.876
+
+#### Loma Yuca
+
+Code: PA100704, Coordinates: 8.669, -81.411
+
+#### Río Chiriquí (Rio Chiriqui)
+
+Code: PA100705, Coordinates: 8.812, -81.614
+
+#### Tobobe
+
+Code: PA100706, Coordinates: 8.928, -81.721
+
+#### Valle Bonito
+
+Code: PA100707, Coordinates: 8.602, -81.295
+
+### Mironó (Mirono)
+
+Code: PA1002, Coordinates: 8.492, -81.863
+Corregimientos: 8
+
+#### Cascabel
+
+Code: PA100201, Coordinates: 8.571, -81.863
+
+#### Hato Corotú (Hato Corotu)
+
+Code: PA100202, Coordinates: 8.349, -81.948
+
+#### Hato Culantro
+
+Code: PA100203, Coordinates: 8.457, -81.857
+
+#### Hato Jobo
+
+Code: PA100204, Coordinates: 8.398, -81.89
+
+#### Hato Julí (Hato Juli)
+
+Code: PA100205, Coordinates: 8.348, -81.844
+
+#### Hato Pilón (Hato Pilon)
+
+Code: PA100206, Coordinates: 8.38, -81.83
+
+#### Quebrada de Loro
+
+Code: PA100207, Coordinates: 8.354, -81.92
+
+#### Salto Dupí (Salto Dupi)
+
+Code: PA100208, Coordinates: 8.351, -81.882
+
+### Müna (Muna)
+
+Code: PA1003, Coordinates: 8.449, -81.638
+Corregimientos: 12
+
+#### Alto Caballero
+
+Code: PA100301, Coordinates: 8.318, -81.689
+
+#### Bakama
+
+Code: PA100302, Coordinates: 8.284, -81.602
+
+#### Cerro Caña (Cerro Cana)
+
+Code: PA100303, Coordinates: 8.336, -81.635
+
+#### Cerro Puerco
+
+Code: PA100304, Coordinates: 8.332, -81.744
+
+#### Chichica
+
+Code: PA100305, Coordinates: 8.372, -81.664
+
+#### Krüa (Krua)
+
+Code: PA100306, Coordinates: 8.544, -81.549
+
+#### Maraca
+
+Code: PA100307, Coordinates: 8.39, -81.728
+
+#### Nibra
+
+Code: PA100308, Coordinates: 8.315, -81.588
+
+#### Peña Blanca (Pena Blanca)
+
+Code: PA100309, Coordinates: 8.485, -81.683
+
+#### Roka
+
+Code: PA100310, Coordinates: 8.504, -81.61
+
+#### Sitio Prado
+
+Code: PA100311, Coordinates: 8.421, -81.572
+
+#### Umani
+
+Code: PA100312, Coordinates: 8.299, -81.716
+
+### Nole Duima
+
+Code: PA1004, Coordinates: 8.418, -81.768
+Corregimientos: 5
+
+#### Cerro Iglesias
+
+Code: PA100401, Coordinates: 8.298, -81.789
+
+#### Hato Chamí (Hato Chami)
+
+Code: PA100402, Coordinates: 8.408, -81.767
+
+#### Jädeberi (Jadeberi)
+
+Code: PA100403, Coordinates: 8.503, -81.786
+
+#### Lajero
+
+Code: PA100404, Coordinates: 8.283, -81.762
+
+#### Susama
+
+Code: PA100405, Coordinates: 8.346, -81.785
+
+### Ñürüm (Nurum)
+
+Code: PA1005, Coordinates: 8.521, -81.439
+Corregimientos: 9
+
+#### Agua De Salud
+
+Code: PA100501, Coordinates: 8.51, -81.435
+
+#### Alto de Jesús (Alto de Jesus)
+
+Code: PA100502, Coordinates: 8.282, -81.466
+
+#### Buenos Aires
+
+Code: PA100503, Coordinates: 8.465, -81.506
+
+#### Cerro Pelado
+
+Code: PA100504, Coordinates: 8.173, -81.537
+
+#### El Bale
+
+Code: PA100505, Coordinates: 8.364, -81.364
+
+#### El Paredón (El Paredon)
+
+Code: PA100506, Coordinates: 8.5, -81.213
+
+#### El Piro
+
+Code: PA100507, Coordinates: 8.239, -81.514
+
+#### Guayabito
+
+Code: PA100509, Coordinates: 8.58, -81.473
+
+#### Güibale (Guibale)
+
+Code: PA100508, Coordinates: 8.521, -81.377
+

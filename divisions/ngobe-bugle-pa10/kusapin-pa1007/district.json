@@ -1,0 +1,47 @@
+{
+  "id": "PA1007",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kusapín",
+    "en": "Kusapin",
+    "slug": "kusapin-pa1007"
+  },
+  "code": {
+    "id": "PA1007",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA10",
+    "level": 1,
+    "name": {
+      "local": "Ngöbe Buglé",
+      "en": "Ngobe Bugle",
+      "slug": "ngobe-bugle-pa10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.85",
+    "lon": "-81.664"
+  },
+  "metadata": {},
+  "source": {}
+}

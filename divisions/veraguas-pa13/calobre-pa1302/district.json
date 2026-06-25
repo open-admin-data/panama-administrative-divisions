@@ -1,0 +1,47 @@
+{
+  "id": "PA1302",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Calobre",
+    "en": "Calobre",
+    "slug": "calobre-pa1302"
+  },
+  "code": {
+    "id": "PA1302",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA13",
+    "level": 1,
+    "name": {
+      "local": "Veraguas",
+      "en": "Veraguas",
+      "slug": "veraguas-pa13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.381",
+    "lon": "-80.811"
+  },
+  "metadata": {},
+  "source": {}
+}

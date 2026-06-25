@@ -1,0 +1,47 @@
+{
+  "id": "PA0703",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Los Pozos",
+    "en": "Los Pozos",
+    "slug": "los-pozos-pa0703"
+  },
+  "code": {
+    "id": "PA0703",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA07",
+    "level": 1,
+    "name": {
+      "local": "Herrera",
+      "en": "Herrera",
+      "slug": "herrera-pa07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA07",
+      "level": 1,
+      "name": {
+        "local": "Herrera",
+        "en": "Herrera",
+        "slug": "herrera-pa07"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.668",
+    "lon": "-80.654"
+  },
+  "metadata": {},
+  "source": {}
+}

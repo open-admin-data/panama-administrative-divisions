@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PA130501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro de Casa",
+      "en": "Cerro de Casa",
+      "slug": "cerro-de-casa-pa130501"
+    },
+    "code": {
+      "id": "PA130501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.132",
+      "lon": "-81.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Corozal",
+      "en": "Corozal",
+      "slug": "corozal-pa130502"
+    },
+    "code": {
+      "id": "PA130502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.092",
+      "lon": "-81.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El María",
+      "en": "El Maria",
+      "slug": "el-maria-pa130503"
+    },
+    "code": {
+      "id": "PA130503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.998",
+      "lon": "-81.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Prado",
+      "en": "El Prado",
+      "slug": "el-prado-pa130504"
+    },
+    "code": {
+      "id": "PA130504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.241",
+      "lon": "-81.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Rincón",
+      "en": "El Rincon",
+      "slug": "el-rincon-pa130505"
+    },
+    "code": {
+      "id": "PA130505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.231",
+      "lon": "-81.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130506",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Palmas",
+      "en": "Las Palmas",
+      "slug": "las-palmas-pa130506"
+    },
+    "code": {
+      "id": "PA130506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.161",
+      "lon": "-81.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130507",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Lolá",
+      "en": "Lola",
+      "slug": "lola-pa130507"
+    },
+    "code": {
+      "id": "PA130507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.102",
+      "lon": "-81.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130508",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pixvae",
+      "en": "Pixvae",
+      "slug": "pixvae-pa130508"
+    },
+    "code": {
+      "id": "PA130508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.882",
+      "lon": "-81.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130509",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Puerto Vidal",
+      "en": "Puerto Vidal",
+      "slug": "puerto-vidal-pa130509"
+    },
+    "code": {
+      "id": "PA130509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.018",
+      "lon": "-81.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130510",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Martín de Porres",
+      "en": "San Martin de Porres",
+      "slug": "san-martin-de-porres-pa130510"
+    },
+    "code": {
+      "id": "PA130510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.213",
+      "lon": "-81.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130511",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Viguí",
+      "en": "Vigui",
+      "slug": "vigui-pa130511"
+    },
+    "code": {
+      "id": "PA130511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.343",
+      "lon": "-81.483"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130512",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Zapotillo",
+      "en": "Zapotillo",
+      "slug": "zapotillo-pa130512"
+    },
+    "code": {
+      "id": "PA130512",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1305",
+      "level": 2,
+      "name": {
+        "local": "Las Palmas",
+        "en": "Las Palmas",
+        "slug": "las-palmas-pa1305"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1305",
+        "level": 2,
+        "name": {
+          "local": "Las Palmas",
+          "en": "Las Palmas",
+          "slug": "las-palmas-pa1305"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.976",
+      "lon": "-81.546"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

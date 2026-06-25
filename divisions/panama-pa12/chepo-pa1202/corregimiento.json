@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA120201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cañita",
+      "en": "Canita",
+      "slug": "canita-pa120201"
+    },
+    "code": {
+      "id": "PA120201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.287",
+      "lon": "-78.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chepillo",
+      "en": "Chepillo",
+      "slug": "chepillo-pa120202"
+    },
+    "code": {
+      "id": "PA120202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.95",
+      "lon": "-79.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chepo",
+      "en": "Chepo",
+      "slug": "chepo-pa120203"
+    },
+    "code": {
+      "id": "PA120203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.138",
+      "lon": "-79.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Llano",
+      "en": "El Llano",
+      "slug": "el-llano-pa120204"
+    },
+    "code": {
+      "id": "PA120204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.15",
+      "lon": "-78.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Kuna de Madungandí",
+      "en": "Kuna de Madungandi",
+      "slug": "kuna-de-madungandi-pa120205"
+    },
+    "code": {
+      "id": "PA120205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.149",
+      "lon": "-78.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Margaritas",
+      "en": "Las Margaritas",
+      "slug": "las-margaritas-pa120206"
+    },
+    "code": {
+      "id": "PA120206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.26",
+      "lon": "-79.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Cruz de Chinina",
+      "en": "Santa Cruz de Chinina",
+      "slug": "santa-cruz-de-chinina-pa120207"
+    },
+    "code": {
+      "id": "PA120207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.005",
+      "lon": "-78.98"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tortí",
+      "en": "Torti",
+      "slug": "torti-pa120208"
+    },
+    "code": {
+      "id": "PA120208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1202",
+      "level": 2,
+      "name": {
+        "local": "Chepo",
+        "en": "Chepo",
+        "slug": "chepo-pa1202"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1202",
+        "level": 2,
+        "name": {
+          "local": "Chepo",
+          "en": "Chepo",
+          "slug": "chepo-pa1202"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.96",
+      "lon": "-78.622"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

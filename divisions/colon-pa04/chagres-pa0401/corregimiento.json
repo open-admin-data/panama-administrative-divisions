@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PA040101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Achiote",
+      "en": "Achiote",
+      "slug": "achiote-pa040101"
+    },
+    "code": {
+      "id": "PA040101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0401",
+      "level": 2,
+      "name": {
+        "local": "Chagres",
+        "en": "Chagres",
+        "slug": "chagres-pa0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0401",
+        "level": 2,
+        "name": {
+          "local": "Chagres",
+          "en": "Chagres",
+          "slug": "chagres-pa0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.193",
+      "lon": "-80.041"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Guabo",
+      "en": "El Guabo",
+      "slug": "el-guabo-pa040102"
+    },
+    "code": {
+      "id": "PA040102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0401",
+      "level": 2,
+      "name": {
+        "local": "Chagres",
+        "en": "Chagres",
+        "slug": "chagres-pa0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0401",
+        "level": 2,
+        "name": {
+          "local": "Chagres",
+          "en": "Chagres",
+          "slug": "chagres-pa0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.106",
+      "lon": "-80.09"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Encantada",
+      "en": "La Encantada",
+      "slug": "la-encantada-pa040103"
+    },
+    "code": {
+      "id": "PA040103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0401",
+      "level": 2,
+      "name": {
+        "local": "Chagres",
+        "en": "Chagres",
+        "slug": "chagres-pa0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0401",
+        "level": 2,
+        "name": {
+          "local": "Chagres",
+          "en": "Chagres",
+          "slug": "chagres-pa0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.074",
+      "lon": "-80.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nuevo Chagres",
+      "en": "Nuevo Chagres",
+      "slug": "nuevo-chagres-pa040104"
+    },
+    "code": {
+      "id": "PA040104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0401",
+      "level": 2,
+      "name": {
+        "local": "Chagres",
+        "en": "Chagres",
+        "slug": "chagres-pa0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0401",
+        "level": 2,
+        "name": {
+          "local": "Chagres",
+          "en": "Chagres",
+          "slug": "chagres-pa0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.236",
+      "lon": "-80.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Palmas Bellas",
+      "en": "Palmas Bellas",
+      "slug": "palmas-bellas-pa040105"
+    },
+    "code": {
+      "id": "PA040105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0401",
+      "level": 2,
+      "name": {
+        "local": "Chagres",
+        "en": "Chagres",
+        "slug": "chagres-pa0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0401",
+        "level": 2,
+        "name": {
+          "local": "Chagres",
+          "en": "Chagres",
+          "slug": "chagres-pa0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.17",
+      "lon": "-80.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Piña",
+      "en": "Pina",
+      "slug": "pina-pa040106"
+    },
+    "code": {
+      "id": "PA040106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0401",
+      "level": 2,
+      "name": {
+        "local": "Chagres",
+        "en": "Chagres",
+        "slug": "chagres-pa0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0401",
+        "level": 2,
+        "name": {
+          "local": "Chagres",
+          "en": "Chagres",
+          "slug": "chagres-pa0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.256",
+      "lon": "-80.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA040107",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Salud",
+      "en": "Salud",
+      "slug": "salud-pa040107"
+    },
+    "code": {
+      "id": "PA040107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0401",
+      "level": 2,
+      "name": {
+        "local": "Chagres",
+        "en": "Chagres",
+        "slug": "chagres-pa0401"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA04",
+        "level": 1,
+        "name": {
+          "local": "Colón",
+          "en": "Colon",
+          "slug": "colon-pa04"
+        }
+      },
+      {
+        "id": "PA0401",
+        "level": 2,
+        "name": {
+          "local": "Chagres",
+          "en": "Chagres",
+          "slug": "chagres-pa0401"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.138",
+      "lon": "-80.151"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

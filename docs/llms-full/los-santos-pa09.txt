@@ -1,0 +1,360 @@
+# Los Santos — Panama Administrative Divisions
+
+> 7 districts, 79 corregimientos
+> Code: PA09
+> Coordinates: 7.616, -80.347
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Guararé (Guarare)
+
+Code: PA0901, Coordinates: 7.769, -80.369
+Corregimientos: 10
+
+#### El Espinal
+
+Code: PA090101, Coordinates: 7.845, -80.304
+
+#### El Hato
+
+Code: PA090102, Coordinates: 7.767, -80.376
+
+#### El Macano
+
+Code: PA090103, Coordinates: 7.673, -80.406
+
+#### Guararé (Guarare)
+
+Code: PA090105, Coordinates: 7.815, -80.276
+
+#### Guararé Arriba (Guarare Arriba)
+
+Code: PA090104, Coordinates: 7.79, -80.347
+
+#### La Enea
+
+Code: PA090106, Coordinates: 7.841, -80.27
+
+#### La Pasera
+
+Code: PA090107, Coordinates: 7.804, -80.311
+
+#### Las Trancas
+
+Code: PA090108, Coordinates: 7.722, -80.39
+
+#### Llano Abajo
+
+Code: PA090109, Coordinates: 7.755, -80.418
+
+#### Perales
+
+Code: PA090110, Coordinates: 7.771, -80.329
+
+### Las Tablas
+
+Code: PA0902, Coordinates: 7.653, -80.307
+Corregimientos: 24
+
+#### Bajo Corral
+
+Code: PA090201, Coordinates: 7.582, -80.261
+
+#### Bayano
+
+Code: PA090202, Coordinates: 7.607, -80.409
+
+#### El Carate
+
+Code: PA090203, Coordinates: 7.726, -80.299
+
+#### El Cocal
+
+Code: PA090204, Coordinates: 7.736, -80.276
+
+#### El Manantial
+
+Code: PA090205, Coordinates: 7.79, -80.215
+
+#### El Muñoz (El Munoz)
+
+Code: PA090206, Coordinates: 7.668, -80.317
+
+#### El Pedregoso
+
+Code: PA090207, Coordinates: 7.701, -80.322
+
+#### La Laja
+
+Code: PA090208, Coordinates: 7.729, -80.251
+
+#### La Miel
+
+Code: PA090209, Coordinates: 7.562, -80.338
+
+#### La Palma
+
+Code: PA090210, Coordinates: 7.702, -80.198
+
+#### La Tiza
+
+Code: PA090211, Coordinates: 7.747, -80.29
+
+#### Las Palmitas
+
+Code: PA090212, Coordinates: 7.763, -80.297
+
+#### Las Tablas
+
+Code: PA090214, Coordinates: 7.768, -80.271
+
+#### Las Tablas Abajo
+
+Code: PA090213, Coordinates: 7.804, -80.241
+
+#### Nuario
+
+Code: PA090215, Coordinates: 7.52, -80.293
+
+#### Palmira
+
+Code: PA090216, Coordinates: 7.675, -80.348
+
+#### Peña Blanca (Pena Blanca)
+
+Code: PA090217, Coordinates: 7.712, -80.271
+
+#### Río Hondo (Rio Hondo)
+
+Code: PA090218, Coordinates: 7.712, -80.346
+
+#### San José (San Jose)
+
+Code: PA090219, Coordinates: 7.675, -80.239
+
+#### San Miguel
+
+Code: PA090220, Coordinates: 7.645, -80.273
+
+#### Santo Domingo
+
+Code: PA090221, Coordinates: 7.743, -80.212
+
+#### Sesteadero
+
+Code: PA090222, Coordinates: 7.744, -80.255
+
+#### Valle Rico
+
+Code: PA090223, Coordinates: 7.608, -80.35
+
+#### Vallerriquito
+
+Code: PA090224, Coordinates: 7.627, -80.317
+
+### Los Santos
+
+Code: PA0903, Coordinates: 7.868, -80.427
+Corregimientos: 14
+
+#### Agua Buena
+
+Code: PA090301, Coordinates: 7.815, -80.399
+
+#### El Guásimo (El Guasimo)
+
+Code: PA090302, Coordinates: 7.816, -80.522
+
+#### La Colorada
+
+Code: PA090303, Coordinates: 7.812, -80.561
+
+#### La Espigadilla
+
+Code: PA090304, Coordinates: 7.878, -80.395
+
+#### La Villa de Los Santos
+
+Code: PA090305, Coordinates: 7.899, -80.458
+
+#### Las Cruces
+
+Code: PA090306, Coordinates: 7.794, -80.427
+
+#### Las Guabas
+
+Code: PA090307, Coordinates: 7.806, -80.494
+
+#### Llano Largo
+
+Code: PA090308, Coordinates: 7.907, -80.414
+
+#### Los Angeles
+
+Code: PA090309, Coordinates: 7.885, -80.339
+
+#### Los Olivos
+
+Code: PA090310, Coordinates: 7.896, -80.5
+
+#### Sabanagrande
+
+Code: PA090311, Coordinates: 7.832, -80.36
+
+#### Santa Ana
+
+Code: PA090312, Coordinates: 7.951, -80.362
+
+#### Tres Quebradas
+
+Code: PA090313, Coordinates: 7.839, -80.404
+
+#### Villa Lourdes
+
+Code: PA090314, Coordinates: 7.806, -80.46
+
+### Macaracas
+
+Code: PA0904, Coordinates: 7.653, -80.516
+Corregimientos: 11
+
+#### Bahía Honda (Bahia Honda)
+
+Code: PA090401, Coordinates: 7.703, -80.449
+
+#### Bajos de Güera (Bajos de Guera)
+
+Code: PA090402, Coordinates: 7.549, -80.625
+
+#### Chupá (Chupa)
+
+Code: PA090403, Coordinates: 7.761, -80.576
+
+#### Corozal
+
+Code: PA090404, Coordinates: 7.731, -80.468
+
+#### El Cedro
+
+Code: PA090405, Coordinates: 7.76, -80.525
+
+#### Espino Amarillo
+
+Code: PA090406, Coordinates: 7.673, -80.479
+
+#### La Mesa
+
+Code: PA090407, Coordinates: 7.612, -80.628
+
+#### Las Palmas
+
+Code: PA090408, Coordinates: 7.655, -80.501
+
+#### Llano de Piedra
+
+Code: PA090409, Coordinates: 7.615, -80.558
+
+#### Macaracas
+
+Code: PA090410, Coordinates: 7.7, -80.552
+
+#### Mogollón (Mogollon)
+
+Code: PA090411, Coordinates: 7.59, -80.49
+
+### Pedasí (Pedasi)
+
+Code: PA0905, Coordinates: 7.529, -80.071
+Corregimientos: 5
+
+#### Los Asientos
+
+Code: PA090501, Coordinates: 7.502, -80.125
+
+#### Mariabé (Mariabe)
+
+Code: PA090502, Coordinates: 7.593, -80.051
+
+#### Oria Arriba
+
+Code: PA090503, Coordinates: 7.485, -80.195
+
+#### Pedasí (Pedasi)
+
+Code: PA090504, Coordinates: 7.503, -80.049
+
+#### Purio
+
+Code: PA090505, Coordinates: 7.6, -80.076
+
+### Pocrí (Pocri)
+
+Code: PA0906, Coordinates: 7.638, -80.145
+Corregimientos: 5
+
+#### El Cañafístulo (El Canafistulo)
+
+Code: PA090601, Coordinates: 7.601, -80.22
+
+#### Lajamina
+
+Code: PA090602, Coordinates: 7.572, -80.145
+
+#### Paraíso (Paraiso)
+
+Code: PA090603, Coordinates: 7.698, -80.149
+
+#### Paritilla
+
+Code: PA090604, Coordinates: 7.582, -80.187
+
+#### Pocrí (Pocri)
+
+Code: PA090605, Coordinates: 7.654, -80.114
+
+### Tonosí (Tonosi)
+
+Code: PA0907, Coordinates: 7.383, -80.532
+Corregimientos: 10
+
+#### Altos de Güera (Altos de Guera)
+
+Code: PA090701, Coordinates: 7.499, -80.622
+
+#### Cambutal
+
+Code: PA090703, Coordinates: 7.287, -80.555
+
+#### Cañas (Canas)
+
+Code: PA090702, Coordinates: 7.44, -80.282
+
+#### El Bebedero
+
+Code: PA090704, Coordinates: 7.415, -80.505
+
+#### El Cacao
+
+Code: PA090705, Coordinates: 7.444, -80.408
+
+#### El Cortezo
+
+Code: PA090706, Coordinates: 7.406, -80.665
+
+#### Flores
+
+Code: PA090707, Coordinates: 7.5, -80.436
+
+#### Guánico (Guanico)
+
+Code: PA090708, Coordinates: 7.321, -80.487
+
+#### La Tronosa
+
+Code: PA090709, Coordinates: 7.433, -80.579
+
+#### Tonosí (Tonosi)
+
+Code: PA090710, Coordinates: 7.368, -80.403
+

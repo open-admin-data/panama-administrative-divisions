@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA130101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Atalaya",
+      "en": "Atalaya",
+      "slug": "atalaya-pa130101"
+    },
+    "code": {
+      "id": "PA130101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1301",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pa1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1301",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pa1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.053",
+      "lon": "-80.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Barrito",
+      "en": "El Barrito",
+      "slug": "el-barrito-pa130102"
+    },
+    "code": {
+      "id": "PA130102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1301",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pa1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1301",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pa1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.986",
+      "lon": "-80.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Carrillo",
+      "en": "La Carrillo",
+      "slug": "la-carrillo-pa130103"
+    },
+    "code": {
+      "id": "PA130103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1301",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pa1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1301",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pa1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.988",
+      "lon": "-80.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Montañuela",
+      "en": "La Montanuela",
+      "slug": "la-montanuela-pa130104"
+    },
+    "code": {
+      "id": "PA130104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1301",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pa1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1301",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pa1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.017",
+      "lon": "-80.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Antonio",
+      "en": "San Antonio",
+      "slug": "san-antonio-pa130105"
+    },
+    "code": {
+      "id": "PA130105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1301",
+      "level": 2,
+      "name": {
+        "local": "Atalaya",
+        "en": "Atalaya",
+        "slug": "atalaya-pa1301"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1301",
+        "level": 2,
+        "name": {
+          "local": "Atalaya",
+          "en": "Atalaya",
+          "slug": "atalaya-pa1301"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.075",
+      "lon": "-80.87"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

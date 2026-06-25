@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Panama Administrative Divisions Dataset"
+version: "2026.06"
+date-released: "2026-06-25"
+url: "https://github.com/open-admin-data/panama-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/panama-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - panama
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Panama's administrative hierarchy:
+  13 provinces, 76 districts, 594 corregimientos.
+  Bilingual with coordinates and postal codes where available.

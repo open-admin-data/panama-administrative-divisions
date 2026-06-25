@@ -1,0 +1,47 @@
+{
+  "id": "PA0210",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Renacimiento",
+    "en": "Renacimiento",
+    "slug": "renacimiento-pa0210"
+  },
+  "code": {
+    "id": "PA0210",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA02",
+    "level": 1,
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.737",
+    "lon": "-82.804"
+  },
+  "metadata": {},
+  "source": {}
+}

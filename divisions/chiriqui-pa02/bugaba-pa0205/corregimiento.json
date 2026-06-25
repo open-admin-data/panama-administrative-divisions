@@ -1,0 +1,704 @@
+[
+  {
+    "id": "PA020501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Aserrío de Gariché",
+      "en": "Aserrio de Gariche",
+      "slug": "aserrio-de-gariche-pa020501"
+    },
+    "code": {
+      "id": "PA020501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.492",
+      "lon": "-82.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bugaba",
+      "en": "Bugaba",
+      "slug": "bugaba-pa020502"
+    },
+    "code": {
+      "id": "PA020502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.484",
+      "lon": "-82.621"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Punta",
+      "en": "Cerro Punta",
+      "slug": "cerro-punta-pa020503"
+    },
+    "code": {
+      "id": "PA020503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.853",
+      "lon": "-82.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Bongo",
+      "en": "El Bongo",
+      "slug": "el-bongo-pa020504"
+    },
+    "code": {
+      "id": "PA020504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.602",
+      "lon": "-82.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Gómez",
+      "en": "Gomez",
+      "slug": "gomez-pa020505"
+    },
+    "code": {
+      "id": "PA020505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.556",
+      "lon": "-82.756"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020506",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Concepción",
+      "en": "La Concepcion",
+      "slug": "la-concepcion-pa020506"
+    },
+    "code": {
+      "id": "PA020506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.603",
+      "lon": "-82.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020507",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Estrella",
+      "en": "La Estrella",
+      "slug": "la-estrella-pa020507"
+    },
+    "code": {
+      "id": "PA020507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.505",
+      "lon": "-82.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020508",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Andrés",
+      "en": "San Andres",
+      "slug": "san-andres-pa020508"
+    },
+    "code": {
+      "id": "PA020508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.642",
+      "lon": "-82.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020509",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Marta",
+      "en": "Santa Marta",
+      "slug": "santa-marta-pa020509"
+    },
+    "code": {
+      "id": "PA020509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.501",
+      "lon": "-82.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020510",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pa020510"
+    },
+    "code": {
+      "id": "PA020510",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.609",
+      "lon": "-82.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020511",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santo Domingo",
+      "en": "Santo Domingo",
+      "slug": "santo-domingo-pa020511"
+    },
+    "code": {
+      "id": "PA020511",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.481",
+      "lon": "-82.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020512",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sortová",
+      "en": "Sortova",
+      "slug": "sortova-pa020512"
+    },
+    "code": {
+      "id": "PA020512",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.585",
+      "lon": "-82.658"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020513",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Volcán",
+      "en": "Volcan",
+      "slug": "volcan-pa020513"
+    },
+    "code": {
+      "id": "PA020513",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0205",
+      "level": 2,
+      "name": {
+        "local": "Bugaba",
+        "en": "Bugaba",
+        "slug": "bugaba-pa0205"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0205",
+        "level": 2,
+        "name": {
+          "local": "Bugaba",
+          "en": "Bugaba",
+          "slug": "bugaba-pa0205"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.779",
+      "lon": "-82.662"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

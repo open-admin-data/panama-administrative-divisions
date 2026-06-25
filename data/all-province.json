@@ -1,0 +1,444 @@
+[
+  {
+    "id": "PA01",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Bocas del Toro",
+      "en": "Bocas del Toro",
+      "slug": "bocas-del-toro-pa01"
+    },
+    "code": {
+      "id": "PA01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "corregimiento": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.222",
+      "lon": "-82.65"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/bocas-del-toro-pa01/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA02",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Chiriquí",
+      "en": "Chiriqui",
+      "slug": "chiriqui-pa02"
+    },
+    "code": {
+      "id": "PA02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 13,
+      "corregimiento": 91
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.459",
+      "lon": "-82.515"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/chiriqui-pa02/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA03",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Coclé",
+      "en": "Cocle",
+      "slug": "cocle-pa03"
+    },
+    "code": {
+      "id": "PA03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "corregimiento": 42
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.576",
+      "lon": "-80.432"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/cocle-pa03/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA04",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-pa04"
+    },
+    "code": {
+      "id": "PA04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "corregimiento": 40
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.134",
+      "lon": "-80.193"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/colon-pa04/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA05",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Darién",
+      "en": "Darien",
+      "slug": "darien-pa05"
+    },
+    "code": {
+      "id": "PA05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "corregimiento": 25
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.156",
+      "lon": "-77.927"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/darien-pa05/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA06",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Emberá",
+      "en": "Embera",
+      "slug": "embera-pa06"
+    },
+    "code": {
+      "id": "PA06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 2,
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.427",
+      "lon": "-77.586"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/embera-pa06/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA07",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Herrera",
+      "en": "Herrera",
+      "slug": "herrera-pa07"
+    },
+    "code": {
+      "id": "PA07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "corregimiento": 45
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.821",
+      "lon": "-80.755"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/herrera-pa07/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA08",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Kuna Yala",
+      "en": "Kuna Yala",
+      "slug": "kuna-yala-pa08"
+    },
+    "code": {
+      "id": "PA08",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 1,
+      "corregimiento": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.047",
+      "lon": "-77.886"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/kuna-yala-pa08/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA09",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-pa09"
+    },
+    "code": {
+      "id": "PA09",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "corregimiento": 79
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.616",
+      "lon": "-80.347"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/los-santos-pa09/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA10",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Ngöbe Buglé",
+      "en": "Ngobe Bugle",
+      "slug": "ngobe-bugle-pa10"
+    },
+    "code": {
+      "id": "PA10",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "corregimiento": 57
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.723",
+      "lon": "-81.684"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/ngobe-bugle-pa10/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA11",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Panamá Oeste",
+      "en": "Panama Oeste",
+      "slug": "panama-oeste-pa11"
+    },
+    "code": {
+      "id": "PA11",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "corregimiento": 57
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.791",
+      "lon": "-79.963"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/panama-oeste-pa11/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA12",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Panamá",
+      "en": "Panama",
+      "slug": "panama-pa12"
+    },
+    "code": {
+      "id": "PA12",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 6,
+      "corregimiento": 50
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.935",
+      "lon": "-78.527"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/panama-pa12/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  },
+  {
+    "id": "PA13",
+    "level": 1,
+    "level_name": {
+      "local": "Provincia",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Veraguas",
+      "en": "Veraguas",
+      "slug": "veraguas-pa13"
+    },
+    "code": {
+      "id": "PA13",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 12,
+      "corregimiento": 84
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.045",
+      "lon": "-81.237"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/pa/provinces/veraguas-pa13/",
+      "api": "https://openadmindata.org/api/pa/"
+    }
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA100602",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bisira",
+      "en": "Bisira",
+      "slug": "bisira-pa100602"
+    },
+    "code": {
+      "id": "PA100602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.915",
+      "lon": "-81.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100601",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Büri",
+      "en": "Buri",
+      "slug": "buri-pa100601"
+    },
+    "code": {
+      "id": "PA100601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.856",
+      "lon": "-82.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100603",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guariviara",
+      "en": "Guariviara",
+      "slug": "guariviara-pa100603"
+    },
+    "code": {
+      "id": "PA100603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.789",
+      "lon": "-82.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100604",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guoroní",
+      "en": "Guoroni",
+      "slug": "guoroni-pa100604"
+    },
+    "code": {
+      "id": "PA100604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.695",
+      "lon": "-81.743"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100605",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Kankintú",
+      "en": "Kankintu",
+      "slug": "kankintu-pa100605"
+    },
+    "code": {
+      "id": "PA100605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.782",
+      "lon": "-81.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100606",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Mününi",
+      "en": "Mununi",
+      "slug": "mununi-pa100606"
+    },
+    "code": {
+      "id": "PA100606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.568",
+      "lon": "-81.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100607",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Piedra Roja",
+      "en": "Piedra Roja",
+      "slug": "piedra-roja-pa100607"
+    },
+    "code": {
+      "id": "PA100607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.581",
+      "lon": "-81.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100608",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tuwai",
+      "en": "Tuwai",
+      "slug": "tuwai-pa100608"
+    },
+    "code": {
+      "id": "PA100608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1006",
+      "level": 2,
+      "name": {
+        "local": "Kankintú",
+        "en": "Kankintu",
+        "slug": "kankintu-pa1006"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1006",
+        "level": 2,
+        "name": {
+          "local": "Kankintú",
+          "en": "Kankintu",
+          "slug": "kankintu-pa1006"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.015",
+      "lon": "-82.368"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

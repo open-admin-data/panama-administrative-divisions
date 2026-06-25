@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA020801",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Gualaca",
+      "en": "Gualaca",
+      "slug": "gualaca-pa020801"
+    },
+    "code": {
+      "id": "PA020801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0208",
+      "level": 2,
+      "name": {
+        "local": "Gualaca",
+        "en": "Gualaca",
+        "slug": "gualaca-pa0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0208",
+        "level": 2,
+        "name": {
+          "local": "Gualaca",
+          "en": "Gualaca",
+          "slug": "gualaca-pa0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.557",
+      "lon": "-82.265"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020802",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Hornito",
+      "en": "Hornito",
+      "slug": "hornito-pa020802"
+    },
+    "code": {
+      "id": "PA020802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0208",
+      "level": 2,
+      "name": {
+        "local": "Gualaca",
+        "en": "Gualaca",
+        "slug": "gualaca-pa0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0208",
+        "level": 2,
+        "name": {
+          "local": "Gualaca",
+          "en": "Gualaca",
+          "slug": "gualaca-pa0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.712",
+      "lon": "-82.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020803",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Angeles",
+      "en": "Los Angeles",
+      "slug": "los-angeles-pa020803"
+    },
+    "code": {
+      "id": "PA020803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0208",
+      "level": 2,
+      "name": {
+        "local": "Gualaca",
+        "en": "Gualaca",
+        "slug": "gualaca-pa0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0208",
+        "level": 2,
+        "name": {
+          "local": "Gualaca",
+          "en": "Gualaca",
+          "slug": "gualaca-pa0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.519",
+      "lon": "-82.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020804",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Paja de Sombrero",
+      "en": "Paja de Sombrero",
+      "slug": "paja-de-sombrero-pa020804"
+    },
+    "code": {
+      "id": "PA020804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0208",
+      "level": 2,
+      "name": {
+        "local": "Gualaca",
+        "en": "Gualaca",
+        "slug": "gualaca-pa0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0208",
+        "level": 2,
+        "name": {
+          "local": "Gualaca",
+          "en": "Gualaca",
+          "slug": "gualaca-pa0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.637",
+      "lon": "-82.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020805",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Rincón",
+      "en": "Rincon",
+      "slug": "rincon-pa020805"
+    },
+    "code": {
+      "id": "PA020805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0208",
+      "level": 2,
+      "name": {
+        "local": "Gualaca",
+        "en": "Gualaca",
+        "slug": "gualaca-pa0208"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0208",
+        "level": 2,
+        "name": {
+          "local": "Gualaca",
+          "en": "Gualaca",
+          "slug": "gualaca-pa0208"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.459",
+      "lon": "-82.238"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

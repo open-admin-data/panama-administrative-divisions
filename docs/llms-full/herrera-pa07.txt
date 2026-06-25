@@ -1,0 +1,224 @@
+# Herrera — Panama Administrative Divisions
+
+> 7 districts, 45 corregimientos
+> Code: PA07
+> Coordinates: 7.821, -80.755
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Chitré (Chitre)
+
+Code: PA0701, Coordinates: 7.972, -80.438
+Corregimientos: 5
+
+#### Chitré (Chitre)
+
+Code: PA070101, Coordinates: 7.947, -80.432
+
+#### La Arena
+
+Code: PA070102, Coordinates: 7.956, -80.476
+
+#### Llano Bonito
+
+Code: PA070103, Coordinates: 7.987, -80.405
+
+#### Monagrillo
+
+Code: PA070104, Coordinates: 7.995, -80.447
+
+#### San Juan Bautista
+
+Code: PA070105, Coordinates: 7.966, -80.416
+
+### Las Minas
+
+Code: PA0702, Coordinates: 7.696, -80.809
+Corregimientos: 6
+
+#### Chepo
+
+Code: PA070201, Coordinates: 7.634, -80.827
+
+#### Chumical
+
+Code: PA070202, Coordinates: 7.816, -80.749
+
+#### El Toro
+
+Code: PA070203, Coordinates: 7.727, -80.871
+
+#### Las Minas
+
+Code: PA070204, Coordinates: 7.771, -80.736
+
+#### Leones
+
+Code: PA070205, Coordinates: 7.761, -80.815
+
+#### Quebrada del Rosario
+
+Code: PA070206, Coordinates: 7.687, -80.748
+
+### Los Pozos
+
+Code: PA0703, Coordinates: 7.668, -80.654
+Corregimientos: 8
+
+#### Capurí (Capuri)
+
+Code: PA070301, Coordinates: 7.707, -80.66
+
+#### El Calabacito
+
+Code: PA070302, Coordinates: 7.685, -80.601
+
+#### El Cedro
+
+Code: PA070303, Coordinates: 7.662, -80.657
+
+#### La Arena
+
+Code: PA070304, Coordinates: 7.734, -80.596
+
+#### La Pitalosa
+
+Code: PA070305, Coordinates: 7.583, -80.729
+
+#### Los Cerritos
+
+Code: PA070306, Coordinates: 7.778, -80.612
+
+#### Los Cerros de Paja
+
+Code: PA070307, Coordinates: 7.688, -80.687
+
+#### Los Pozos
+
+Code: PA070308, Coordinates: 7.765, -80.667
+
+### Ocú (Ocu)
+
+Code: PA0704, Coordinates: 7.914, -80.816
+Corregimientos: 6
+
+#### Cerro Largo
+
+Code: PA070401, Coordinates: 7.843, -80.855
+
+#### El Tijera
+
+Code: PA070402, Coordinates: 7.827, -80.917
+
+#### Llano Grande
+
+Code: PA070403, Coordinates: 7.968, -80.703
+
+#### Los Llanos
+
+Code: PA070404, Coordinates: 7.922, -80.853
+
+#### Ocú (Ocu)
+
+Code: PA070405, Coordinates: 7.927, -80.764
+
+#### Peñas Chatas (Penas Chatas)
+
+Code: PA070406, Coordinates: 8.024, -80.757
+
+### Parita
+
+Code: PA0705, Coordinates: 8.021, -80.57
+Corregimientos: 7
+
+#### Cabuya
+
+Code: PA070501, Coordinates: 8.005, -80.641
+
+#### Llano de la Cruz
+
+Code: PA070502, Coordinates: 7.945, -80.624
+
+#### Los Castillos
+
+Code: PA070503, Coordinates: 7.967, -80.62
+
+#### París (Paris)
+
+Code: PA070504, Coordinates: 8.063, -80.56
+
+#### Parita
+
+Code: PA070505, Coordinates: 8.016, -80.508
+
+#### Portobelillo
+
+Code: PA070506, Coordinates: 7.999, -80.584
+
+#### Potuga
+
+Code: PA070507, Coordinates: 8.045, -80.614
+
+### Pesé (Pese)
+
+Code: PA0706, Coordinates: 7.875, -80.628
+Corregimientos: 8
+
+#### El Barrero
+
+Code: PA070601, Coordinates: 7.917, -80.541
+
+#### El Ciruelo
+
+Code: PA070602, Coordinates: 7.875, -80.696
+
+#### El Pájaro (El Pajaro)
+
+Code: PA070603, Coordinates: 7.932, -80.583
+
+#### El Pedregoso
+
+Code: PA070604, Coordinates: 7.907, -80.652
+
+#### Las Cabras
+
+Code: PA070605, Coordinates: 7.863, -80.571
+
+#### Pesé (Pese)
+
+Code: PA070606, Coordinates: 7.899, -80.618
+
+#### Rincón Hondo (Rincon Hondo)
+
+Code: PA070607, Coordinates: 7.822, -80.622
+
+#### Sabanagrande
+
+Code: PA070608, Coordinates: 7.848, -80.671
+
+### Santa María (Santa Maria)
+
+Code: PA0707, Coordinates: 8.078, -80.658
+Corregimientos: 5
+
+#### Chupampa
+
+Code: PA070701, Coordinates: 8.067, -80.759
+
+#### El Limón (El Limon)
+
+Code: PA070702, Coordinates: 8.05, -80.719
+
+#### El Rincón (El Rincon)
+
+Code: PA070703, Coordinates: 8.102, -80.594
+
+#### Los Canelos
+
+Code: PA070704, Coordinates: 8.088, -80.689
+
+#### Santa María (Santa Maria)
+
+Code: PA070705, Coordinates: 8.093, -80.643
+

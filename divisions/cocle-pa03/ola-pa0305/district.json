@@ -1,0 +1,47 @@
+{
+  "id": "PA0305",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Olá",
+    "en": "Ola",
+    "slug": "ola-pa0305"
+  },
+  "code": {
+    "id": "PA0305",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA03",
+    "level": 1,
+    "name": {
+      "local": "Coclé",
+      "en": "Cocle",
+      "slug": "cocle-pa03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.502",
+    "lon": "-80.658"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PA060101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cirilo Guainora",
+      "en": "Cirilo Guainora",
+      "slug": "cirilo-guainora-pa060101"
+    },
+    "code": {
+      "id": "PA060101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0601",
+      "level": 2,
+      "name": {
+        "local": "Cémaco",
+        "en": "Cemaco",
+        "slug": "cemaco-pa0601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA06",
+        "level": 1,
+        "name": {
+          "local": "Emberá",
+          "en": "Embera",
+          "slug": "embera-pa06"
+        }
+      },
+      {
+        "id": "PA0601",
+        "level": 2,
+        "name": {
+          "local": "Cémaco",
+          "en": "Cemaco",
+          "slug": "cemaco-pa0601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.161",
+      "lon": "-77.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA060102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Lajas Blancas",
+      "en": "Lajas Blancas",
+      "slug": "lajas-blancas-pa060102"
+    },
+    "code": {
+      "id": "PA060102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0601",
+      "level": 2,
+      "name": {
+        "local": "Cémaco",
+        "en": "Cemaco",
+        "slug": "cemaco-pa0601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA06",
+        "level": 1,
+        "name": {
+          "local": "Emberá",
+          "en": "Embera",
+          "slug": "embera-pa06"
+        }
+      },
+      {
+        "id": "PA0601",
+        "level": 2,
+        "name": {
+          "local": "Cémaco",
+          "en": "Cemaco",
+          "slug": "cemaco-pa0601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.514",
+      "lon": "-77.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA060103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Manuel Ortega",
+      "en": "Manuel Ortega",
+      "slug": "manuel-ortega-pa060103"
+    },
+    "code": {
+      "id": "PA060103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0601",
+      "level": 2,
+      "name": {
+        "local": "Cémaco",
+        "en": "Cemaco",
+        "slug": "cemaco-pa0601"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA06",
+        "level": 1,
+        "name": {
+          "local": "Emberá",
+          "en": "Embera",
+          "slug": "embera-pa06"
+        }
+      },
+      {
+        "id": "PA0601",
+        "level": 2,
+        "name": {
+          "local": "Cémaco",
+          "en": "Cemaco",
+          "slug": "cemaco-pa0601"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.332",
+      "lon": "-77.497"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

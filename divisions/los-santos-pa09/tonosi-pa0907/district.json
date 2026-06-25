@@ -1,0 +1,47 @@
+{
+  "id": "PA0907",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Tonosí",
+    "en": "Tonosi",
+    "slug": "tonosi-pa0907"
+  },
+  "code": {
+    "id": "PA0907",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA09",
+    "level": 1,
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-pa09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.383",
+    "lon": "-80.532"
+  },
+  "metadata": {},
+  "source": {}
+}

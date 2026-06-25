@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA070101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chitré",
+      "en": "Chitre",
+      "slug": "chitre-pa070101"
+    },
+    "code": {
+      "id": "PA070101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0701",
+      "level": 2,
+      "name": {
+        "local": "Chitré",
+        "en": "Chitre",
+        "slug": "chitre-pa0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0701",
+        "level": 2,
+        "name": {
+          "local": "Chitré",
+          "en": "Chitre",
+          "slug": "chitre-pa0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.947",
+      "lon": "-80.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Arena",
+      "en": "La Arena",
+      "slug": "la-arena-pa070102"
+    },
+    "code": {
+      "id": "PA070102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0701",
+      "level": 2,
+      "name": {
+        "local": "Chitré",
+        "en": "Chitre",
+        "slug": "chitre-pa0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0701",
+        "level": 2,
+        "name": {
+          "local": "Chitré",
+          "en": "Chitre",
+          "slug": "chitre-pa0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.956",
+      "lon": "-80.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano Bonito",
+      "en": "Llano Bonito",
+      "slug": "llano-bonito-pa070103"
+    },
+    "code": {
+      "id": "PA070103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0701",
+      "level": 2,
+      "name": {
+        "local": "Chitré",
+        "en": "Chitre",
+        "slug": "chitre-pa0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0701",
+        "level": 2,
+        "name": {
+          "local": "Chitré",
+          "en": "Chitre",
+          "slug": "chitre-pa0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.987",
+      "lon": "-80.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Monagrillo",
+      "en": "Monagrillo",
+      "slug": "monagrillo-pa070104"
+    },
+    "code": {
+      "id": "PA070104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0701",
+      "level": 2,
+      "name": {
+        "local": "Chitré",
+        "en": "Chitre",
+        "slug": "chitre-pa0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0701",
+        "level": 2,
+        "name": {
+          "local": "Chitré",
+          "en": "Chitre",
+          "slug": "chitre-pa0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.995",
+      "lon": "-80.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Juan Bautista",
+      "en": "San Juan Bautista",
+      "slug": "san-juan-bautista-pa070105"
+    },
+    "code": {
+      "id": "PA070105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0701",
+      "level": 2,
+      "name": {
+        "local": "Chitré",
+        "en": "Chitre",
+        "slug": "chitre-pa0701"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0701",
+        "level": 2,
+        "name": {
+          "local": "Chitré",
+          "en": "Chitre",
+          "slug": "chitre-pa0701"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.966",
+      "lon": "-80.416"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "PA01",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Bocas del Toro",
+    "en": "Bocas del Toro",
+    "slug": "bocas-del-toro-pa01"
+  },
+  "code": {
+    "id": "PA01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "corregimiento": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.222",
+    "lon": "-82.65"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/bocas-del-toro-pa01/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

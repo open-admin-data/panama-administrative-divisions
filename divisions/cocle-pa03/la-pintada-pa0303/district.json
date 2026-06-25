@@ -1,0 +1,47 @@
+{
+  "id": "PA0303",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "La Pintada",
+    "en": "La Pintada",
+    "slug": "la-pintada-pa0303"
+  },
+  "code": {
+    "id": "PA0303",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA03",
+    "level": 1,
+    "name": {
+      "local": "Coclé",
+      "en": "Cocle",
+      "slug": "cocle-pa03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.724",
+    "lon": "-80.57"
+  },
+  "metadata": {},
+  "source": {}
+}

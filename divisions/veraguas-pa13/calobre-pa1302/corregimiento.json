@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PA130201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Barnizal",
+      "en": "Barnizal",
+      "slug": "barnizal-pa130201"
+    },
+    "code": {
+      "id": "PA130201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.4",
+      "lon": "-80.751"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Calobre",
+      "en": "Calobre",
+      "slug": "calobre-pa130202"
+    },
+    "code": {
+      "id": "PA130202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.284",
+      "lon": "-80.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chitra",
+      "en": "Chitra",
+      "slug": "chitra-pa130203"
+    },
+    "code": {
+      "id": "PA130203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.53",
+      "lon": "-80.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cocla",
+      "en": "El Cocla",
+      "slug": "el-cocla-pa130204"
+    },
+    "code": {
+      "id": "PA130204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.335",
+      "lon": "-80.889"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Potrero",
+      "en": "El Potrero",
+      "slug": "el-potrero-pa130205"
+    },
+    "code": {
+      "id": "PA130205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.379",
+      "lon": "-80.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Laguna",
+      "en": "La Laguna",
+      "slug": "la-laguna-pa130206"
+    },
+    "code": {
+      "id": "PA130206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.323",
+      "lon": "-80.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Raya de Calobre",
+      "en": "La Raya de Calobre",
+      "slug": "la-raya-de-calobre-pa130207"
+    },
+    "code": {
+      "id": "PA130207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.205",
+      "lon": "-80.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Tetilla",
+      "en": "La Tetilla",
+      "slug": "la-tetilla-pa130208"
+    },
+    "code": {
+      "id": "PA130208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.247",
+      "lon": "-80.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130209",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Yeguada",
+      "en": "La Yeguada",
+      "slug": "la-yeguada-pa130209"
+    },
+    "code": {
+      "id": "PA130209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.469",
+      "lon": "-80.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130210",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Guías",
+      "en": "Las Guias",
+      "slug": "las-guias-pa130210"
+    },
+    "code": {
+      "id": "PA130210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.229",
+      "lon": "-80.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130211",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Monjarás",
+      "en": "Monjaras",
+      "slug": "monjaras-pa130211"
+    },
+    "code": {
+      "id": "PA130211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.385",
+      "lon": "-80.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130212",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-pa130212"
+    },
+    "code": {
+      "id": "PA130212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1302",
+      "level": 2,
+      "name": {
+        "local": "Calobre",
+        "en": "Calobre",
+        "slug": "calobre-pa1302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1302",
+        "level": 2,
+        "name": {
+          "local": "Calobre",
+          "en": "Calobre",
+          "slug": "calobre-pa1302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.461",
+      "lon": "-80.783"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA131101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Canto del Llano",
+      "en": "Canto del Llano",
+      "slug": "canto-del-llano-pa131101"
+    },
+    "code": {
+      "id": "PA131101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.169",
+      "lon": "-80.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Colorada",
+      "en": "La Colorada",
+      "slug": "la-colorada-pa131102"
+    },
+    "code": {
+      "id": "PA131102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.02",
+      "lon": "-80.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Peña",
+      "en": "La Pena",
+      "slug": "la-pena-pa131103"
+    },
+    "code": {
+      "id": "PA131103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.211",
+      "lon": "-81.022"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Raya de Santa María",
+      "en": "La Raya de Santa Maria",
+      "slug": "la-raya-de-santa-maria-pa131104"
+    },
+    "code": {
+      "id": "PA131104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.147",
+      "lon": "-80.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Algarrobos",
+      "en": "Los Algarrobos",
+      "slug": "los-algarrobos-pa131105"
+    },
+    "code": {
+      "id": "PA131105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.106",
+      "lon": "-81.029"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Ponuga",
+      "en": "Ponuga",
+      "slug": "ponuga-pa131106"
+    },
+    "code": {
+      "id": "PA131106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.846",
+      "lon": "-81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131107",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Pedro del Espino",
+      "en": "San Pedro del Espino",
+      "slug": "san-pedro-del-espino-pa131107"
+    },
+    "code": {
+      "id": "PA131107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.162",
+      "lon": "-81.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131108",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santiago",
+      "en": "Santiago",
+      "slug": "santiago-pa131108"
+    },
+    "code": {
+      "id": "PA131108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1311",
+      "level": 2,
+      "name": {
+        "local": "Santiago",
+        "en": "Santiago",
+        "slug": "santiago-pa1311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1311",
+        "level": 2,
+        "name": {
+          "local": "Santiago",
+          "en": "Santiago",
+          "slug": "santiago-pa1311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.087",
+      "lon": "-80.798"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

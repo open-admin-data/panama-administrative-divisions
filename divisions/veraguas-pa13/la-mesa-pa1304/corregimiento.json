@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA130401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bisvalles",
+      "en": "Bisvalles",
+      "slug": "bisvalles-pa130401"
+    },
+    "code": {
+      "id": "PA130401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1304",
+      "level": 2,
+      "name": {
+        "local": "La Mesa",
+        "en": "La Mesa",
+        "slug": "la-mesa-pa1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1304",
+        "level": 2,
+        "name": {
+          "local": "La Mesa",
+          "en": "La Mesa",
+          "slug": "la-mesa-pa1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.224",
+      "lon": "-81.204"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Boró",
+      "en": "Boro",
+      "slug": "boro-pa130402"
+    },
+    "code": {
+      "id": "PA130402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1304",
+      "level": 2,
+      "name": {
+        "local": "La Mesa",
+        "en": "La Mesa",
+        "slug": "la-mesa-pa1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1304",
+        "level": 2,
+        "name": {
+          "local": "La Mesa",
+          "en": "La Mesa",
+          "slug": "la-mesa-pa1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.182",
+      "lon": "-81.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Mesa",
+      "en": "La Mesa",
+      "slug": "la-mesa-pa130403"
+    },
+    "code": {
+      "id": "PA130403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1304",
+      "level": 2,
+      "name": {
+        "local": "La Mesa",
+        "en": "La Mesa",
+        "slug": "la-mesa-pa1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1304",
+        "level": 2,
+        "name": {
+          "local": "La Mesa",
+          "en": "La Mesa",
+          "slug": "la-mesa-pa1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.168",
+      "lon": "-81.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano Grande",
+      "en": "Llano Grande",
+      "slug": "llano-grande-pa130404"
+    },
+    "code": {
+      "id": "PA130404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1304",
+      "level": 2,
+      "name": {
+        "local": "La Mesa",
+        "en": "La Mesa",
+        "slug": "la-mesa-pa1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1304",
+        "level": 2,
+        "name": {
+          "local": "La Mesa",
+          "en": "La Mesa",
+          "slug": "la-mesa-pa1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.106",
+      "lon": "-81.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Bartolo",
+      "en": "San Bartolo",
+      "slug": "san-bartolo-pa130405"
+    },
+    "code": {
+      "id": "PA130405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1304",
+      "level": 2,
+      "name": {
+        "local": "La Mesa",
+        "en": "La Mesa",
+        "slug": "la-mesa-pa1304"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1304",
+        "level": 2,
+        "name": {
+          "local": "La Mesa",
+          "en": "La Mesa",
+          "slug": "la-mesa-pa1304"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.229",
+      "lon": "-81.318"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

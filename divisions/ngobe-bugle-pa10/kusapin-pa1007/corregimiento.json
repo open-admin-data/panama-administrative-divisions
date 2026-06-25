@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PA100701",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bahía Azul",
+      "en": "Bahia Azul",
+      "slug": "bahia-azul-pa100701"
+    },
+    "code": {
+      "id": "PA100701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1007",
+      "level": 2,
+      "name": {
+        "local": "Kusapín",
+        "en": "Kusapin",
+        "slug": "kusapin-pa1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1007",
+        "level": 2,
+        "name": {
+          "local": "Kusapín",
+          "en": "Kusapin",
+          "slug": "kusapin-pa1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.065",
+      "lon": "-81.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100702",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Calavébora o Santa Catalina",
+      "en": "Calavebora o Santa Catalina",
+      "slug": "calavebora-o-santa-catalina-pa100702"
+    },
+    "code": {
+      "id": "PA100702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1007",
+      "level": 2,
+      "name": {
+        "local": "Kusapín",
+        "en": "Kusapin",
+        "slug": "kusapin-pa1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1007",
+        "level": 2,
+        "name": {
+          "local": "Kusapín",
+          "en": "Kusapin",
+          "slug": "kusapin-pa1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.742",
+      "lon": "-81.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100703",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Kusapín",
+      "en": "Kusapin",
+      "slug": "kusapin-pa100703"
+    },
+    "code": {
+      "id": "PA100703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1007",
+      "level": 2,
+      "name": {
+        "local": "Kusapín",
+        "en": "Kusapin",
+        "slug": "kusapin-pa1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1007",
+        "level": 2,
+        "name": {
+          "local": "Kusapín",
+          "en": "Kusapin",
+          "slug": "kusapin-pa1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.158",
+      "lon": "-81.876"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100704",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Loma Yuca",
+      "en": "Loma Yuca",
+      "slug": "loma-yuca-pa100704"
+    },
+    "code": {
+      "id": "PA100704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1007",
+      "level": 2,
+      "name": {
+        "local": "Kusapín",
+        "en": "Kusapin",
+        "slug": "kusapin-pa1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1007",
+        "level": 2,
+        "name": {
+          "local": "Kusapín",
+          "en": "Kusapin",
+          "slug": "kusapin-pa1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.669",
+      "lon": "-81.411"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100705",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Chiriquí",
+      "en": "Rio Chiriqui",
+      "slug": "rio-chiriqui-pa100705"
+    },
+    "code": {
+      "id": "PA100705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1007",
+      "level": 2,
+      "name": {
+        "local": "Kusapín",
+        "en": "Kusapin",
+        "slug": "kusapin-pa1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1007",
+        "level": 2,
+        "name": {
+          "local": "Kusapín",
+          "en": "Kusapin",
+          "slug": "kusapin-pa1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.812",
+      "lon": "-81.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100706",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tobobe",
+      "en": "Tobobe",
+      "slug": "tobobe-pa100706"
+    },
+    "code": {
+      "id": "PA100706",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1007",
+      "level": 2,
+      "name": {
+        "local": "Kusapín",
+        "en": "Kusapin",
+        "slug": "kusapin-pa1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1007",
+        "level": 2,
+        "name": {
+          "local": "Kusapín",
+          "en": "Kusapin",
+          "slug": "kusapin-pa1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.928",
+      "lon": "-81.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100707",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Valle Bonito",
+      "en": "Valle Bonito",
+      "slug": "valle-bonito-pa100707"
+    },
+    "code": {
+      "id": "PA100707",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1007",
+      "level": 2,
+      "name": {
+        "local": "Kusapín",
+        "en": "Kusapin",
+        "slug": "kusapin-pa1007"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1007",
+        "level": 2,
+        "name": {
+          "local": "Kusapín",
+          "en": "Kusapin",
+          "slug": "kusapin-pa1007"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.602",
+      "lon": "-81.295"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

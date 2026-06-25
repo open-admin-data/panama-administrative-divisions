@@ -1,0 +1,596 @@
+[
+  {
+    "id": "PA090401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bahía Honda",
+      "en": "Bahia Honda",
+      "slug": "bahia-honda-pa090401"
+    },
+    "code": {
+      "id": "PA090401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.703",
+      "lon": "-80.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bajos de Güera",
+      "en": "Bajos de Guera",
+      "slug": "bajos-de-guera-pa090402"
+    },
+    "code": {
+      "id": "PA090402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.549",
+      "lon": "-80.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chupá",
+      "en": "Chupa",
+      "slug": "chupa-pa090403"
+    },
+    "code": {
+      "id": "PA090403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.761",
+      "lon": "-80.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Corozal",
+      "en": "Corozal",
+      "slug": "corozal-pa090404"
+    },
+    "code": {
+      "id": "PA090404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.731",
+      "lon": "-80.468"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cedro",
+      "en": "El Cedro",
+      "slug": "el-cedro-pa090405"
+    },
+    "code": {
+      "id": "PA090405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.76",
+      "lon": "-80.525"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090406",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Espino Amarillo",
+      "en": "Espino Amarillo",
+      "slug": "espino-amarillo-pa090406"
+    },
+    "code": {
+      "id": "PA090406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.673",
+      "lon": "-80.479"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090407",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Mesa",
+      "en": "La Mesa",
+      "slug": "la-mesa-pa090407"
+    },
+    "code": {
+      "id": "PA090407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.612",
+      "lon": "-80.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090408",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Palmas",
+      "en": "Las Palmas",
+      "slug": "las-palmas-pa090408"
+    },
+    "code": {
+      "id": "PA090408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.655",
+      "lon": "-80.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090409",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano de Piedra",
+      "en": "Llano de Piedra",
+      "slug": "llano-de-piedra-pa090409"
+    },
+    "code": {
+      "id": "PA090409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.615",
+      "lon": "-80.558"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090410",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Macaracas",
+      "en": "Macaracas",
+      "slug": "macaracas-pa090410"
+    },
+    "code": {
+      "id": "PA090410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.7",
+      "lon": "-80.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090411",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Mogollón",
+      "en": "Mogollon",
+      "slug": "mogollon-pa090411"
+    },
+    "code": {
+      "id": "PA090411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0904",
+      "level": 2,
+      "name": {
+        "local": "Macaracas",
+        "en": "Macaracas",
+        "slug": "macaracas-pa0904"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0904",
+        "level": 2,
+        "name": {
+          "local": "Macaracas",
+          "en": "Macaracas",
+          "slug": "macaracas-pa0904"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.59",
+      "lon": "-80.49"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

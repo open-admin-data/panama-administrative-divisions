@@ -1,0 +1,866 @@
+[
+  {
+    "id": "PA050101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Agua Fría",
+      "en": "Agua Fria",
+      "slug": "agua-fria-pa050101"
+    },
+    "code": {
+      "id": "PA050101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.851",
+      "lon": "-78.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Camogantí",
+      "en": "Camoganti",
+      "slug": "camoganti-pa050102"
+    },
+    "code": {
+      "id": "PA050102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.079",
+      "lon": "-77.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chepigana",
+      "en": "Chepigana",
+      "slug": "chepigana-pa050103"
+    },
+    "code": {
+      "id": "PA050103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.146",
+      "lon": "-78.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cucunatí",
+      "en": "Cucunati",
+      "slug": "cucunati-pa050104"
+    },
+    "code": {
+      "id": "PA050104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.554",
+      "lon": "-78.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Garachiné",
+      "en": "Garachine",
+      "slug": "garachine-pa050105"
+    },
+    "code": {
+      "id": "PA050105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.023",
+      "lon": "-78.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Jaqué",
+      "en": "Jaque",
+      "slug": "jaque-pa050106"
+    },
+    "code": {
+      "id": "PA050106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.449",
+      "lon": "-77.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050107",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Palma",
+      "en": "La Palma",
+      "slug": "la-palma-pa050107"
+    },
+    "code": {
+      "id": "PA050107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.199",
+      "lon": "-78.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050108",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Puerto Piña",
+      "en": "Puerto Pina",
+      "slug": "puerto-pina-pa050108"
+    },
+    "code": {
+      "id": "PA050108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.762",
+      "lon": "-78.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050110",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Congo",
+      "en": "Rio Congo",
+      "slug": "rio-congo-pa050110"
+    },
+    "code": {
+      "id": "PA050110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.522",
+      "lon": "-78.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050109",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Congo Arriba",
+      "en": "Rio Congo Arriba",
+      "slug": "rio-congo-arriba-pa050109"
+    },
+    "code": {
+      "id": "PA050109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.749",
+      "lon": "-78.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050111",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Iglesias",
+      "en": "Rio Iglesias",
+      "slug": "rio-iglesias-pa050111"
+    },
+    "code": {
+      "id": "PA050111",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.388",
+      "lon": "-77.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050112",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sambú",
+      "en": "Sambu",
+      "slug": "sambu-pa050112"
+    },
+    "code": {
+      "id": "PA050112",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.024",
+      "lon": "-78.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050113",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Fé",
+      "en": "Santa Fe",
+      "slug": "santa-fe-pa050113"
+    },
+    "code": {
+      "id": "PA050113",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.653",
+      "lon": "-78.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050114",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Setegantí",
+      "en": "Seteganti",
+      "slug": "seteganti-pa050114"
+    },
+    "code": {
+      "id": "PA050114",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.26",
+      "lon": "-78.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050115",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Taimatí",
+      "en": "Taimati",
+      "slug": "taimati-pa050115"
+    },
+    "code": {
+      "id": "PA050115",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.139",
+      "lon": "-78.212"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050116",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tucutí",
+      "en": "Tucuti",
+      "slug": "tucuti-pa050116"
+    },
+    "code": {
+      "id": "PA050116",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0501",
+      "level": 2,
+      "name": {
+        "local": "Chepigana",
+        "en": "Chepigana",
+        "slug": "chepigana-pa0501"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0501",
+        "level": 2,
+        "name": {
+          "local": "Chepigana",
+          "en": "Chepigana",
+          "slug": "chepigana-pa0501"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.746",
+      "lon": "-77.844"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PA030201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Antón",
+      "en": "Anton",
+      "slug": "anton-pa030201"
+    },
+    "code": {
+      "id": "PA030201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.399",
+      "lon": "-80.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Caballero",
+      "en": "Caballero",
+      "slug": "caballero-pa030202"
+    },
+    "code": {
+      "id": "PA030202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.516",
+      "lon": "-80.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cabuya",
+      "en": "Cabuya",
+      "slug": "cabuya-pa030203"
+    },
+    "code": {
+      "id": "PA030203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.522",
+      "lon": "-80.135"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Chirú",
+      "en": "El Chiru",
+      "slug": "el-chiru-pa030204"
+    },
+    "code": {
+      "id": "PA030204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.375",
+      "lon": "-80.203"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Retiro",
+      "en": "El Retiro",
+      "slug": "el-retiro-pa030205"
+    },
+    "code": {
+      "id": "PA030205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.441",
+      "lon": "-80.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Valle",
+      "en": "El Valle",
+      "slug": "el-valle-pa030206"
+    },
+    "code": {
+      "id": "PA030206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.6",
+      "lon": "-80.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Juan Diaz",
+      "en": "Juan Diaz",
+      "slug": "juan-diaz-pa030207"
+    },
+    "code": {
+      "id": "PA030207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.398",
+      "lon": "-80.299"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Hato",
+      "en": "Rio Hato",
+      "slug": "rio-hato-pa030208"
+    },
+    "code": {
+      "id": "PA030208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.43",
+      "lon": "-80.106"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030209",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Juan de Dios",
+      "en": "San Juan de Dios",
+      "slug": "san-juan-de-dios-pa030209"
+    },
+    "code": {
+      "id": "PA030209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.545",
+      "lon": "-80.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030210",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Rita",
+      "en": "Santa Rita",
+      "slug": "santa-rita-pa030210"
+    },
+    "code": {
+      "id": "PA030210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0302",
+      "level": 2,
+      "name": {
+        "local": "Antón",
+        "en": "Anton",
+        "slug": "anton-pa0302"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0302",
+        "level": 2,
+        "name": {
+          "local": "Antón",
+          "en": "Anton",
+          "slug": "anton-pa0302"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.485",
+      "lon": "-80.199"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

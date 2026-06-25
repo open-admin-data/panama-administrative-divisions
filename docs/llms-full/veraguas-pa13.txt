@@ -1,0 +1,405 @@
+# Veraguas — Panama Administrative Divisions
+
+> 12 districts, 84 corregimientos
+> Code: PA13
+> Coordinates: 8.045, -81.237
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Atalaya
+
+Code: PA1301, Coordinates: 8.025, -80.885
+Corregimientos: 5
+
+#### Atalaya
+
+Code: PA130101, Coordinates: 8.053, -80.901
+
+#### El Barrito
+
+Code: PA130102, Coordinates: 7.986, -80.919
+
+#### La Carrillo
+
+Code: PA130103, Coordinates: 7.988, -80.876
+
+#### La Montañuela (La Montanuela)
+
+Code: PA130104, Coordinates: 8.017, -80.835
+
+#### San Antonio
+
+Code: PA130105, Coordinates: 8.075, -80.87
+
+### Calobre
+
+Code: PA1302, Coordinates: 8.381, -80.811
+Corregimientos: 12
+
+#### Barnizal
+
+Code: PA130201, Coordinates: 8.4, -80.751
+
+#### Calobre
+
+Code: PA130202, Coordinates: 8.284, -80.799
+
+#### Chitra
+
+Code: PA130203, Coordinates: 8.53, -80.885
+
+#### El Cocla
+
+Code: PA130204, Coordinates: 8.335, -80.889
+
+#### El Potrero
+
+Code: PA130205, Coordinates: 8.379, -80.804
+
+#### La Laguna
+
+Code: PA130206, Coordinates: 8.323, -80.724
+
+#### La Raya de Calobre
+
+Code: PA130207, Coordinates: 8.205, -80.799
+
+#### La Tetilla
+
+Code: PA130208, Coordinates: 8.247, -80.864
+
+#### La Yeguada
+
+Code: PA130209, Coordinates: 8.469, -80.837
+
+#### Las Guías (Las Guias)
+
+Code: PA130210, Coordinates: 8.229, -80.717
+
+#### Monjarás (Monjaras)
+
+Code: PA130211, Coordinates: 8.385, -80.853
+
+#### San José (San Jose)
+
+Code: PA130212, Coordinates: 8.461, -80.783
+
+### Cañazas (Canazas)
+
+Code: PA1303, Coordinates: 8.399, -81.243
+Corregimientos: 6
+
+#### Cañazas (Canazas)
+
+Code: PA130301, Coordinates: 8.329, -81.244
+
+#### Cerro de Plata
+
+Code: PA130302, Coordinates: 8.303, -81.357
+
+#### El Picador
+
+Code: PA130303, Coordinates: 8.443, -81.302
+
+#### Los Valles
+
+Code: PA130304, Coordinates: 8.448, -81.201
+
+#### San José (San Jose)
+
+Code: PA130305, Coordinates: 8.391, -81.438
+
+#### San Marcelo
+
+Code: PA130306, Coordinates: 8.349, -81.13
+
+### La Mesa
+
+Code: PA1304, Coordinates: 8.172, -81.216
+Corregimientos: 5
+
+#### Bisvalles
+
+Code: PA130401, Coordinates: 8.224, -81.204
+
+#### Boró (Boro)
+
+Code: PA130402, Coordinates: 8.182, -81.304
+
+#### La Mesa
+
+Code: PA130403, Coordinates: 8.168, -81.161
+
+#### Llano Grande
+
+Code: PA130404, Coordinates: 8.106, -81.116
+
+#### San Bartolo
+
+Code: PA130405, Coordinates: 8.229, -81.318
+
+### Las Palmas
+
+Code: PA1305, Coordinates: 8.119, -81.494
+Corregimientos: 12
+
+#### Cerro de Casa
+
+Code: PA130501, Coordinates: 8.132, -81.573
+
+#### Corozal
+
+Code: PA130502, Coordinates: 8.092, -81.412
+
+#### El María (El Maria)
+
+Code: PA130503, Coordinates: 7.998, -81.442
+
+#### El Prado
+
+Code: PA130504, Coordinates: 8.241, -81.485
+
+#### El Rincón (El Rincon)
+
+Code: PA130505, Coordinates: 8.231, -81.412
+
+#### Las Palmas
+
+Code: PA130506, Coordinates: 8.161, -81.426
+
+#### Lolá (Lola)
+
+Code: PA130507, Coordinates: 8.102, -81.474
+
+#### Pixvae
+
+Code: PA130508, Coordinates: 7.882, -81.558
+
+#### Puerto Vidal
+
+Code: PA130509, Coordinates: 8.018, -81.584
+
+#### San Martín de Porres (San Martin de Porres)
+
+Code: PA130510, Coordinates: 8.213, -81.529
+
+#### Viguí (Vigui)
+
+Code: PA130511, Coordinates: 8.343, -81.483
+
+#### Zapotillo
+
+Code: PA130512, Coordinates: 7.976, -81.546
+
+### Mariato
+
+Code: PA1306, Coordinates: 7.482, -80.837
+Corregimientos: 4
+
+#### Arenas
+
+Code: PA130601, Coordinates: 7.313, -80.794
+
+#### Llano de Catival
+
+Code: PA130602, Coordinates: 7.586, -80.909
+
+#### Quebro
+
+Code: PA130603, Coordinates: 7.471, -80.833
+
+#### Tebario
+
+Code: PA130604, Coordinates: 7.718, -80.977
+
+### Montijo
+
+Code: PA1307, Coordinates: 7.483, -81.797
+Corregimientos: 5
+
+#### Gobernadora
+
+Code: PA130701, Coordinates: 7.483, -81.797
+
+#### La Garceana
+
+Code: PA130702, Coordinates: 7.929, -81.019
+
+#### Leones
+
+Code: PA130703, Coordinates: 7.741, -81.127
+
+#### Montijo
+
+Code: PA130704, Coordinates: 8.003, -81.045
+
+#### Pilón (Pilon)
+
+Code: PA130705, Coordinates: 7.973, -81.055
+
+### Río de Jesús (Rio de Jesus)
+
+Code: PA1308, Coordinates: 7.969, -81.153
+Corregimientos: 5
+
+#### Catorce de Noviembre
+
+Code: PA130801, Coordinates: 7.95, -81.099
+
+#### Las Huacas
+
+Code: PA130802, Coordinates: 7.901, -81.164
+
+#### Los Castillos
+
+Code: PA130803, Coordinates: 8.047, -81.087
+
+#### Río de Jesús (Rio de Jesus)
+
+Code: PA130804, Coordinates: 8.009, -81.148
+
+#### Utira
+
+Code: PA130805, Coordinates: 7.992, -81.202
+
+### San Francisco
+
+Code: PA1309, Coordinates: 8.301, -80.973
+Corregimientos: 5
+
+#### Corral Falso
+
+Code: PA130901, Coordinates: 8.212, -80.891
+
+#### Los Hatillos
+
+Code: PA130902, Coordinates: 8.347, -80.938
+
+#### Remance
+
+Code: PA130903, Coordinates: 8.324, -81.064
+
+#### San Francisco
+
+Code: PA130904, Coordinates: 8.262, -80.939
+
+#### San Juan
+
+Code: PA130905, Coordinates: 8.347, -81.018
+
+### Santa Fe
+
+Code: PA1310, Coordinates: 8.648, -80.985
+Corregimientos: 7
+
+#### Calovébora (Calovebora)
+
+Code: PA131001, Coordinates: 8.716, -80.926
+
+#### El Alto
+
+Code: PA131002, Coordinates: 8.522, -81.015
+
+#### El Cuay
+
+Code: PA131003, Coordinates: 8.46, -81.094
+
+#### El Pantano
+
+Code: PA131004, Coordinates: 8.577, -81.062
+
+#### Gatú o Gatucito (Gatu o Gatucito)
+
+Code: PA131005, Coordinates: 8.519, -80.947
+
+#### Río Luis (Rio Luis)
+
+Code: PA131006, Coordinates: 8.635, -81.129
+
+#### Santa Fe
+
+Code: PA131007, Coordinates: 8.511, -81.117
+
+### Santiago
+
+Code: PA1311, Coordinates: 8.004, -80.972
+Corregimientos: 8
+
+#### Canto del Llano
+
+Code: PA131101, Coordinates: 8.169, -80.924
+
+#### La Colorada
+
+Code: PA131102, Coordinates: 8.02, -80.961
+
+#### La Peña (La Pena)
+
+Code: PA131103, Coordinates: 8.211, -81.022
+
+#### La Raya de Santa María (La Raya de Santa Maria)
+
+Code: PA131104, Coordinates: 8.147, -80.764
+
+#### Los Algarrobos
+
+Code: PA131105, Coordinates: 8.106, -81.029
+
+#### Ponuga
+
+Code: PA131106, Coordinates: 7.846, -81
+
+#### San Pedro del Espino
+
+Code: PA131107, Coordinates: 8.162, -81.06
+
+#### Santiago
+
+Code: PA131108, Coordinates: 8.087, -80.798
+
+### Soná (Sona)
+
+Code: PA1312, Coordinates: 7.888, -81.345
+Corregimientos: 10
+
+#### Bahía Honda (Bahia Honda)
+
+Code: PA131201, Coordinates: 7.755, -81.46
+
+#### Calidonia
+
+Code: PA131202, Coordinates: 7.917, -81.424
+
+#### Cativé (Cative)
+
+Code: PA131203, Coordinates: 7.85, -81.39
+
+#### El Marañón (El Maranon)
+
+Code: PA131204, Coordinates: 8.041, -81.236
+
+#### Guarumal
+
+Code: PA131205, Coordinates: 7.804, -81.28
+
+#### La Soledad
+
+Code: PA131206, Coordinates: 7.904, -81.262
+
+#### Quebrada de Oro
+
+Code: PA131207, Coordinates: 8.045, -81.349
+
+#### Río Grande (Rio Grande)
+
+Code: PA131208, Coordinates: 7.687, -81.305
+
+#### Rodeo Viejo
+
+Code: PA131209, Coordinates: 8.1, -81.309
+
+#### Soná (Sona)
+
+Code: PA131210, Coordinates: 7.984, -81.306
+

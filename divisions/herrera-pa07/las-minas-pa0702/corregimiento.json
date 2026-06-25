@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA070201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chepo",
+      "en": "Chepo",
+      "slug": "chepo-pa070201"
+    },
+    "code": {
+      "id": "PA070201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0702",
+      "level": 2,
+      "name": {
+        "local": "Las Minas",
+        "en": "Las Minas",
+        "slug": "las-minas-pa0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0702",
+        "level": 2,
+        "name": {
+          "local": "Las Minas",
+          "en": "Las Minas",
+          "slug": "las-minas-pa0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.634",
+      "lon": "-80.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chumical",
+      "en": "Chumical",
+      "slug": "chumical-pa070202"
+    },
+    "code": {
+      "id": "PA070202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0702",
+      "level": 2,
+      "name": {
+        "local": "Las Minas",
+        "en": "Las Minas",
+        "slug": "las-minas-pa0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0702",
+        "level": 2,
+        "name": {
+          "local": "Las Minas",
+          "en": "Las Minas",
+          "slug": "las-minas-pa0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.816",
+      "lon": "-80.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Toro",
+      "en": "El Toro",
+      "slug": "el-toro-pa070203"
+    },
+    "code": {
+      "id": "PA070203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0702",
+      "level": 2,
+      "name": {
+        "local": "Las Minas",
+        "en": "Las Minas",
+        "slug": "las-minas-pa0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0702",
+        "level": 2,
+        "name": {
+          "local": "Las Minas",
+          "en": "Las Minas",
+          "slug": "las-minas-pa0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.727",
+      "lon": "-80.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Minas",
+      "en": "Las Minas",
+      "slug": "las-minas-pa070204"
+    },
+    "code": {
+      "id": "PA070204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0702",
+      "level": 2,
+      "name": {
+        "local": "Las Minas",
+        "en": "Las Minas",
+        "slug": "las-minas-pa0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0702",
+        "level": 2,
+        "name": {
+          "local": "Las Minas",
+          "en": "Las Minas",
+          "slug": "las-minas-pa0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.771",
+      "lon": "-80.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Leones",
+      "en": "Leones",
+      "slug": "leones-pa070205"
+    },
+    "code": {
+      "id": "PA070205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0702",
+      "level": 2,
+      "name": {
+        "local": "Las Minas",
+        "en": "Las Minas",
+        "slug": "las-minas-pa0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0702",
+        "level": 2,
+        "name": {
+          "local": "Las Minas",
+          "en": "Las Minas",
+          "slug": "las-minas-pa0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.761",
+      "lon": "-80.815"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Quebrada del Rosario",
+      "en": "Quebrada del Rosario",
+      "slug": "quebrada-del-rosario-pa070206"
+    },
+    "code": {
+      "id": "PA070206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0702",
+      "level": 2,
+      "name": {
+        "local": "Las Minas",
+        "en": "Las Minas",
+        "slug": "las-minas-pa0702"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0702",
+        "level": 2,
+        "name": {
+          "local": "Las Minas",
+          "en": "Las Minas",
+          "slug": "las-minas-pa0702"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.687",
+      "lon": "-80.748"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

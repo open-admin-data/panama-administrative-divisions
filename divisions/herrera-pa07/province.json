@@ -1,0 +1,34 @@
+{
+  "id": "PA07",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Herrera",
+    "en": "Herrera",
+    "slug": "herrera-pa07"
+  },
+  "code": {
+    "id": "PA07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "corregimiento": 45
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.821",
+    "lon": "-80.755"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/herrera-pa07/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

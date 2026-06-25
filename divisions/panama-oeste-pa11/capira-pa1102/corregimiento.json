@@ -1,0 +1,704 @@
+[
+  {
+    "id": "PA110201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Caimito",
+      "en": "Caimito",
+      "slug": "caimito-pa110201"
+    },
+    "code": {
+      "id": "PA110201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.805",
+      "lon": "-79.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Campana",
+      "en": "Campana",
+      "slug": "campana-pa110202"
+    },
+    "code": {
+      "id": "PA110202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.686",
+      "lon": "-79.909"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Capira",
+      "en": "Capira",
+      "slug": "capira-pa110203"
+    },
+    "code": {
+      "id": "PA110203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.763",
+      "lon": "-79.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cermeño",
+      "en": "Cermeno",
+      "slug": "cermeno-pa110204"
+    },
+    "code": {
+      "id": "PA110204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.723",
+      "lon": "-79.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cirí de los Sotos",
+      "en": "Ciri de los Sotos",
+      "slug": "ciri-de-los-sotos-pa110205"
+    },
+    "code": {
+      "id": "PA110205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.933",
+      "lon": "-80.101"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cirí Grande",
+      "en": "Ciri Grande",
+      "slug": "ciri-grande-pa110206"
+    },
+    "code": {
+      "id": "PA110206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.745",
+      "lon": "-80.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cacao",
+      "en": "El Cacao",
+      "slug": "el-cacao-pa110207"
+    },
+    "code": {
+      "id": "PA110207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.732",
+      "lon": "-80.024"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Trinidad",
+      "en": "La Trinidad",
+      "slug": "la-trinidad-pa110208"
+    },
+    "code": {
+      "id": "PA110208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.9",
+      "lon": "-80.018"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110210",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Ollas Arriba",
+      "en": "Las Ollas Arriba",
+      "slug": "las-ollas-arriba-pa110210"
+    },
+    "code": {
+      "id": "PA110210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.794",
+      "lon": "-79.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110209",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Lídice",
+      "en": "Lidice",
+      "slug": "lidice-pa110209"
+    },
+    "code": {
+      "id": "PA110209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.744",
+      "lon": "-79.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110211",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Rosa",
+      "en": "Santa Rosa",
+      "slug": "santa-rosa-pa110211"
+    },
+    "code": {
+      "id": "PA110211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.858",
+      "lon": "-80.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110212",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Villa Carmen",
+      "en": "Villa Carmen",
+      "slug": "villa-carmen-pa110212"
+    },
+    "code": {
+      "id": "PA110212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.803",
+      "lon": "-79.864"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110213",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Villa Rosario",
+      "en": "Villa Rosario",
+      "slug": "villa-rosario-pa110213"
+    },
+    "code": {
+      "id": "PA110213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1102",
+      "level": 2,
+      "name": {
+        "local": "Capira",
+        "en": "Capira",
+        "slug": "capira-pa1102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1102",
+        "level": 2,
+        "name": {
+          "local": "Capira",
+          "en": "Capira",
+          "slug": "capira-pa1102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.794",
+      "lon": "-79.839"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

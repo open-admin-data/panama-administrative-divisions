@@ -1,0 +1,47 @@
+{
+  "id": "PA0705",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Parita",
+    "en": "Parita",
+    "slug": "parita-pa0705"
+  },
+  "code": {
+    "id": "PA0705",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA07",
+    "level": 1,
+    "name": {
+      "local": "Herrera",
+      "en": "Herrera",
+      "slug": "herrera-pa07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA07",
+      "level": 1,
+      "name": {
+        "local": "Herrera",
+        "en": "Herrera",
+        "slug": "herrera-pa07"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.021",
+    "lon": "-80.57"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,47 @@
+{
+  "id": "PA0904",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Macaracas",
+    "en": "Macaracas",
+    "slug": "macaracas-pa0904"
+  },
+  "code": {
+    "id": "PA0904",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA09",
+    "level": 1,
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-pa09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.653",
+    "lon": "-80.516"
+  },
+  "metadata": {},
+  "source": {}
+}

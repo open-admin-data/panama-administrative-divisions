@@ -1,0 +1,47 @@
+{
+  "id": "PA1205",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "San Miguelito",
+    "en": "San Miguelito",
+    "slug": "san-miguelito-pa1205"
+  },
+  "code": {
+    "id": "PA1205",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA12",
+    "level": 1,
+    "name": {
+      "local": "Panamá",
+      "en": "Panama",
+      "slug": "panama-pa12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA12",
+      "level": 1,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa12"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.055",
+    "lon": "-79.489"
+  },
+  "metadata": {},
+  "source": {}
+}

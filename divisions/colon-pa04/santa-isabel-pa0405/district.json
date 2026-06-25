@@ -1,0 +1,47 @@
+{
+  "id": "PA0405",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Santa Isabel",
+    "en": "Santa Isabel",
+    "slug": "santa-isabel-pa0405"
+  },
+  "code": {
+    "id": "PA0405",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA04",
+    "level": 1,
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-pa04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA04",
+      "level": 1,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa04"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.474",
+    "lon": "-79.25"
+  },
+  "metadata": {},
+  "source": {}
+}

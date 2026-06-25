@@ -1,0 +1,239 @@
+# Panama — Panama Administrative Divisions
+
+> 6 districts, 50 corregimientos
+> Code: PA12
+> Coordinates: 8.935, -78.527
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Balboa
+
+Code: PA1201, Coordinates: 8.347, -78.898
+Corregimientos: 6
+
+#### La Ensenada
+
+Code: PA120101, Coordinates: 8.339, -78.87
+
+#### La Esmeralda
+
+Code: PA120102, Coordinates: 8.275, -78.846
+
+#### La Guinea
+
+Code: PA120103, Coordinates: 8.341, -78.912
+
+#### Pedro González (Pedro Gonzalez)
+
+Code: PA120104, Coordinates: 8.263, -79.1
+
+#### Saboga
+
+Code: PA120105, Coordinates: 8.622, -79.062
+
+#### San Miguel
+
+Code: PA120106, Coordinates: 8.413, -78.915
+
+### Chepo
+
+Code: PA1202, Coordinates: 9.09, -78.599
+Corregimientos: 8
+
+#### Cañita (Canita)
+
+Code: PA120201, Coordinates: 9.287, -78.836
+
+#### Chepillo
+
+Code: PA120202, Coordinates: 8.95, -79.128
+
+#### Chepo
+
+Code: PA120203, Coordinates: 9.138, -79.096
+
+#### El Llano
+
+Code: PA120204, Coordinates: 9.15, -78.912
+
+#### Kuna de Madungandí (Kuna de Madungandi)
+
+Code: PA120205, Coordinates: 9.149, -78.361
+
+#### Las Margaritas
+
+Code: PA120206, Coordinates: 9.26, -79.12
+
+#### Santa Cruz de Chinina
+
+Code: PA120207, Coordinates: 9.005, -78.98
+
+#### Tortí (Torti)
+
+Code: PA120208, Coordinates: 8.96, -78.622
+
+### Chimán (Chiman)
+
+Code: PA1203, Coordinates: 8.662, -78.538
+Corregimientos: 5
+
+#### Brujas
+
+Code: PA120301, Coordinates: 8.571, -78.521
+
+#### Chimán (Chiman)
+
+Code: PA120302, Coordinates: 8.759, -78.554
+
+#### Gonzalo Vasquez
+
+Code: PA120303, Coordinates: 8.419, -78.439
+
+#### Pasiga
+
+Code: PA120304, Coordinates: 8.896, -78.804
+
+#### Unión Santeña (Union Santena)
+
+Code: PA120305, Coordinates: 8.817, -78.673
+
+### Panamá (Panama)
+
+Code: PA1204, Coordinates: 9.227, -79.373
+Corregimientos: 19
+
+#### Ancón (Ancon)
+
+Code: PA120401, Coordinates: 9.061, -79.605
+
+#### Bella Vista
+
+Code: PA120402, Coordinates: 8.981, -79.519
+
+#### Betania
+
+Code: PA120403, Coordinates: 9.007, -79.528
+
+#### Chilibre
+
+Code: PA120404, Coordinates: 9.303, -79.438
+
+#### Curundú (Curundu)
+
+Code: PA120405, Coordinates: 8.977, -79.533
+
+#### El Chorrillo
+
+Code: PA120406, Coordinates: 8.954, -79.537
+
+#### Juan Díaz (Juan Diaz)
+
+Code: PA120407, Coordinates: 9.04, -79.434
+
+#### La Exposición o Calidonia (La Exposicion o Calidonia)
+
+Code: PA120408, Coordinates: 8.969, -79.533
+
+#### Las Cumbres
+
+Code: PA120409, Coordinates: 9.121, -79.523
+
+#### Pacora
+
+Code: PA120410, Coordinates: 9.145, -79.354
+
+#### Parque Lefevre
+
+Code: PA120411, Coordinates: 9.014, -79.48
+
+#### Pedregal
+
+Code: PA120412, Coordinates: 9.099, -79.433
+
+#### Pueblo Nuevo
+
+Code: PA120413, Coordinates: 9.003, -79.518
+
+#### Río Abajo (Rio Abajo)
+
+Code: PA120414, Coordinates: 9.01, -79.506
+
+#### San Felipe
+
+Code: PA120415, Coordinates: 8.951, -79.533
+
+#### San Francisco
+
+Code: PA120416, Coordinates: 8.987, -79.503
+
+#### San Martín (San Martin)
+
+Code: PA120417, Coordinates: 9.21, -79.263
+
+#### Santa Ana
+
+Code: PA120418, Coordinates: 8.961, -79.538
+
+#### Tocumen
+
+Code: PA120419, Coordinates: 9.118, -79.4
+
+### San Miguelito
+
+Code: PA1205, Coordinates: 9.055, -79.489
+Corregimientos: 9
+
+#### Amelia Denis de Icaza
+
+Code: PA120501, Coordinates: 9.04, -79.504
+
+#### Arnulfo Arias
+
+Code: PA120502, Coordinates: 9.063, -79.478
+
+#### Belisario Frías (Belisario Frias)
+
+Code: PA120503, Coordinates: 9.078, -79.485
+
+#### Belisario Porras
+
+Code: PA120504, Coordinates: 9.056, -79.494
+
+#### José Domingo Espinar (Jose Domingo Espinar)
+
+Code: PA120505, Coordinates: 9.049, -79.471
+
+#### Mateo Iturralde
+
+Code: PA120506, Coordinates: 9.032, -79.485
+
+#### Omar Torrijos
+
+Code: PA120507, Coordinates: 9.063, -79.514
+
+#### Rufina Alfaro
+
+Code: PA120508, Coordinates: 9.073, -79.451
+
+#### Victoriano Lorenzo
+
+Code: PA120509, Coordinates: 9.028, -79.5
+
+### Taboga
+
+Code: PA1206, Coordinates: 8.789, -79.561
+Corregimientos: 3
+
+#### Otoque Occidente
+
+Code: PA120601, Coordinates: 8.601, -79.607
+
+#### Otoque Oriente
+
+Code: PA120602, Coordinates: 8.6, -79.597
+
+#### Taboga
+
+Code: PA120603, Coordinates: 8.789, -79.561
+

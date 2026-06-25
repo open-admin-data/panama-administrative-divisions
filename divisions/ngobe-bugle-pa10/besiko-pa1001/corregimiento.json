@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA100101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Boca De Balsa",
+      "en": "Boca De Balsa",
+      "slug": "boca-de-balsa-pa100101"
+    },
+    "code": {
+      "id": "PA100101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.577",
+      "lon": "-82.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Camarón Arriba",
+      "en": "Camaron Arriba",
+      "slug": "camaron-arriba-pa100102"
+    },
+    "code": {
+      "id": "PA100102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.389",
+      "lon": "-81.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Banco",
+      "en": "Cerro Banco",
+      "slug": "cerro-banco-pa100103"
+    },
+    "code": {
+      "id": "PA100103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.465",
+      "lon": "-82.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro De Patena",
+      "en": "Cerro De Patena",
+      "slug": "cerro-de-patena-pa100104"
+    },
+    "code": {
+      "id": "PA100104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.444",
+      "lon": "-81.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Emplanada de Chorcha",
+      "en": "Emplanada de Chorcha",
+      "slug": "emplanada-de-chorcha-pa100105"
+    },
+    "code": {
+      "id": "PA100105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.498",
+      "lon": "-82.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nämnoni",
+      "en": "Namnoni",
+      "slug": "namnoni-pa100106"
+    },
+    "code": {
+      "id": "PA100106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.371",
+      "lon": "-81.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100107",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Niba",
+      "en": "Niba",
+      "slug": "niba-pa100107"
+    },
+    "code": {
+      "id": "PA100107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.566",
+      "lon": "-81.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100108",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Soloy",
+      "en": "Soloy",
+      "slug": "soloy-pa100108"
+    },
+    "code": {
+      "id": "PA100108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1001",
+      "level": 2,
+      "name": {
+        "local": "Besiko",
+        "en": "Besiko",
+        "slug": "besiko-pa1001"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1001",
+        "level": 2,
+        "name": {
+          "local": "Besiko",
+          "en": "Besiko",
+          "slug": "besiko-pa1001"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.55",
+      "lon": "-82.091"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

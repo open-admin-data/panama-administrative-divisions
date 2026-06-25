@@ -1,0 +1,47 @@
+{
+  "id": "PA0906",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Pocrí",
+    "en": "Pocri",
+    "slug": "pocri-pa0906"
+  },
+  "code": {
+    "id": "PA0906",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA09",
+    "level": 1,
+    "name": {
+      "local": "Los Santos",
+      "en": "Los Santos",
+      "slug": "los-santos-pa09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA09",
+      "level": 1,
+      "name": {
+        "local": "Los Santos",
+        "en": "Los Santos",
+        "slug": "los-santos-pa09"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.638",
+    "lon": "-80.145"
+  },
+  "metadata": {},
+  "source": {}
+}

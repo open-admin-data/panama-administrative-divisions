@@ -1,0 +1,34 @@
+{
+  "id": "PA05",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Darién",
+    "en": "Darien",
+    "slug": "darien-pa05"
+  },
+  "code": {
+    "id": "PA05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "corregimiento": 25
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.156",
+    "lon": "-77.927"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/darien-pa05/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

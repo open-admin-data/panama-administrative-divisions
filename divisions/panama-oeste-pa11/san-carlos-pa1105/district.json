@@ -1,0 +1,47 @@
+{
+  "id": "PA1105",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "San Carlos",
+    "en": "San Carlos",
+    "slug": "san-carlos-pa1105"
+  },
+  "code": {
+    "id": "PA1105",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA11",
+    "level": 1,
+    "name": {
+      "local": "Panamá Oeste",
+      "en": "Panama Oeste",
+      "slug": "panama-oeste-pa11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA11",
+      "level": 1,
+      "name": {
+        "local": "Panamá Oeste",
+        "en": "Panama Oeste",
+        "slug": "panama-oeste-pa11"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.52",
+    "lon": "-79.999"
+  },
+  "metadata": {},
+  "source": {}
+}

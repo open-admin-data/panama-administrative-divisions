@@ -1,0 +1,47 @@
+{
+  "id": "PA1303",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Cañazas",
+    "en": "Canazas",
+    "slug": "canazas-pa1303"
+  },
+  "code": {
+    "id": "PA1303",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA13",
+    "level": 1,
+    "name": {
+      "local": "Veraguas",
+      "en": "Veraguas",
+      "slug": "veraguas-pa13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.399",
+    "lon": "-81.243"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA021001",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Breñón",
+      "en": "Brenon",
+      "slug": "brenon-pa021001"
+    },
+    "code": {
+      "id": "PA021001",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0210",
+      "level": 2,
+      "name": {
+        "local": "Renacimiento",
+        "en": "Renacimiento",
+        "slug": "renacimiento-pa0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0210",
+        "level": 2,
+        "name": {
+          "local": "Renacimiento",
+          "en": "Renacimiento",
+          "slug": "renacimiento-pa0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.614",
+      "lon": "-82.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021002",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cañas Gordas",
+      "en": "Canas Gordas",
+      "slug": "canas-gordas-pa021002"
+    },
+    "code": {
+      "id": "PA021002",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0210",
+      "level": 2,
+      "name": {
+        "local": "Renacimiento",
+        "en": "Renacimiento",
+        "slug": "renacimiento-pa0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0210",
+        "level": 2,
+        "name": {
+          "local": "Renacimiento",
+          "en": "Renacimiento",
+          "slug": "renacimiento-pa0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.721",
+      "lon": "-82.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021003",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Monte Lirio",
+      "en": "Monte Lirio",
+      "slug": "monte-lirio-pa021003"
+    },
+    "code": {
+      "id": "PA021003",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0210",
+      "level": 2,
+      "name": {
+        "local": "Renacimiento",
+        "en": "Renacimiento",
+        "slug": "renacimiento-pa0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0210",
+        "level": 2,
+        "name": {
+          "local": "Renacimiento",
+          "en": "Renacimiento",
+          "slug": "renacimiento-pa0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.841",
+      "lon": "-82.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021004",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Plaza Caisán",
+      "en": "Plaza Caisan",
+      "slug": "plaza-caisan-pa021004"
+    },
+    "code": {
+      "id": "PA021004",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0210",
+      "level": 2,
+      "name": {
+        "local": "Renacimiento",
+        "en": "Renacimiento",
+        "slug": "renacimiento-pa0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0210",
+        "level": 2,
+        "name": {
+          "local": "Renacimiento",
+          "en": "Renacimiento",
+          "slug": "renacimiento-pa0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.748",
+      "lon": "-82.794"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021005",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Sereno",
+      "en": "Rio Sereno",
+      "slug": "rio-sereno-pa021005"
+    },
+    "code": {
+      "id": "PA021005",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0210",
+      "level": 2,
+      "name": {
+        "local": "Renacimiento",
+        "en": "Renacimiento",
+        "slug": "renacimiento-pa0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0210",
+        "level": 2,
+        "name": {
+          "local": "Renacimiento",
+          "en": "Renacimiento",
+          "slug": "renacimiento-pa0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.812",
+      "lon": "-82.858"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021006",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pa021006"
+    },
+    "code": {
+      "id": "PA021006",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0210",
+      "level": 2,
+      "name": {
+        "local": "Renacimiento",
+        "en": "Renacimiento",
+        "slug": "renacimiento-pa0210"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0210",
+        "level": 2,
+        "name": {
+          "local": "Renacimiento",
+          "en": "Renacimiento",
+          "slug": "renacimiento-pa0210"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.669",
+      "lon": "-82.773"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

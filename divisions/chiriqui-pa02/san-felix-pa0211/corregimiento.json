@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA021101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Juay",
+      "en": "Juay",
+      "slug": "juay-pa021101"
+    },
+    "code": {
+      "id": "PA021101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0211",
+      "level": 2,
+      "name": {
+        "local": "San Félix",
+        "en": "San Felix",
+        "slug": "san-felix-pa0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0211",
+        "level": 2,
+        "name": {
+          "local": "San Félix",
+          "en": "San Felix",
+          "slug": "san-felix-pa0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.3",
+      "lon": "-81.958"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Lajas",
+      "en": "La Lajas",
+      "slug": "la-lajas-pa021102"
+    },
+    "code": {
+      "id": "PA021102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0211",
+      "level": 2,
+      "name": {
+        "local": "San Félix",
+        "en": "San Felix",
+        "slug": "san-felix-pa0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0211",
+        "level": 2,
+        "name": {
+          "local": "San Félix",
+          "en": "San Felix",
+          "slug": "san-felix-pa0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.203",
+      "lon": "-81.853"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Lajas Adentro",
+      "en": "Lajas Adentro",
+      "slug": "lajas-adentro-pa021103"
+    },
+    "code": {
+      "id": "PA021103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0211",
+      "level": 2,
+      "name": {
+        "local": "San Félix",
+        "en": "San Felix",
+        "slug": "san-felix-pa0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0211",
+        "level": 2,
+        "name": {
+          "local": "San Félix",
+          "en": "San Felix",
+          "slug": "san-felix-pa0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.227",
+      "lon": "-81.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Félix",
+      "en": "San Felix",
+      "slug": "san-felix-pa021104"
+    },
+    "code": {
+      "id": "PA021104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0211",
+      "level": 2,
+      "name": {
+        "local": "San Félix",
+        "en": "San Felix",
+        "slug": "san-felix-pa0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0211",
+        "level": 2,
+        "name": {
+          "local": "San Félix",
+          "en": "San Felix",
+          "slug": "san-felix-pa0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.302",
+      "lon": "-81.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA021105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Cruz",
+      "en": "Santa Cruz",
+      "slug": "santa-cruz-pa021105"
+    },
+    "code": {
+      "id": "PA021105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0211",
+      "level": 2,
+      "name": {
+        "local": "San Félix",
+        "en": "San Felix",
+        "slug": "san-felix-pa0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0211",
+        "level": 2,
+        "name": {
+          "local": "San Félix",
+          "en": "San Felix",
+          "slug": "san-felix-pa0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.242",
+      "lon": "-81.908"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

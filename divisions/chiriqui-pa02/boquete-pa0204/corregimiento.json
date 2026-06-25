@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA020401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Alto Boquete",
+      "en": "Alto Boquete",
+      "slug": "alto-boquete-pa020401"
+    },
+    "code": {
+      "id": "PA020401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0204",
+      "level": 2,
+      "name": {
+        "local": "Boquete",
+        "en": "Boquete",
+        "slug": "boquete-pa0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0204",
+        "level": 2,
+        "name": {
+          "local": "Boquete",
+          "en": "Boquete",
+          "slug": "boquete-pa0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.683",
+      "lon": "-82.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bajo Boquete",
+      "en": "Bajo Boquete",
+      "slug": "bajo-boquete-pa020402"
+    },
+    "code": {
+      "id": "PA020402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0204",
+      "level": 2,
+      "name": {
+        "local": "Boquete",
+        "en": "Boquete",
+        "slug": "boquete-pa0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0204",
+        "level": 2,
+        "name": {
+          "local": "Boquete",
+          "en": "Boquete",
+          "slug": "boquete-pa0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.768",
+      "lon": "-82.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Caldera",
+      "en": "Caldera",
+      "slug": "caldera-pa020403"
+    },
+    "code": {
+      "id": "PA020403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0204",
+      "level": 2,
+      "name": {
+        "local": "Boquete",
+        "en": "Boquete",
+        "slug": "boquete-pa0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0204",
+        "level": 2,
+        "name": {
+          "local": "Boquete",
+          "en": "Boquete",
+          "slug": "boquete-pa0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.707",
+      "lon": "-82.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Jaramillo",
+      "en": "Jaramillo",
+      "slug": "jaramillo-pa020404"
+    },
+    "code": {
+      "id": "PA020404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0204",
+      "level": 2,
+      "name": {
+        "local": "Boquete",
+        "en": "Boquete",
+        "slug": "boquete-pa0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0204",
+        "level": 2,
+        "name": {
+          "local": "Boquete",
+          "en": "Boquete",
+          "slug": "boquete-pa0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.773",
+      "lon": "-82.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Naranjos",
+      "en": "Los Naranjos",
+      "slug": "los-naranjos-pa020405"
+    },
+    "code": {
+      "id": "PA020405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0204",
+      "level": 2,
+      "name": {
+        "local": "Boquete",
+        "en": "Boquete",
+        "slug": "boquete-pa0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0204",
+        "level": 2,
+        "name": {
+          "local": "Boquete",
+          "en": "Boquete",
+          "slug": "boquete-pa0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.837",
+      "lon": "-82.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020406",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Palmira",
+      "en": "Palmira",
+      "slug": "palmira-pa020406"
+    },
+    "code": {
+      "id": "PA020406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0204",
+      "level": 2,
+      "name": {
+        "local": "Boquete",
+        "en": "Boquete",
+        "slug": "boquete-pa0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0204",
+        "level": 2,
+        "name": {
+          "local": "Boquete",
+          "en": "Boquete",
+          "slug": "boquete-pa0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.749",
+      "lon": "-82.47"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

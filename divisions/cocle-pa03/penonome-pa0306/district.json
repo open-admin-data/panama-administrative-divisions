@@ -1,0 +1,47 @@
+{
+  "id": "PA0306",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Penonomé",
+    "en": "Penonome",
+    "slug": "penonome-pa0306"
+  },
+  "code": {
+    "id": "PA0306",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA03",
+    "level": 1,
+    "name": {
+      "local": "Coclé",
+      "en": "Cocle",
+      "slug": "cocle-pa03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA03",
+      "level": 1,
+      "name": {
+        "local": "Coclé",
+        "en": "Cocle",
+        "slug": "cocle-pa03"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.684",
+    "lon": "-80.249"
+  },
+  "metadata": {},
+  "source": {}
+}

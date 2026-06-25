@@ -1,0 +1,78 @@
+# Panama Administrative Divisions
+
+> Open dataset of Panama's administrative hierarchy:
+> 13 provinces, 76 districts, 594 corregimientos.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total provinces: 13
+- Total districts: 76
+- Total corregimientos: 594
+- Coordinates: included (all levels)
+- Last updated: 2026-06-25
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All provinces (JSON)](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/data/all-province.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/data/all-district.json)
+- [All corregimientos (JSON)](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/data/all-corregimiento.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/data/schema.json)
+
+## Browse by Province
+
+- [Bocas del Toro](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/bocas-del-toro-pa01/) — 3 districts, 15 corregimientos
+- [Chiriqui](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/chiriqui-pa02/) — 13 districts, 91 corregimientos
+- [Cocle](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/cocle-pa03/) — 6 districts, 42 corregimientos
+- [Colon](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/colon-pa04/) — 5 districts, 40 corregimientos
+- [Darien](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/darien-pa05/) — 2 districts, 25 corregimientos
+- [Embera](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/embera-pa06/) — 2 districts, 5 corregimientos
+- [Herrera](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/herrera-pa07/) — 7 districts, 45 corregimientos
+- [Kuna Yala](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/kuna-yala-pa08/) — 1 districts, 4 corregimientos
+- [Los Santos](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/los-santos-pa09/) — 7 districts, 79 corregimientos
+- [Ngobe Bugle](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/ngobe-bugle-pa10/) — 7 districts, 57 corregimientos
+- [Panama Oeste](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/panama-oeste-pa11/) — 5 districts, 57 corregimientos
+- [Panama](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/panama-pa12/) — 6 districts, 50 corregimientos
+- [Veraguas](https://github.com/open-admin-data/panama-administrative-divisions/tree/main/divisions/veraguas-pa13/) — 12 districts, 84 corregimientos
+
+## Per-Province Full Data
+
+- [Bocas del Toro](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/bocas-del-toro-pa01.txt)
+- [Chiriqui](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/chiriqui-pa02.txt)
+- [Cocle](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/cocle-pa03.txt)
+- [Colon](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/colon-pa04.txt)
+- [Darien](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/darien-pa05.txt)
+- [Embera](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/embera-pa06.txt)
+- [Herrera](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/herrera-pa07.txt)
+- [Kuna Yala](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/kuna-yala-pa08.txt)
+- [Los Santos](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/los-santos-pa09.txt)
+- [Ngobe Bugle](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/ngobe-bugle-pa10.txt)
+- [Panama Oeste](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/panama-oeste-pa11.txt)
+- [Panama](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/panama-pa12.txt)
+- [Veraguas](https://raw.githubusercontent.com/open-admin-data/panama-administrative-divisions/main/docs/llms-full/veraguas-pa13.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (province), 2 (district), 3 (corregimiento)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Panama Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/panama-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

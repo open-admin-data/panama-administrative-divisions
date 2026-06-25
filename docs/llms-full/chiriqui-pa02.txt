@@ -1,0 +1,438 @@
+# Chiriqui — Panama Administrative Divisions
+
+> 13 districts, 91 corregimientos
+> Code: PA02
+> Coordinates: 8.459, -82.515
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Alanje
+
+Code: PA0201, Coordinates: 8.366, -82.631
+Corregimientos: 7
+
+#### Alanje
+
+Code: PA020101, Coordinates: 8.387, -82.551
+
+#### Divalá (Divala)
+
+Code: PA020102, Coordinates: 8.395, -82.714
+
+#### El Tejar
+
+Code: PA020103, Coordinates: 8.431, -82.562
+
+#### Guarumal
+
+Code: PA020104, Coordinates: 8.331, -82.555
+
+#### Palo Grande
+
+Code: PA020105, Coordinates: 8.35, -82.602
+
+#### Querévalo (Querevalo)
+
+Code: PA020106, Coordinates: 8.347, -82.506
+
+#### Santo Tomás (Santo Tomas)
+
+Code: PA020107, Coordinates: 8.391, -82.638
+
+### Barú (Baru)
+
+Code: PA0202, Coordinates: 8.304, -82.907
+Corregimientos: 5
+
+#### Baco
+
+Code: PA020201, Coordinates: 8.369, -82.788
+
+#### Limones
+
+Code: PA020202, Coordinates: 8.11, -82.88
+
+#### Progreso
+
+Code: PA020203, Coordinates: 8.479, -82.836
+
+#### Puerto Armuelles
+
+Code: PA020204, Coordinates: 8.266, -82.897
+
+#### Rodolfo Aguilar Delgado
+
+Code: PA020205, Coordinates: 8.369, -82.905
+
+### Boquerón (Boqueron)
+
+Code: PA0203, Coordinates: 8.619, -82.571
+Corregimientos: 8
+
+#### Bágala (Bagala)
+
+Code: PA020301, Coordinates: 8.503, -82.549
+
+#### Boquerón (Boqueron)
+
+Code: PA020302, Coordinates: 8.536, -82.592
+
+#### Cordillera
+
+Code: PA020303, Coordinates: 8.726, -82.618
+
+#### Guabal
+
+Code: PA020304, Coordinates: 8.622, -82.557
+
+#### Guayabal
+
+Code: PA020305, Coordinates: 8.663, -82.576
+
+#### Paraíso (Paraiso)
+
+Code: PA020306, Coordinates: 8.693, -82.597
+
+#### Pedregal
+
+Code: PA020307, Coordinates: 8.494, -82.599
+
+#### Tijeras
+
+Code: PA020308, Coordinates: 8.47, -82.57
+
+### Boquete
+
+Code: PA0204, Coordinates: 8.742, -82.366
+Corregimientos: 6
+
+#### Alto Boquete
+
+Code: PA020401, Coordinates: 8.683, -82.425
+
+#### Bajo Boquete
+
+Code: PA020402, Coordinates: 8.768, -82.437
+
+#### Caldera
+
+Code: PA020403, Coordinates: 8.707, -82.326
+
+#### Jaramillo
+
+Code: PA020404, Coordinates: 8.773, -82.379
+
+#### Los Naranjos
+
+Code: PA020405, Coordinates: 8.837, -82.466
+
+#### Palmira
+
+Code: PA020406, Coordinates: 8.749, -82.47
+
+### Bugaba
+
+Code: PA0205, Coordinates: 8.674, -82.669
+Corregimientos: 13
+
+#### Aserrío de Gariché (Aserrio de Gariche)
+
+Code: PA020501, Coordinates: 8.492, -82.797
+
+#### Bugaba
+
+Code: PA020502, Coordinates: 8.484, -82.621
+
+#### Cerro Punta
+
+Code: PA020503, Coordinates: 8.853, -82.6
+
+#### El Bongo
+
+Code: PA020504, Coordinates: 8.602, -82.619
+
+#### Gómez (Gomez)
+
+Code: PA020505, Coordinates: 8.556, -82.756
+
+#### La Concepción (La Concepcion)
+
+Code: PA020506, Coordinates: 8.603, -82.639
+
+#### La Estrella
+
+Code: PA020507, Coordinates: 8.505, -82.669
+
+#### San Andrés (San Andres)
+
+Code: PA020508, Coordinates: 8.642, -82.709
+
+#### Santa Marta
+
+Code: PA020509, Coordinates: 8.501, -82.696
+
+#### Santa Rosa
+
+Code: PA020510, Coordinates: 8.609, -82.681
+
+#### Santo Domingo
+
+Code: PA020511, Coordinates: 8.481, -82.744
+
+#### Sortová (Sortova)
+
+Code: PA020512, Coordinates: 8.585, -82.658
+
+#### Volcán (Volcan)
+
+Code: PA020513, Coordinates: 8.779, -82.662
+
+### David
+
+Code: PA0206, Coordinates: 8.521, -82.49
+Corregimientos: 10
+
+#### Bijagual
+
+Code: PA020601, Coordinates: 8.497, -82.32
+
+#### Chiriquí (Chiriqui)
+
+Code: PA020602, Coordinates: 8.361, -82.308
+
+#### Cochea
+
+Code: PA020603, Coordinates: 8.541, -82.362
+
+#### David
+
+Code: PA020604, Coordinates: 8.399, -82.425
+
+#### Guacá (Guaca)
+
+Code: PA020605, Coordinates: 8.624, -82.526
+
+#### Las Lomas
+
+Code: PA020606, Coordinates: 8.431, -82.365
+
+#### Pedregal
+
+Code: PA020607, Coordinates: 8.25, -82.392
+
+#### San Carlos
+
+Code: PA020608, Coordinates: 8.534, -82.516
+
+#### San Pablo Nuevo
+
+Code: PA020609, Coordinates: 8.375, -82.486
+
+#### San Pablo Viejo
+
+Code: PA020610, Coordinates: 8.45, -82.484
+
+### Dolega
+
+Code: PA0207, Coordinates: 8.616, -82.47
+Corregimientos: 7
+
+#### Dolega
+
+Code: PA020701, Coordinates: 8.54, -82.438
+
+#### Dos Ríos (Dos Rios)
+
+Code: PA020702, Coordinates: 8.542, -82.386
+
+#### Los Anastacios
+
+Code: PA020703, Coordinates: 8.524, -82.411
+
+#### Potrerillos
+
+Code: PA020705, Coordinates: 8.712, -82.492
+
+#### Potrerillos Abajo
+
+Code: PA020704, Coordinates: 8.635, -82.466
+
+#### Rovira
+
+Code: PA020706, Coordinates: 8.684, -82.525
+
+#### Tinajas
+
+Code: PA020707, Coordinates: 8.557, -82.468
+
+### Gualaca
+
+Code: PA0208, Coordinates: 8.6, -82.239
+Corregimientos: 5
+
+#### Gualaca
+
+Code: PA020801, Coordinates: 8.557, -82.265
+
+#### Hornito
+
+Code: PA020802, Coordinates: 8.712, -82.202
+
+#### Los Angeles
+
+Code: PA020803, Coordinates: 8.519, -82.192
+
+#### Paja de Sombrero
+
+Code: PA020804, Coordinates: 8.637, -82.285
+
+#### Rincón (Rincon)
+
+Code: PA020805, Coordinates: 8.459, -82.238
+
+### Remedios
+
+Code: PA0209, Coordinates: 8.221, -81.776
+Corregimientos: 5
+
+#### El Nancito
+
+Code: PA020901, Coordinates: 8.243, -81.748
+
+#### El Porvenir
+
+Code: PA020902, Coordinates: 8.264, -81.826
+
+#### El Puerto
+
+Code: PA020903, Coordinates: 8.181, -81.773
+
+#### Remedios
+
+Code: PA020904, Coordinates: 8.21, -81.811
+
+#### Santa Lucía (Santa Lucia)
+
+Code: PA020905, Coordinates: 8.248, -81.789
+
+### Renacimiento
+
+Code: PA0210, Coordinates: 8.737, -82.804
+Corregimientos: 6
+
+#### Breñón (Brenon)
+
+Code: PA021001, Coordinates: 8.614, -82.813
+
+#### Cañas Gordas (Canas Gordas)
+
+Code: PA021002, Coordinates: 8.721, -82.865
+
+#### Monte Lirio
+
+Code: PA021003, Coordinates: 8.841, -82.79
+
+#### Plaza Caisán (Plaza Caisan)
+
+Code: PA021004, Coordinates: 8.748, -82.794
+
+#### Río Sereno (Rio Sereno)
+
+Code: PA021005, Coordinates: 8.812, -82.858
+
+#### Santa Cruz
+
+Code: PA021006, Coordinates: 8.669, -82.773
+
+### San Félix (San Felix)
+
+Code: PA0211, Coordinates: 8.247, -81.894
+Corregimientos: 5
+
+#### Juay
+
+Code: PA021101, Coordinates: 8.3, -81.958
+
+#### La Lajas
+
+Code: PA021102, Coordinates: 8.203, -81.853
+
+#### Lajas Adentro
+
+Code: PA021103, Coordinates: 8.227, -81.88
+
+#### San Félix (San Felix)
+
+Code: PA021104, Coordinates: 8.302, -81.891
+
+#### Santa Cruz
+
+Code: PA021105, Coordinates: 8.242, -81.908
+
+### San Lorenzo
+
+Code: PA0212, Coordinates: 8.322, -82.099
+Corregimientos: 5
+
+#### Boca Chica
+
+Code: PA021201, Coordinates: 8.231, -82.174
+
+#### Boca del Monte
+
+Code: PA021202, Coordinates: 8.4, -82.126
+
+#### Horconcitos
+
+Code: PA021203, Coordinates: 8.29, -82.148
+
+#### San Juan
+
+Code: PA021204, Coordinates: 8.281, -82.012
+
+#### San Lorenzo
+
+Code: PA021205, Coordinates: 8.314, -82.096
+
+### Tolé (Tole)
+
+Code: PA0213, Coordinates: 8.19, -81.665
+Corregimientos: 9
+
+#### Bella Vista
+
+Code: PA021301, Coordinates: 8.201, -81.607
+
+#### Cerro Viejo
+
+Code: PA021302, Coordinates: 8.264, -81.564
+
+#### El Cristo
+
+Code: PA021303, Coordinates: 8.333, -81.597
+
+#### Justo Fidel Palacios
+
+Code: PA021304, Coordinates: 8.345, -81.528
+
+#### Lajas de Tolé (Lajas de Tole)
+
+Code: PA021305, Coordinates: 8.166, -81.667
+
+#### Potrero de Caña (Potrero de Cana)
+
+Code: PA021306, Coordinates: 8.286, -81.704
+
+#### Quebrada de Piedra
+
+Code: PA021307, Coordinates: 8.072, -81.655
+
+#### Tolé (Tole)
+
+Code: PA021308, Coordinates: 8.216, -81.702
+
+#### Veladero
+
+Code: PA021309, Coordinates: 8.246, -81.631
+

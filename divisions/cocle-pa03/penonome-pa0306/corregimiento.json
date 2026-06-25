@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PA030601",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cañaveral",
+      "en": "Canaveral",
+      "slug": "canaveral-pa030601"
+    },
+    "code": {
+      "id": "PA030601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.514",
+      "lon": "-80.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030602",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chiguirí Arriba",
+      "en": "Chiguiri Arriba",
+      "slug": "chiguiri-arriba-pa030602"
+    },
+    "code": {
+      "id": "PA030602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.694",
+      "lon": "-80.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030603",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Coclé",
+      "en": "Cocle",
+      "slug": "cocle-pa030603"
+    },
+    "code": {
+      "id": "PA030603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.404",
+      "lon": "-80.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030604",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Coco",
+      "en": "El Coco",
+      "slug": "el-coco-pa030604"
+    },
+    "code": {
+      "id": "PA030604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.417",
+      "lon": "-80.35"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030605",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pajonal",
+      "en": "Pajonal",
+      "slug": "pajonal-pa030605"
+    },
+    "code": {
+      "id": "PA030605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.589",
+      "lon": "-80.25"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030606",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Penonomé",
+      "en": "Penonome",
+      "slug": "penonome-pa030606"
+    },
+    "code": {
+      "id": "PA030606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.526",
+      "lon": "-80.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030607",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Grande",
+      "en": "Rio Grande",
+      "slug": "rio-grande-pa030607"
+    },
+    "code": {
+      "id": "PA030607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.437",
+      "lon": "-80.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030608",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Indio",
+      "en": "Rio Indio",
+      "slug": "rio-indio-pa030608"
+    },
+    "code": {
+      "id": "PA030608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.924",
+      "lon": "-80.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030609",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Toabré",
+      "en": "Toabre",
+      "slug": "toabre-pa030609"
+    },
+    "code": {
+      "id": "PA030609",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.735",
+      "lon": "-80.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030610",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tulu",
+      "en": "Tulu",
+      "slug": "tulu-pa030610"
+    },
+    "code": {
+      "id": "PA030610",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0306",
+      "level": 2,
+      "name": {
+        "local": "Penonomé",
+        "en": "Penonome",
+        "slug": "penonome-pa0306"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0306",
+        "level": 2,
+        "name": {
+          "local": "Penonomé",
+          "en": "Penonome",
+          "slug": "penonome-pa0306"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.714",
+      "lon": "-80.403"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

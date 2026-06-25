@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA070701",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chupampa",
+      "en": "Chupampa",
+      "slug": "chupampa-pa070701"
+    },
+    "code": {
+      "id": "PA070701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0707",
+      "level": 2,
+      "name": {
+        "local": "Santa María",
+        "en": "Santa Maria",
+        "slug": "santa-maria-pa0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0707",
+        "level": 2,
+        "name": {
+          "local": "Santa María",
+          "en": "Santa Maria",
+          "slug": "santa-maria-pa0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.067",
+      "lon": "-80.759"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070702",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Limón",
+      "en": "El Limon",
+      "slug": "el-limon-pa070702"
+    },
+    "code": {
+      "id": "PA070702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0707",
+      "level": 2,
+      "name": {
+        "local": "Santa María",
+        "en": "Santa Maria",
+        "slug": "santa-maria-pa0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0707",
+        "level": 2,
+        "name": {
+          "local": "Santa María",
+          "en": "Santa Maria",
+          "slug": "santa-maria-pa0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.05",
+      "lon": "-80.719"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070703",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Rincón",
+      "en": "El Rincon",
+      "slug": "el-rincon-pa070703"
+    },
+    "code": {
+      "id": "PA070703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0707",
+      "level": 2,
+      "name": {
+        "local": "Santa María",
+        "en": "Santa Maria",
+        "slug": "santa-maria-pa0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0707",
+        "level": 2,
+        "name": {
+          "local": "Santa María",
+          "en": "Santa Maria",
+          "slug": "santa-maria-pa0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.102",
+      "lon": "-80.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070704",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Canelos",
+      "en": "Los Canelos",
+      "slug": "los-canelos-pa070704"
+    },
+    "code": {
+      "id": "PA070704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0707",
+      "level": 2,
+      "name": {
+        "local": "Santa María",
+        "en": "Santa Maria",
+        "slug": "santa-maria-pa0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0707",
+        "level": 2,
+        "name": {
+          "local": "Santa María",
+          "en": "Santa Maria",
+          "slug": "santa-maria-pa0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.088",
+      "lon": "-80.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070705",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa María",
+      "en": "Santa Maria",
+      "slug": "santa-maria-pa070705"
+    },
+    "code": {
+      "id": "PA070705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0707",
+      "level": 2,
+      "name": {
+        "local": "Santa María",
+        "en": "Santa Maria",
+        "slug": "santa-maria-pa0707"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0707",
+        "level": 2,
+        "name": {
+          "local": "Santa María",
+          "en": "Santa Maria",
+          "slug": "santa-maria-pa0707"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.093",
+      "lon": "-80.643"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

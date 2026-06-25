@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "PA120401",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Ancón",
+      "en": "Ancon",
+      "slug": "ancon-pa120401"
+    },
+    "code": {
+      "id": "PA120401",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.061",
+      "lon": "-79.605"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120402",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bella Vista",
+      "en": "Bella Vista",
+      "slug": "bella-vista-pa120402"
+    },
+    "code": {
+      "id": "PA120402",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.981",
+      "lon": "-79.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120403",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Betania",
+      "en": "Betania",
+      "slug": "betania-pa120403"
+    },
+    "code": {
+      "id": "PA120403",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.007",
+      "lon": "-79.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120404",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chilibre",
+      "en": "Chilibre",
+      "slug": "chilibre-pa120404"
+    },
+    "code": {
+      "id": "PA120404",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.303",
+      "lon": "-79.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120405",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Curundú",
+      "en": "Curundu",
+      "slug": "curundu-pa120405"
+    },
+    "code": {
+      "id": "PA120405",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.977",
+      "lon": "-79.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120406",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Chorrillo",
+      "en": "El Chorrillo",
+      "slug": "el-chorrillo-pa120406"
+    },
+    "code": {
+      "id": "PA120406",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.954",
+      "lon": "-79.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120407",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Juan Díaz",
+      "en": "Juan Diaz",
+      "slug": "juan-diaz-pa120407"
+    },
+    "code": {
+      "id": "PA120407",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.04",
+      "lon": "-79.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120408",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Exposición o Calidonia",
+      "en": "La Exposicion o Calidonia",
+      "slug": "la-exposicion-o-calidonia-pa120408"
+    },
+    "code": {
+      "id": "PA120408",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.969",
+      "lon": "-79.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120409",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Cumbres",
+      "en": "Las Cumbres",
+      "slug": "las-cumbres-pa120409"
+    },
+    "code": {
+      "id": "PA120409",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.121",
+      "lon": "-79.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120410",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pacora",
+      "en": "Pacora",
+      "slug": "pacora-pa120410"
+    },
+    "code": {
+      "id": "PA120410",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.145",
+      "lon": "-79.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120411",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Parque Lefevre",
+      "en": "Parque Lefevre",
+      "slug": "parque-lefevre-pa120411"
+    },
+    "code": {
+      "id": "PA120411",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.014",
+      "lon": "-79.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120412",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pedregal",
+      "en": "Pedregal",
+      "slug": "pedregal-pa120412"
+    },
+    "code": {
+      "id": "PA120412",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.099",
+      "lon": "-79.433"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120413",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pueblo Nuevo",
+      "en": "Pueblo Nuevo",
+      "slug": "pueblo-nuevo-pa120413"
+    },
+    "code": {
+      "id": "PA120413",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.003",
+      "lon": "-79.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120414",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Abajo",
+      "en": "Rio Abajo",
+      "slug": "rio-abajo-pa120414"
+    },
+    "code": {
+      "id": "PA120414",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.01",
+      "lon": "-79.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120415",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Felipe",
+      "en": "San Felipe",
+      "slug": "san-felipe-pa120415"
+    },
+    "code": {
+      "id": "PA120415",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.951",
+      "lon": "-79.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120416",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-pa120416"
+    },
+    "code": {
+      "id": "PA120416",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.987",
+      "lon": "-79.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120417",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Martín",
+      "en": "San Martin",
+      "slug": "san-martin-pa120417"
+    },
+    "code": {
+      "id": "PA120417",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.21",
+      "lon": "-79.263"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120418",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santa Ana",
+      "en": "Santa Ana",
+      "slug": "santa-ana-pa120418"
+    },
+    "code": {
+      "id": "PA120418",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.961",
+      "lon": "-79.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120419",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tocumen",
+      "en": "Tocumen",
+      "slug": "tocumen-pa120419"
+    },
+    "code": {
+      "id": "PA120419",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1204",
+      "level": 2,
+      "name": {
+        "local": "Panamá",
+        "en": "Panama",
+        "slug": "panama-pa1204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1204",
+        "level": 2,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa1204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.118",
+      "lon": "-79.4"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

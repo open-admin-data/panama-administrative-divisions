@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA130801",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Catorce de Noviembre",
+      "en": "Catorce de Noviembre",
+      "slug": "catorce-de-noviembre-pa130801"
+    },
+    "code": {
+      "id": "PA130801",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1308",
+      "level": 2,
+      "name": {
+        "local": "Río de Jesús",
+        "en": "Rio de Jesus",
+        "slug": "rio-de-jesus-pa1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1308",
+        "level": 2,
+        "name": {
+          "local": "Río de Jesús",
+          "en": "Rio de Jesus",
+          "slug": "rio-de-jesus-pa1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.95",
+      "lon": "-81.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130802",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Huacas",
+      "en": "Las Huacas",
+      "slug": "las-huacas-pa130802"
+    },
+    "code": {
+      "id": "PA130802",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1308",
+      "level": 2,
+      "name": {
+        "local": "Río de Jesús",
+        "en": "Rio de Jesus",
+        "slug": "rio-de-jesus-pa1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1308",
+        "level": 2,
+        "name": {
+          "local": "Río de Jesús",
+          "en": "Rio de Jesus",
+          "slug": "rio-de-jesus-pa1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.901",
+      "lon": "-81.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130803",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Castillos",
+      "en": "Los Castillos",
+      "slug": "los-castillos-pa130803"
+    },
+    "code": {
+      "id": "PA130803",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1308",
+      "level": 2,
+      "name": {
+        "local": "Río de Jesús",
+        "en": "Rio de Jesus",
+        "slug": "rio-de-jesus-pa1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1308",
+        "level": 2,
+        "name": {
+          "local": "Río de Jesús",
+          "en": "Rio de Jesus",
+          "slug": "rio-de-jesus-pa1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.047",
+      "lon": "-81.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130804",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río de Jesús",
+      "en": "Rio de Jesus",
+      "slug": "rio-de-jesus-pa130804"
+    },
+    "code": {
+      "id": "PA130804",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1308",
+      "level": 2,
+      "name": {
+        "local": "Río de Jesús",
+        "en": "Rio de Jesus",
+        "slug": "rio-de-jesus-pa1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1308",
+        "level": 2,
+        "name": {
+          "local": "Río de Jesús",
+          "en": "Rio de Jesus",
+          "slug": "rio-de-jesus-pa1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.009",
+      "lon": "-81.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130805",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Utira",
+      "en": "Utira",
+      "slug": "utira-pa130805"
+    },
+    "code": {
+      "id": "PA130805",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1308",
+      "level": 2,
+      "name": {
+        "local": "Río de Jesús",
+        "en": "Rio de Jesus",
+        "slug": "rio-de-jesus-pa1308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1308",
+        "level": 2,
+        "name": {
+          "local": "Río de Jesús",
+          "en": "Rio de Jesus",
+          "slug": "rio-de-jesus-pa1308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.992",
+      "lon": "-81.202"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA030301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Harino",
+      "en": "El Harino",
+      "slug": "el-harino-pa030301"
+    },
+    "code": {
+      "id": "PA030301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0303",
+      "level": 2,
+      "name": {
+        "local": "La Pintada",
+        "en": "La Pintada",
+        "slug": "la-pintada-pa0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0303",
+        "level": 2,
+        "name": {
+          "local": "La Pintada",
+          "en": "La Pintada",
+          "slug": "la-pintada-pa0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.688",
+      "lon": "-80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Potrero",
+      "en": "El Potrero",
+      "slug": "el-potrero-pa030302"
+    },
+    "code": {
+      "id": "PA030302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0303",
+      "level": 2,
+      "name": {
+        "local": "La Pintada",
+        "en": "La Pintada",
+        "slug": "la-pintada-pa0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0303",
+        "level": 2,
+        "name": {
+          "local": "La Pintada",
+          "en": "La Pintada",
+          "slug": "la-pintada-pa0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.555",
+      "lon": "-80.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Pintada",
+      "en": "La Pintada",
+      "slug": "la-pintada-pa030303"
+    },
+    "code": {
+      "id": "PA030303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0303",
+      "level": 2,
+      "name": {
+        "local": "La Pintada",
+        "en": "La Pintada",
+        "slug": "la-pintada-pa0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0303",
+        "level": 2,
+        "name": {
+          "local": "La Pintada",
+          "en": "La Pintada",
+          "slug": "la-pintada-pa0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.571",
+      "lon": "-80.447"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Lomas",
+      "en": "Las Lomas",
+      "slug": "las-lomas-pa030304"
+    },
+    "code": {
+      "id": "PA030304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0303",
+      "level": 2,
+      "name": {
+        "local": "La Pintada",
+        "en": "La Pintada",
+        "slug": "la-pintada-pa0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0303",
+        "level": 2,
+        "name": {
+          "local": "La Pintada",
+          "en": "La Pintada",
+          "slug": "la-pintada-pa0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.62",
+      "lon": "-80.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano Grande",
+      "en": "Llano Grande",
+      "slug": "llano-grande-pa030305"
+    },
+    "code": {
+      "id": "PA030305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0303",
+      "level": 2,
+      "name": {
+        "local": "La Pintada",
+        "en": "La Pintada",
+        "slug": "la-pintada-pa0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0303",
+        "level": 2,
+        "name": {
+          "local": "La Pintada",
+          "en": "La Pintada",
+          "slug": "la-pintada-pa0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.781",
+      "lon": "-80.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA030306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Piedras Gordas",
+      "en": "Piedras Gordas",
+      "slug": "piedras-gordas-pa030306"
+    },
+    "code": {
+      "id": "PA030306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0303",
+      "level": 2,
+      "name": {
+        "local": "La Pintada",
+        "en": "La Pintada",
+        "slug": "la-pintada-pa0303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA03",
+        "level": 1,
+        "name": {
+          "local": "Coclé",
+          "en": "Cocle",
+          "slug": "cocle-pa03"
+        }
+      },
+      {
+        "id": "PA0303",
+        "level": 2,
+        "name": {
+          "local": "La Pintada",
+          "en": "La Pintada",
+          "slug": "la-pintada-pa0303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.695",
+      "lon": "-80.524"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "PA06",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Emberá",
+    "en": "Embera",
+    "slug": "embera-pa06"
+  },
+  "code": {
+    "id": "PA06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 2,
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.427",
+    "lon": "-77.586"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/embera-pa06/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

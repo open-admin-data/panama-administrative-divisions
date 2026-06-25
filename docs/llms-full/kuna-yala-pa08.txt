@@ -1,0 +1,30 @@
+# Kuna Yala — Panama Administrative Divisions
+
+> 1 districts, 4 corregimientos
+> Code: PA08
+> Coordinates: 9.047, -77.886
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Kuna Yala
+
+Code: PA0801, Coordinates: 9.047, -77.886
+Corregimientos: 4
+
+#### Ailigandí (Ailigandi)
+
+Code: PA080101, Coordinates: 9.208, -78.146
+
+#### Narganá (Nargana)
+
+Code: PA080102, Coordinates: 9.402, -78.799
+
+#### Puerto Obaldía (Puerto Obaldia)
+
+Code: PA080103, Coordinates: 8.601, -77.457
+
+#### Tubualá (Tubuala)
+
+Code: PA080104, Coordinates: 8.854, -77.704
+

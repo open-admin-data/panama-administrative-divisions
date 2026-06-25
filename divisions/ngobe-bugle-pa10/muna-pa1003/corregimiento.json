@@ -1,0 +1,650 @@
+[
+  {
+    "id": "PA100301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Alto Caballero",
+      "en": "Alto Caballero",
+      "slug": "alto-caballero-pa100301"
+    },
+    "code": {
+      "id": "PA100301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.318",
+      "lon": "-81.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bakama",
+      "en": "Bakama",
+      "slug": "bakama-pa100302"
+    },
+    "code": {
+      "id": "PA100302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.284",
+      "lon": "-81.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Caña",
+      "en": "Cerro Cana",
+      "slug": "cerro-cana-pa100303"
+    },
+    "code": {
+      "id": "PA100303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.336",
+      "lon": "-81.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro Puerco",
+      "en": "Cerro Puerco",
+      "slug": "cerro-puerco-pa100304"
+    },
+    "code": {
+      "id": "PA100304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.332",
+      "lon": "-81.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Chichica",
+      "en": "Chichica",
+      "slug": "chichica-pa100305"
+    },
+    "code": {
+      "id": "PA100305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.372",
+      "lon": "-81.664"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Krüa",
+      "en": "Krua",
+      "slug": "krua-pa100306"
+    },
+    "code": {
+      "id": "PA100306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.544",
+      "lon": "-81.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100307",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Maraca",
+      "en": "Maraca",
+      "slug": "maraca-pa100307"
+    },
+    "code": {
+      "id": "PA100307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.39",
+      "lon": "-81.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100308",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Nibra",
+      "en": "Nibra",
+      "slug": "nibra-pa100308"
+    },
+    "code": {
+      "id": "PA100308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.315",
+      "lon": "-81.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100309",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Peña Blanca",
+      "en": "Pena Blanca",
+      "slug": "pena-blanca-pa100309"
+    },
+    "code": {
+      "id": "PA100309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.485",
+      "lon": "-81.683"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100310",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Roka",
+      "en": "Roka",
+      "slug": "roka-pa100310"
+    },
+    "code": {
+      "id": "PA100310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.504",
+      "lon": "-81.61"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100311",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sitio Prado",
+      "en": "Sitio Prado",
+      "slug": "sitio-prado-pa100311"
+    },
+    "code": {
+      "id": "PA100311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.421",
+      "lon": "-81.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA100312",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Umani",
+      "en": "Umani",
+      "slug": "umani-pa100312"
+    },
+    "code": {
+      "id": "PA100312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1003",
+      "level": 2,
+      "name": {
+        "local": "Müna",
+        "en": "Muna",
+        "slug": "muna-pa1003"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA10",
+        "level": 1,
+        "name": {
+          "local": "Ngöbe Buglé",
+          "en": "Ngobe Bugle",
+          "slug": "ngobe-bugle-pa10"
+        }
+      },
+      {
+        "id": "PA1003",
+        "level": 2,
+        "name": {
+          "local": "Müna",
+          "en": "Muna",
+          "slug": "muna-pa1003"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.299",
+      "lon": "-81.716"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

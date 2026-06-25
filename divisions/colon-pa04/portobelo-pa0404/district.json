@@ -1,0 +1,47 @@
+{
+  "id": "PA0404",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Portobelo",
+    "en": "Portobelo",
+    "slug": "portobelo-pa0404"
+  },
+  "code": {
+    "id": "PA0404",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA04",
+    "level": 1,
+    "name": {
+      "local": "Colón",
+      "en": "Colon",
+      "slug": "colon-pa04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA04",
+      "level": 1,
+      "name": {
+        "local": "Colón",
+        "en": "Colon",
+        "slug": "colon-pa04"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.501",
+    "lon": "-79.61"
+  },
+  "metadata": {},
+  "source": {}
+}

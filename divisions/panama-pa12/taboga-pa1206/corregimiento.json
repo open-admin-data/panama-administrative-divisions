@@ -1,0 +1,164 @@
+[
+  {
+    "id": "PA120601",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Otoque Occidente",
+      "en": "Otoque Occidente",
+      "slug": "otoque-occidente-pa120601"
+    },
+    "code": {
+      "id": "PA120601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1206",
+      "level": 2,
+      "name": {
+        "local": "Taboga",
+        "en": "Taboga",
+        "slug": "taboga-pa1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1206",
+        "level": 2,
+        "name": {
+          "local": "Taboga",
+          "en": "Taboga",
+          "slug": "taboga-pa1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.601",
+      "lon": "-79.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120602",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Otoque Oriente",
+      "en": "Otoque Oriente",
+      "slug": "otoque-oriente-pa120602"
+    },
+    "code": {
+      "id": "PA120602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1206",
+      "level": 2,
+      "name": {
+        "local": "Taboga",
+        "en": "Taboga",
+        "slug": "taboga-pa1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1206",
+        "level": 2,
+        "name": {
+          "local": "Taboga",
+          "en": "Taboga",
+          "slug": "taboga-pa1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.6",
+      "lon": "-79.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120603",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Taboga",
+      "en": "Taboga",
+      "slug": "taboga-pa120603"
+    },
+    "code": {
+      "id": "PA120603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1206",
+      "level": 2,
+      "name": {
+        "local": "Taboga",
+        "en": "Taboga",
+        "slug": "taboga-pa1206"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1206",
+        "level": 2,
+        "name": {
+          "local": "Taboga",
+          "en": "Taboga",
+          "slug": "taboga-pa1206"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.789",
+      "lon": "-79.561"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

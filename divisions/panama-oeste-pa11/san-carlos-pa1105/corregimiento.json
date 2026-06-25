@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PA110501",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Espino",
+      "en": "El Espino",
+      "slug": "el-espino-pa110501"
+    },
+    "code": {
+      "id": "PA110501",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.496",
+      "lon": "-80.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110502",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Higo",
+      "en": "El Higo",
+      "slug": "el-higo-pa110502"
+    },
+    "code": {
+      "id": "PA110502",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.464",
+      "lon": "-80.04"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110503",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guayabito",
+      "en": "Guayabito",
+      "slug": "guayabito-pa110503"
+    },
+    "code": {
+      "id": "PA110503",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.534",
+      "lon": "-79.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110504",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Ermita",
+      "en": "La Ermita",
+      "slug": "la-ermita-pa110504"
+    },
+    "code": {
+      "id": "PA110504",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.462",
+      "lon": "-80.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110505",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Laguna",
+      "en": "La Laguna",
+      "slug": "la-laguna-pa110505"
+    },
+    "code": {
+      "id": "PA110505",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.601",
+      "lon": "-80.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110506",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Uvas",
+      "en": "Las Uvas",
+      "slug": "las-uvas-pa110506"
+    },
+    "code": {
+      "id": "PA110506",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.468",
+      "lon": "-79.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110507",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Llanitos",
+      "en": "Los Llanitos",
+      "slug": "los-llanitos-pa110507"
+    },
+    "code": {
+      "id": "PA110507",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.571",
+      "lon": "-80.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110508",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Carlos",
+      "en": "San Carlos",
+      "slug": "san-carlos-pa110508"
+    },
+    "code": {
+      "id": "PA110508",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.488",
+      "lon": "-79.966"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA110509",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-pa110509"
+    },
+    "code": {
+      "id": "PA110509",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1105",
+      "level": 2,
+      "name": {
+        "local": "San Carlos",
+        "en": "San Carlos",
+        "slug": "san-carlos-pa1105"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA11",
+        "level": 1,
+        "name": {
+          "local": "Panamá Oeste",
+          "en": "Panama Oeste",
+          "slug": "panama-oeste-pa11"
+        }
+      },
+      {
+        "id": "PA1105",
+        "level": 2,
+        "name": {
+          "local": "San Carlos",
+          "en": "San Carlos",
+          "slug": "san-carlos-pa1105"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.539",
+      "lon": "-79.938"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

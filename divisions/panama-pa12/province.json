@@ -1,0 +1,34 @@
+{
+  "id": "PA12",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Panamá",
+    "en": "Panama",
+    "slug": "panama-pa12"
+  },
+  "code": {
+    "id": "PA12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "corregimiento": 50
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.935",
+    "lon": "-78.527"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/panama-pa12/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA070601",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Barrero",
+      "en": "El Barrero",
+      "slug": "el-barrero-pa070601"
+    },
+    "code": {
+      "id": "PA070601",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.917",
+      "lon": "-80.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070602",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Ciruelo",
+      "en": "El Ciruelo",
+      "slug": "el-ciruelo-pa070602"
+    },
+    "code": {
+      "id": "PA070602",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.875",
+      "lon": "-80.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070603",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Pájaro",
+      "en": "El Pajaro",
+      "slug": "el-pajaro-pa070603"
+    },
+    "code": {
+      "id": "PA070603",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.932",
+      "lon": "-80.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070604",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Pedregoso",
+      "en": "El Pedregoso",
+      "slug": "el-pedregoso-pa070604"
+    },
+    "code": {
+      "id": "PA070604",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.907",
+      "lon": "-80.652"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070605",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Cabras",
+      "en": "Las Cabras",
+      "slug": "las-cabras-pa070605"
+    },
+    "code": {
+      "id": "PA070605",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.863",
+      "lon": "-80.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070606",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pesé",
+      "en": "Pese",
+      "slug": "pese-pa070606"
+    },
+    "code": {
+      "id": "PA070606",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.899",
+      "lon": "-80.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070607",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Rincón Hondo",
+      "en": "Rincon Hondo",
+      "slug": "rincon-hondo-pa070607"
+    },
+    "code": {
+      "id": "PA070607",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.822",
+      "lon": "-80.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070608",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Sabanagrande",
+      "en": "Sabanagrande",
+      "slug": "sabanagrande-pa070608"
+    },
+    "code": {
+      "id": "PA070608",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0706",
+      "level": 2,
+      "name": {
+        "local": "Pesé",
+        "en": "Pese",
+        "slug": "pese-pa0706"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0706",
+        "level": 2,
+        "name": {
+          "local": "Pesé",
+          "en": "Pese",
+          "slug": "pese-pa0706"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.848",
+      "lon": "-80.671"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

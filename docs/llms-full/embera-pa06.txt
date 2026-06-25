@@ -1,0 +1,39 @@
+# Embera — Panama Administrative Divisions
+
+> 2 districts, 5 corregimientos
+> Code: PA06
+> Coordinates: 8.427, -77.586
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Cémaco (Cemaco)
+
+Code: PA0601, Coordinates: 8.427, -77.586
+Corregimientos: 3
+
+#### Cirilo Guainora
+
+Code: PA060101, Coordinates: 8.161, -77.455
+
+#### Lajas Blancas
+
+Code: PA060102, Coordinates: 8.514, -77.661
+
+#### Manuel Ortega
+
+Code: PA060103, Coordinates: 8.332, -77.497
+
+### Sambú (Sambu)
+
+Code: PA0602, Coordinates: 7.839, -78.142
+Corregimientos: 2
+
+#### Jingurudó (Jingurudo)
+
+Code: PA060201, Coordinates: 7.783, -78.083
+
+#### Río Sábalo (Rio Sabalo)
+
+Code: PA060202, Coordinates: 7.881, -78.234
+

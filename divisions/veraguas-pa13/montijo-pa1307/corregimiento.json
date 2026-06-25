@@ -1,0 +1,272 @@
+[
+  {
+    "id": "PA130701",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Gobernadora",
+      "en": "Gobernadora",
+      "slug": "gobernadora-pa130701"
+    },
+    "code": {
+      "id": "PA130701",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1307",
+      "level": 2,
+      "name": {
+        "local": "Montijo",
+        "en": "Montijo",
+        "slug": "montijo-pa1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1307",
+        "level": 2,
+        "name": {
+          "local": "Montijo",
+          "en": "Montijo",
+          "slug": "montijo-pa1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.483",
+      "lon": "-81.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130702",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Garceana",
+      "en": "La Garceana",
+      "slug": "la-garceana-pa130702"
+    },
+    "code": {
+      "id": "PA130702",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1307",
+      "level": 2,
+      "name": {
+        "local": "Montijo",
+        "en": "Montijo",
+        "slug": "montijo-pa1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1307",
+        "level": 2,
+        "name": {
+          "local": "Montijo",
+          "en": "Montijo",
+          "slug": "montijo-pa1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.929",
+      "lon": "-81.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130703",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Leones",
+      "en": "Leones",
+      "slug": "leones-pa130703"
+    },
+    "code": {
+      "id": "PA130703",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1307",
+      "level": 2,
+      "name": {
+        "local": "Montijo",
+        "en": "Montijo",
+        "slug": "montijo-pa1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1307",
+        "level": 2,
+        "name": {
+          "local": "Montijo",
+          "en": "Montijo",
+          "slug": "montijo-pa1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.741",
+      "lon": "-81.127"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130704",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Montijo",
+      "en": "Montijo",
+      "slug": "montijo-pa130704"
+    },
+    "code": {
+      "id": "PA130704",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1307",
+      "level": 2,
+      "name": {
+        "local": "Montijo",
+        "en": "Montijo",
+        "slug": "montijo-pa1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1307",
+        "level": 2,
+        "name": {
+          "local": "Montijo",
+          "en": "Montijo",
+          "slug": "montijo-pa1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.003",
+      "lon": "-81.045"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130705",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pilón",
+      "en": "Pilon",
+      "slug": "pilon-pa130705"
+    },
+    "code": {
+      "id": "PA130705",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1307",
+      "level": 2,
+      "name": {
+        "local": "Montijo",
+        "en": "Montijo",
+        "slug": "montijo-pa1307"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1307",
+        "level": 2,
+        "name": {
+          "local": "Montijo",
+          "en": "Montijo",
+          "slug": "montijo-pa1307"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.973",
+      "lon": "-81.055"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

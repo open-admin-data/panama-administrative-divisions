@@ -1,0 +1,47 @@
+{
+  "id": "PA0702",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Las Minas",
+    "en": "Las Minas",
+    "slug": "las-minas-pa0702"
+  },
+  "code": {
+    "id": "PA0702",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA07",
+    "level": 1,
+    "name": {
+      "local": "Herrera",
+      "en": "Herrera",
+      "slug": "herrera-pa07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA07",
+      "level": 1,
+      "name": {
+        "local": "Herrera",
+        "en": "Herrera",
+        "slug": "herrera-pa07"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 6
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "7.696",
+    "lon": "-80.809"
+  },
+  "metadata": {},
+  "source": {}
+}

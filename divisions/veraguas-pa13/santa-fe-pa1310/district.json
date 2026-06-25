@@ -1,0 +1,47 @@
+{
+  "id": "PA1310",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Santa Fe",
+    "en": "Santa Fe",
+    "slug": "santa-fe-pa1310"
+  },
+  "code": {
+    "id": "PA1310",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA13",
+    "level": 1,
+    "name": {
+      "local": "Veraguas",
+      "en": "Veraguas",
+      "slug": "veraguas-pa13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.648",
+    "lon": "-80.985"
+  },
+  "metadata": {},
+  "source": {}
+}

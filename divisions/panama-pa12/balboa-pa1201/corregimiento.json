@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA120101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Ensenada",
+      "en": "La Ensenada",
+      "slug": "la-ensenada-pa120101"
+    },
+    "code": {
+      "id": "PA120101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1201",
+      "level": 2,
+      "name": {
+        "local": "Balboa",
+        "en": "Balboa",
+        "slug": "balboa-pa1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1201",
+        "level": 2,
+        "name": {
+          "local": "Balboa",
+          "en": "Balboa",
+          "slug": "balboa-pa1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.339",
+      "lon": "-78.87"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Esmeralda",
+      "en": "La Esmeralda",
+      "slug": "la-esmeralda-pa120102"
+    },
+    "code": {
+      "id": "PA120102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1201",
+      "level": 2,
+      "name": {
+        "local": "Balboa",
+        "en": "Balboa",
+        "slug": "balboa-pa1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1201",
+        "level": 2,
+        "name": {
+          "local": "Balboa",
+          "en": "Balboa",
+          "slug": "balboa-pa1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.275",
+      "lon": "-78.846"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Guinea",
+      "en": "La Guinea",
+      "slug": "la-guinea-pa120103"
+    },
+    "code": {
+      "id": "PA120103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1201",
+      "level": 2,
+      "name": {
+        "local": "Balboa",
+        "en": "Balboa",
+        "slug": "balboa-pa1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1201",
+        "level": 2,
+        "name": {
+          "local": "Balboa",
+          "en": "Balboa",
+          "slug": "balboa-pa1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.341",
+      "lon": "-78.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pedro González",
+      "en": "Pedro Gonzalez",
+      "slug": "pedro-gonzalez-pa120104"
+    },
+    "code": {
+      "id": "PA120104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1201",
+      "level": 2,
+      "name": {
+        "local": "Balboa",
+        "en": "Balboa",
+        "slug": "balboa-pa1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1201",
+        "level": 2,
+        "name": {
+          "local": "Balboa",
+          "en": "Balboa",
+          "slug": "balboa-pa1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.263",
+      "lon": "-79.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Saboga",
+      "en": "Saboga",
+      "slug": "saboga-pa120105"
+    },
+    "code": {
+      "id": "PA120105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1201",
+      "level": 2,
+      "name": {
+        "local": "Balboa",
+        "en": "Balboa",
+        "slug": "balboa-pa1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1201",
+        "level": 2,
+        "name": {
+          "local": "Balboa",
+          "en": "Balboa",
+          "slug": "balboa-pa1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.622",
+      "lon": "-79.062"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA120106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Miguel",
+      "en": "San Miguel",
+      "slug": "san-miguel-pa120106"
+    },
+    "code": {
+      "id": "PA120106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1201",
+      "level": 2,
+      "name": {
+        "local": "Balboa",
+        "en": "Balboa",
+        "slug": "balboa-pa1201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA12",
+        "level": 1,
+        "name": {
+          "local": "Panamá",
+          "en": "Panama",
+          "slug": "panama-pa12"
+        }
+      },
+      {
+        "id": "PA1201",
+        "level": 2,
+        "name": {
+          "local": "Balboa",
+          "en": "Balboa",
+          "slug": "balboa-pa1201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.413",
+      "lon": "-78.915"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

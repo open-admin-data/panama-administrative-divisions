@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA070301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Capurí",
+      "en": "Capuri",
+      "slug": "capuri-pa070301"
+    },
+    "code": {
+      "id": "PA070301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.707",
+      "lon": "-80.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Calabacito",
+      "en": "El Calabacito",
+      "slug": "el-calabacito-pa070302"
+    },
+    "code": {
+      "id": "PA070302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.685",
+      "lon": "-80.601"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Cedro",
+      "en": "El Cedro",
+      "slug": "el-cedro-pa070303"
+    },
+    "code": {
+      "id": "PA070303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.662",
+      "lon": "-80.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Arena",
+      "en": "La Arena",
+      "slug": "la-arena-pa070304"
+    },
+    "code": {
+      "id": "PA070304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.734",
+      "lon": "-80.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Pitalosa",
+      "en": "La Pitalosa",
+      "slug": "la-pitalosa-pa070305"
+    },
+    "code": {
+      "id": "PA070305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.583",
+      "lon": "-80.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Cerritos",
+      "en": "Los Cerritos",
+      "slug": "los-cerritos-pa070306"
+    },
+    "code": {
+      "id": "PA070306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.778",
+      "lon": "-80.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070307",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Cerros de Paja",
+      "en": "Los Cerros de Paja",
+      "slug": "los-cerros-de-paja-pa070307"
+    },
+    "code": {
+      "id": "PA070307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.688",
+      "lon": "-80.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA070308",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Pozos",
+      "en": "Los Pozos",
+      "slug": "los-pozos-pa070308"
+    },
+    "code": {
+      "id": "PA070308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0703",
+      "level": 2,
+      "name": {
+        "local": "Los Pozos",
+        "en": "Los Pozos",
+        "slug": "los-pozos-pa0703"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA07",
+        "level": 1,
+        "name": {
+          "local": "Herrera",
+          "en": "Herrera",
+          "slug": "herrera-pa07"
+        }
+      },
+      {
+        "id": "PA0703",
+        "level": 2,
+        "name": {
+          "local": "Los Pozos",
+          "en": "Los Pozos",
+          "slug": "los-pozos-pa0703"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.765",
+      "lon": "-80.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

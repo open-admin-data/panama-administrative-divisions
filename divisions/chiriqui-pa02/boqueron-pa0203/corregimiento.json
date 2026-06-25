@@ -1,0 +1,434 @@
+[
+  {
+    "id": "PA020301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bágala",
+      "en": "Bagala",
+      "slug": "bagala-pa020301"
+    },
+    "code": {
+      "id": "PA020301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.503",
+      "lon": "-82.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Boquerón",
+      "en": "Boqueron",
+      "slug": "boqueron-pa020302"
+    },
+    "code": {
+      "id": "PA020302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.536",
+      "lon": "-82.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cordillera",
+      "en": "Cordillera",
+      "slug": "cordillera-pa020303"
+    },
+    "code": {
+      "id": "PA020303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.726",
+      "lon": "-82.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guabal",
+      "en": "Guabal",
+      "slug": "guabal-pa020304"
+    },
+    "code": {
+      "id": "PA020304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.622",
+      "lon": "-82.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guayabal",
+      "en": "Guayabal",
+      "slug": "guayabal-pa020305"
+    },
+    "code": {
+      "id": "PA020305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.663",
+      "lon": "-82.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Paraíso",
+      "en": "Paraiso",
+      "slug": "paraiso-pa020306"
+    },
+    "code": {
+      "id": "PA020306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.693",
+      "lon": "-82.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020307",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pedregal",
+      "en": "Pedregal",
+      "slug": "pedregal-pa020307"
+    },
+    "code": {
+      "id": "PA020307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.494",
+      "lon": "-82.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020308",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Tijeras",
+      "en": "Tijeras",
+      "slug": "tijeras-pa020308"
+    },
+    "code": {
+      "id": "PA020308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0203",
+      "level": 2,
+      "name": {
+        "local": "Boquerón",
+        "en": "Boqueron",
+        "slug": "boqueron-pa0203"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0203",
+        "level": 2,
+        "name": {
+          "local": "Boquerón",
+          "en": "Boqueron",
+          "slug": "boqueron-pa0203"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.47",
+      "lon": "-82.57"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

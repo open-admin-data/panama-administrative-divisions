@@ -1,0 +1,34 @@
+{
+  "id": "PA03",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Coclé",
+    "en": "Cocle",
+    "slug": "cocle-pa03"
+  },
+  "code": {
+    "id": "PA03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 6,
+    "corregimiento": 42
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.576",
+    "lon": "-80.432"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/cocle-pa03/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

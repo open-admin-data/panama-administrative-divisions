@@ -1,0 +1,488 @@
+[
+  {
+    "id": "PA050201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Boca de Cupé",
+      "en": "Boca de Cupe",
+      "slug": "boca-de-cupe-pa050201"
+    },
+    "code": {
+      "id": "PA050201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.806",
+      "lon": "-77.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Real de Santa María",
+      "en": "El Real de Santa Maria",
+      "slug": "el-real-de-santa-maria-pa050202"
+    },
+    "code": {
+      "id": "PA050202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.062",
+      "lon": "-77.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Kuna de Wargandí",
+      "en": "Kuna de Wargandi",
+      "slug": "kuna-de-wargandi-pa050203"
+    },
+    "code": {
+      "id": "PA050203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.913",
+      "lon": "-77.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Metetí",
+      "en": "Meteti",
+      "slug": "meteti-pa050204"
+    },
+    "code": {
+      "id": "PA050204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.596",
+      "lon": "-77.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Paya",
+      "en": "Paya",
+      "slug": "paya-pa050206"
+    },
+    "code": {
+      "id": "PA050206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.807",
+      "lon": "-77.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Pinogana",
+      "en": "Pinogana",
+      "slug": "pinogana-pa050207"
+    },
+    "code": {
+      "id": "PA050207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.105",
+      "lon": "-77.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Púcuro",
+      "en": "Pucuro",
+      "slug": "pucuro-pa050205"
+    },
+    "code": {
+      "id": "PA050205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.005",
+      "lon": "-77.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Yape",
+      "en": "Yape",
+      "slug": "yape-pa050208"
+    },
+    "code": {
+      "id": "PA050208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.074",
+      "lon": "-77.342"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA050209",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Yaviza",
+      "en": "Yaviza",
+      "slug": "yaviza-pa050209"
+    },
+    "code": {
+      "id": "PA050209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0502",
+      "level": 2,
+      "name": {
+        "local": "Pinogana",
+        "en": "Pinogana",
+        "slug": "pinogana-pa0502"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA05",
+        "level": 1,
+        "name": {
+          "local": "Darién",
+          "en": "Darien",
+          "slug": "darien-pa05"
+        }
+      },
+      {
+        "id": "PA0502",
+        "level": 2,
+        "name": {
+          "local": "Pinogana",
+          "en": "Pinogana",
+          "slug": "pinogana-pa0502"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.217",
+      "lon": "-77.746"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,326 @@
+[
+  {
+    "id": "PA130301",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cañazas",
+      "en": "Canazas",
+      "slug": "canazas-pa130301"
+    },
+    "code": {
+      "id": "PA130301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1303",
+      "level": 2,
+      "name": {
+        "local": "Cañazas",
+        "en": "Canazas",
+        "slug": "canazas-pa1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1303",
+        "level": 2,
+        "name": {
+          "local": "Cañazas",
+          "en": "Canazas",
+          "slug": "canazas-pa1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.329",
+      "lon": "-81.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130302",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cerro de Plata",
+      "en": "Cerro de Plata",
+      "slug": "cerro-de-plata-pa130302"
+    },
+    "code": {
+      "id": "PA130302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1303",
+      "level": 2,
+      "name": {
+        "local": "Cañazas",
+        "en": "Canazas",
+        "slug": "canazas-pa1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1303",
+        "level": 2,
+        "name": {
+          "local": "Cañazas",
+          "en": "Canazas",
+          "slug": "canazas-pa1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.303",
+      "lon": "-81.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130303",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Picador",
+      "en": "El Picador",
+      "slug": "el-picador-pa130303"
+    },
+    "code": {
+      "id": "PA130303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1303",
+      "level": 2,
+      "name": {
+        "local": "Cañazas",
+        "en": "Canazas",
+        "slug": "canazas-pa1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1303",
+        "level": 2,
+        "name": {
+          "local": "Cañazas",
+          "en": "Canazas",
+          "slug": "canazas-pa1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.443",
+      "lon": "-81.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130304",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Los Valles",
+      "en": "Los Valles",
+      "slug": "los-valles-pa130304"
+    },
+    "code": {
+      "id": "PA130304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1303",
+      "level": 2,
+      "name": {
+        "local": "Cañazas",
+        "en": "Canazas",
+        "slug": "canazas-pa1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1303",
+        "level": 2,
+        "name": {
+          "local": "Cañazas",
+          "en": "Canazas",
+          "slug": "canazas-pa1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.448",
+      "lon": "-81.201"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130305",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San José",
+      "en": "San Jose",
+      "slug": "san-jose-pa130305"
+    },
+    "code": {
+      "id": "PA130305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1303",
+      "level": 2,
+      "name": {
+        "local": "Cañazas",
+        "en": "Canazas",
+        "slug": "canazas-pa1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1303",
+        "level": 2,
+        "name": {
+          "local": "Cañazas",
+          "en": "Canazas",
+          "slug": "canazas-pa1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.391",
+      "lon": "-81.438"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA130306",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "San Marcelo",
+      "en": "San Marcelo",
+      "slug": "san-marcelo-pa130306"
+    },
+    "code": {
+      "id": "PA130306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1303",
+      "level": 2,
+      "name": {
+        "local": "Cañazas",
+        "en": "Canazas",
+        "slug": "canazas-pa1303"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1303",
+        "level": 2,
+        "name": {
+          "local": "Cañazas",
+          "en": "Canazas",
+          "slug": "canazas-pa1303"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.349",
+      "lon": "-81.13"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "id": "PA0101",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bocas del Toro",
+    "en": "Bocas del Toro",
+    "slug": "bocas-del-toro-pa0101"
+  },
+  "code": {
+    "id": "PA0101",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA01",
+    "level": 1,
+    "name": {
+      "local": "Bocas del Toro",
+      "en": "Bocas del Toro",
+      "slug": "bocas-del-toro-pa01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA01",
+      "level": 1,
+      "name": {
+        "local": "Bocas del Toro",
+        "en": "Bocas del Toro",
+        "slug": "bocas-del-toro-pa01"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 5
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.128",
+    "lon": "-82.37"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,207 @@
+# Cocle — Panama Administrative Divisions
+
+> 6 districts, 42 corregimientos
+> Code: PA03
+> Coordinates: 8.576, -80.432
+> Last updated: 2026-06-25. License: CC-BY-4.0.
+
+## Districts
+
+### Aguadulce
+
+Code: PA0301, Coordinates: 8.206, -80.588
+Corregimientos: 5
+
+#### Aguadulce
+
+Code: PA030101, Coordinates: 8.225, -80.562
+
+#### Barrios Unidos
+
+Code: PA030102, Coordinates: 8.197, -80.517
+
+#### El Cristo
+
+Code: PA030103, Coordinates: 8.258, -80.627
+
+#### El Roble
+
+Code: PA030104, Coordinates: 8.181, -80.649
+
+#### Pocrí (Pocri)
+
+Code: PA030105, Coordinates: 8.252, -80.555
+
+### Antón (Anton)
+
+Code: PA0302, Coordinates: 8.464, -80.199
+Corregimientos: 10
+
+#### Antón (Anton)
+
+Code: PA030201, Coordinates: 8.399, -80.266
+
+#### Caballero
+
+Code: PA030202, Coordinates: 8.516, -80.21
+
+#### Cabuya
+
+Code: PA030203, Coordinates: 8.522, -80.135
+
+#### El Chirú (El Chiru)
+
+Code: PA030204, Coordinates: 8.375, -80.203
+
+#### El Retiro
+
+Code: PA030205, Coordinates: 8.441, -80.179
+
+#### El Valle
+
+Code: PA030206, Coordinates: 8.6, -80.127
+
+#### Juan Diaz
+
+Code: PA030207, Coordinates: 8.398, -80.299
+
+#### Río Hato (Rio Hato)
+
+Code: PA030208, Coordinates: 8.43, -80.106
+
+#### San Juan de Dios
+
+Code: PA030209, Coordinates: 8.545, -80.219
+
+#### Santa Rita
+
+Code: PA030210, Coordinates: 8.485, -80.199
+
+### La Pintada
+
+Code: PA0303, Coordinates: 8.724, -80.57
+Corregimientos: 6
+
+#### El Harino
+
+Code: PA030301, Coordinates: 8.688, -80.622
+
+#### El Potrero
+
+Code: PA030302, Coordinates: 8.555, -80.517
+
+#### La Pintada
+
+Code: PA030303, Coordinates: 8.571, -80.447
+
+#### Las Lomas
+
+Code: PA030304, Coordinates: 8.62, -80.645
+
+#### Llano Grande
+
+Code: PA030305, Coordinates: 8.781, -80.49
+
+#### Piedras Gordas
+
+Code: PA030306, Coordinates: 8.695, -80.524
+
+### Natá (Nata)
+
+Code: PA0304, Coordinates: 8.412, -80.541
+Corregimientos: 6
+
+#### Capellania
+
+Code: PA030401, Coordinates: 8.323, -80.6
+
+#### El Caño (El Cano)
+
+Code: PA030402, Coordinates: 8.449, -80.539
+
+#### Guzmán (Guzman)
+
+Code: PA030403, Coordinates: 8.551, -80.581
+
+#### Las Huacas
+
+Code: PA030404, Coordinates: 8.466, -80.742
+
+#### Natá (Nata)
+
+Code: PA030405, Coordinates: 8.31, -80.45
+
+#### Toza
+
+Code: PA030406, Coordinates: 8.368, -80.652
+
+### Olá (Ola)
+
+Code: PA0305, Coordinates: 8.502, -80.658
+Corregimientos: 5
+
+#### El Copé (El Cope)
+
+Code: PA030501, Coordinates: 8.478, -80.694
+
+#### El Palmar
+
+Code: PA030502, Coordinates: 8.569, -80.7
+
+#### El Picacho
+
+Code: PA030503, Coordinates: 8.392, -80.637
+
+#### La Pava
+
+Code: PA030504, Coordinates: 8.475, -80.603
+
+#### Olá (Ola)
+
+Code: PA030505, Coordinates: 8.471, -80.644
+
+### Penonomé (Penonome)
+
+Code: PA0306, Coordinates: 8.684, -80.249
+Corregimientos: 10
+
+#### Cañaveral (Canaveral)
+
+Code: PA030601, Coordinates: 8.514, -80.404
+
+#### Chiguirí Arriba (Chiguiri Arriba)
+
+Code: PA030602, Coordinates: 8.694, -80.174
+
+#### Coclé (Cocle)
+
+Code: PA030603, Coordinates: 8.404, -80.423
+
+#### El Coco
+
+Code: PA030604, Coordinates: 8.417, -80.35
+
+#### Pajonal
+
+Code: PA030605, Coordinates: 8.589, -80.25
+
+#### Penonomé (Penonome)
+
+Code: PA030606, Coordinates: 8.526, -80.345
+
+#### Río Grande (Rio Grande)
+
+Code: PA030607, Coordinates: 8.437, -80.481
+
+#### Río Indio (Rio Indio)
+
+Code: PA030608, Coordinates: 8.924, -80.233
+
+#### Toabré (Toabre)
+
+Code: PA030609, Coordinates: 8.735, -80.292
+
+#### Tulu
+
+Code: PA030610, Coordinates: 8.714, -80.403
+

@@ -1,0 +1,566 @@
+[
+  {
+    "id": "PA1301",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Atalaya",
+      "en": "Atalaya",
+      "slug": "atalaya-pa1301"
+    },
+    "code": {
+      "id": "PA1301",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.025",
+      "lon": "-80.885"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1302",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Calobre",
+      "en": "Calobre",
+      "slug": "calobre-pa1302"
+    },
+    "code": {
+      "id": "PA1302",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.381",
+      "lon": "-80.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1303",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Cañazas",
+      "en": "Canazas",
+      "slug": "canazas-pa1303"
+    },
+    "code": {
+      "id": "PA1303",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.399",
+      "lon": "-81.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1304",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "La Mesa",
+      "en": "La Mesa",
+      "slug": "la-mesa-pa1304"
+    },
+    "code": {
+      "id": "PA1304",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.172",
+      "lon": "-81.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1305",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Las Palmas",
+      "en": "Las Palmas",
+      "slug": "las-palmas-pa1305"
+    },
+    "code": {
+      "id": "PA1305",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.119",
+      "lon": "-81.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1306",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Mariato",
+      "en": "Mariato",
+      "slug": "mariato-pa1306"
+    },
+    "code": {
+      "id": "PA1306",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 4
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.482",
+      "lon": "-80.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1307",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Montijo",
+      "en": "Montijo",
+      "slug": "montijo-pa1307"
+    },
+    "code": {
+      "id": "PA1307",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.483",
+      "lon": "-81.797"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1308",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Río de Jesús",
+      "en": "Rio de Jesus",
+      "slug": "rio-de-jesus-pa1308"
+    },
+    "code": {
+      "id": "PA1308",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.969",
+      "lon": "-81.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1309",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Francisco",
+      "en": "San Francisco",
+      "slug": "san-francisco-pa1309"
+    },
+    "code": {
+      "id": "PA1309",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.301",
+      "lon": "-80.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1310",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santa Fe",
+      "en": "Santa Fe",
+      "slug": "santa-fe-pa1310"
+    },
+    "code": {
+      "id": "PA1310",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.648",
+      "lon": "-80.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1311",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Santiago",
+      "en": "Santiago",
+      "slug": "santiago-pa1311"
+    },
+    "code": {
+      "id": "PA1311",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.004",
+      "lon": "-80.972"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA1312",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Soná",
+      "en": "Sona",
+      "slug": "sona-pa1312"
+    },
+    "code": {
+      "id": "PA1312",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA13",
+      "level": 1,
+      "name": {
+        "local": "Veraguas",
+        "en": "Veraguas",
+        "slug": "veraguas-pa13"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.888",
+      "lon": "-81.345"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

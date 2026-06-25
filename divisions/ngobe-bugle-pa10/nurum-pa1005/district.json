@@ -1,0 +1,47 @@
+{
+  "id": "PA1005",
+  "level": 2,
+  "level_name": {
+    "local": "Distrito",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ñürüm",
+    "en": "Nurum",
+    "slug": "nurum-pa1005"
+  },
+  "code": {
+    "id": "PA1005",
+    "iso": null
+  },
+  "parent": {
+    "id": "PA10",
+    "level": 1,
+    "name": {
+      "local": "Ngöbe Buglé",
+      "en": "Ngobe Bugle",
+      "slug": "ngobe-bugle-pa10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "PA10",
+      "level": 1,
+      "name": {
+        "local": "Ngöbe Buglé",
+        "en": "Ngobe Bugle",
+        "slug": "ngobe-bugle-pa10"
+      }
+    }
+  ],
+  "children_count": {
+    "corregimiento": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.521",
+    "lon": "-81.439"
+  },
+  "metadata": {},
+  "source": {}
+}

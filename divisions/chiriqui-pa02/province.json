@@ -1,0 +1,34 @@
+{
+  "id": "PA02",
+  "level": 1,
+  "level_name": {
+    "local": "Provincia",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Chiriquí",
+    "en": "Chiriqui",
+    "slug": "chiriqui-pa02"
+  },
+  "code": {
+    "id": "PA02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 13,
+    "corregimiento": 91
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "8.459",
+    "lon": "-82.515"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/pa/provinces/chiriqui-pa02/",
+    "api": "https://openadmindata.org/api/pa/"
+  }
+}

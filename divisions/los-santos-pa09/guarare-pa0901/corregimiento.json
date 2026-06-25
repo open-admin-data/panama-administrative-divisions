@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PA090101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Espinal",
+      "en": "El Espinal",
+      "slug": "el-espinal-pa090101"
+    },
+    "code": {
+      "id": "PA090101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.845",
+      "lon": "-80.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Hato",
+      "en": "El Hato",
+      "slug": "el-hato-pa090102"
+    },
+    "code": {
+      "id": "PA090102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.767",
+      "lon": "-80.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Macano",
+      "en": "El Macano",
+      "slug": "el-macano-pa090103"
+    },
+    "code": {
+      "id": "PA090103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.673",
+      "lon": "-80.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guararé",
+      "en": "Guarare",
+      "slug": "guarare-pa090105"
+    },
+    "code": {
+      "id": "PA090105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.815",
+      "lon": "-80.276"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guararé Arriba",
+      "en": "Guarare Arriba",
+      "slug": "guarare-arriba-pa090104"
+    },
+    "code": {
+      "id": "PA090104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.79",
+      "lon": "-80.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Enea",
+      "en": "La Enea",
+      "slug": "la-enea-pa090106"
+    },
+    "code": {
+      "id": "PA090106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.841",
+      "lon": "-80.27"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090107",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Pasera",
+      "en": "La Pasera",
+      "slug": "la-pasera-pa090107"
+    },
+    "code": {
+      "id": "PA090107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.804",
+      "lon": "-80.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090108",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Las Trancas",
+      "en": "Las Trancas",
+      "slug": "las-trancas-pa090108"
+    },
+    "code": {
+      "id": "PA090108",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.722",
+      "lon": "-80.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090109",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Llano Abajo",
+      "en": "Llano Abajo",
+      "slug": "llano-abajo-pa090109"
+    },
+    "code": {
+      "id": "PA090109",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.755",
+      "lon": "-80.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA090110",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Perales",
+      "en": "Perales",
+      "slug": "perales-pa090110"
+    },
+    "code": {
+      "id": "PA090110",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0901",
+      "level": 2,
+      "name": {
+        "local": "Guararé",
+        "en": "Guarare",
+        "slug": "guarare-pa0901"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA09",
+        "level": 1,
+        "name": {
+          "local": "Los Santos",
+          "en": "Los Santos",
+          "slug": "los-santos-pa09"
+        }
+      },
+      {
+        "id": "PA0901",
+        "level": 2,
+        "name": {
+          "local": "Guararé",
+          "en": "Guarare",
+          "slug": "guarare-pa0901"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.771",
+      "lon": "-80.329"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

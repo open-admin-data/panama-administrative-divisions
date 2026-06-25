@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PA020101",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Alanje",
+      "en": "Alanje",
+      "slug": "alanje-pa020101"
+    },
+    "code": {
+      "id": "PA020101",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0201",
+      "level": 2,
+      "name": {
+        "local": "Alanje",
+        "en": "Alanje",
+        "slug": "alanje-pa0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0201",
+        "level": 2,
+        "name": {
+          "local": "Alanje",
+          "en": "Alanje",
+          "slug": "alanje-pa0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.387",
+      "lon": "-82.551"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020102",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Divalá",
+      "en": "Divala",
+      "slug": "divala-pa020102"
+    },
+    "code": {
+      "id": "PA020102",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0201",
+      "level": 2,
+      "name": {
+        "local": "Alanje",
+        "en": "Alanje",
+        "slug": "alanje-pa0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0201",
+        "level": 2,
+        "name": {
+          "local": "Alanje",
+          "en": "Alanje",
+          "slug": "alanje-pa0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.395",
+      "lon": "-82.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020103",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Tejar",
+      "en": "El Tejar",
+      "slug": "el-tejar-pa020103"
+    },
+    "code": {
+      "id": "PA020103",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0201",
+      "level": 2,
+      "name": {
+        "local": "Alanje",
+        "en": "Alanje",
+        "slug": "alanje-pa0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0201",
+        "level": 2,
+        "name": {
+          "local": "Alanje",
+          "en": "Alanje",
+          "slug": "alanje-pa0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.431",
+      "lon": "-82.562"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020104",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guarumal",
+      "en": "Guarumal",
+      "slug": "guarumal-pa020104"
+    },
+    "code": {
+      "id": "PA020104",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0201",
+      "level": 2,
+      "name": {
+        "local": "Alanje",
+        "en": "Alanje",
+        "slug": "alanje-pa0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0201",
+        "level": 2,
+        "name": {
+          "local": "Alanje",
+          "en": "Alanje",
+          "slug": "alanje-pa0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.331",
+      "lon": "-82.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020105",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Palo Grande",
+      "en": "Palo Grande",
+      "slug": "palo-grande-pa020105"
+    },
+    "code": {
+      "id": "PA020105",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0201",
+      "level": 2,
+      "name": {
+        "local": "Alanje",
+        "en": "Alanje",
+        "slug": "alanje-pa0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0201",
+        "level": 2,
+        "name": {
+          "local": "Alanje",
+          "en": "Alanje",
+          "slug": "alanje-pa0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.35",
+      "lon": "-82.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020106",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Querévalo",
+      "en": "Querevalo",
+      "slug": "querevalo-pa020106"
+    },
+    "code": {
+      "id": "PA020106",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0201",
+      "level": 2,
+      "name": {
+        "local": "Alanje",
+        "en": "Alanje",
+        "slug": "alanje-pa0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0201",
+        "level": 2,
+        "name": {
+          "local": "Alanje",
+          "en": "Alanje",
+          "slug": "alanje-pa0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.347",
+      "lon": "-82.506"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA020107",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Santo Tomás",
+      "en": "Santo Tomas",
+      "slug": "santo-tomas-pa020107"
+    },
+    "code": {
+      "id": "PA020107",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA0201",
+      "level": 2,
+      "name": {
+        "local": "Alanje",
+        "en": "Alanje",
+        "slug": "alanje-pa0201"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      },
+      {
+        "id": "PA0201",
+        "level": 2,
+        "name": {
+          "local": "Alanje",
+          "en": "Alanje",
+          "slug": "alanje-pa0201"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.391",
+      "lon": "-82.638"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

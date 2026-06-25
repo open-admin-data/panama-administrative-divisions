@@ -1,0 +1,613 @@
+[
+  {
+    "id": "PA0201",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Alanje",
+      "en": "Alanje",
+      "slug": "alanje-pa0201"
+    },
+    "code": {
+      "id": "PA0201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.366",
+      "lon": "-82.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0202",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Barú",
+      "en": "Baru",
+      "slug": "baru-pa0202"
+    },
+    "code": {
+      "id": "PA0202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.304",
+      "lon": "-82.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0203",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Boquerón",
+      "en": "Boqueron",
+      "slug": "boqueron-pa0203"
+    },
+    "code": {
+      "id": "PA0203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 8
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.619",
+      "lon": "-82.571"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0204",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Boquete",
+      "en": "Boquete",
+      "slug": "boquete-pa0204"
+    },
+    "code": {
+      "id": "PA0204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.742",
+      "lon": "-82.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0205",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bugaba",
+      "en": "Bugaba",
+      "slug": "bugaba-pa0205"
+    },
+    "code": {
+      "id": "PA0205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.674",
+      "lon": "-82.669"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0206",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "David",
+      "en": "David",
+      "slug": "david-pa0206"
+    },
+    "code": {
+      "id": "PA0206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.521",
+      "lon": "-82.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0207",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Dolega",
+      "en": "Dolega",
+      "slug": "dolega-pa0207"
+    },
+    "code": {
+      "id": "PA0207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 7
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.616",
+      "lon": "-82.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0208",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gualaca",
+      "en": "Gualaca",
+      "slug": "gualaca-pa0208"
+    },
+    "code": {
+      "id": "PA0208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.6",
+      "lon": "-82.239"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0209",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Remedios",
+      "en": "Remedios",
+      "slug": "remedios-pa0209"
+    },
+    "code": {
+      "id": "PA0209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.221",
+      "lon": "-81.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0210",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Renacimiento",
+      "en": "Renacimiento",
+      "slug": "renacimiento-pa0210"
+    },
+    "code": {
+      "id": "PA0210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 6
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.737",
+      "lon": "-82.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0211",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Félix",
+      "en": "San Felix",
+      "slug": "san-felix-pa0211"
+    },
+    "code": {
+      "id": "PA0211",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.247",
+      "lon": "-81.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0212",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "San Lorenzo",
+      "en": "San Lorenzo",
+      "slug": "san-lorenzo-pa0212"
+    },
+    "code": {
+      "id": "PA0212",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.322",
+      "lon": "-82.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA0213",
+    "level": 2,
+    "level_name": {
+      "local": "Distrito",
+      "en": "District"
+    },
+    "name": {
+      "local": "Tolé",
+      "en": "Tole",
+      "slug": "tole-pa0213"
+    },
+    "code": {
+      "id": "PA0213",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA02",
+      "level": 1,
+      "name": {
+        "local": "Chiriquí",
+        "en": "Chiriqui",
+        "slug": "chiriqui-pa02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA02",
+        "level": 1,
+        "name": {
+          "local": "Chiriquí",
+          "en": "Chiriqui",
+          "slug": "chiriqui-pa02"
+        }
+      }
+    ],
+    "children_count": {
+      "corregimiento": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.19",
+      "lon": "-81.665"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

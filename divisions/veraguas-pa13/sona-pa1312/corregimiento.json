@@ -1,0 +1,542 @@
+[
+  {
+    "id": "PA131201",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Bahía Honda",
+      "en": "Bahia Honda",
+      "slug": "bahia-honda-pa131201"
+    },
+    "code": {
+      "id": "PA131201",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.755",
+      "lon": "-81.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131202",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Calidonia",
+      "en": "Calidonia",
+      "slug": "calidonia-pa131202"
+    },
+    "code": {
+      "id": "PA131202",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.917",
+      "lon": "-81.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131203",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Cativé",
+      "en": "Cative",
+      "slug": "cative-pa131203"
+    },
+    "code": {
+      "id": "PA131203",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.85",
+      "lon": "-81.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131204",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "El Marañón",
+      "en": "El Maranon",
+      "slug": "el-maranon-pa131204"
+    },
+    "code": {
+      "id": "PA131204",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.041",
+      "lon": "-81.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131205",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Guarumal",
+      "en": "Guarumal",
+      "slug": "guarumal-pa131205"
+    },
+    "code": {
+      "id": "PA131205",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.804",
+      "lon": "-81.28"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131206",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "La Soledad",
+      "en": "La Soledad",
+      "slug": "la-soledad-pa131206"
+    },
+    "code": {
+      "id": "PA131206",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.904",
+      "lon": "-81.262"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131207",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Quebrada de Oro",
+      "en": "Quebrada de Oro",
+      "slug": "quebrada-de-oro-pa131207"
+    },
+    "code": {
+      "id": "PA131207",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.045",
+      "lon": "-81.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131208",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Río Grande",
+      "en": "Rio Grande",
+      "slug": "rio-grande-pa131208"
+    },
+    "code": {
+      "id": "PA131208",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.687",
+      "lon": "-81.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131209",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Rodeo Viejo",
+      "en": "Rodeo Viejo",
+      "slug": "rodeo-viejo-pa131209"
+    },
+    "code": {
+      "id": "PA131209",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "8.1",
+      "lon": "-81.309"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "PA131210",
+    "level": 3,
+    "level_name": {
+      "local": "Corregimiento",
+      "en": "Corregimiento"
+    },
+    "name": {
+      "local": "Soná",
+      "en": "Sona",
+      "slug": "sona-pa131210"
+    },
+    "code": {
+      "id": "PA131210",
+      "iso": null
+    },
+    "parent": {
+      "id": "PA1312",
+      "level": 2,
+      "name": {
+        "local": "Soná",
+        "en": "Sona",
+        "slug": "sona-pa1312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "PA13",
+        "level": 1,
+        "name": {
+          "local": "Veraguas",
+          "en": "Veraguas",
+          "slug": "veraguas-pa13"
+        }
+      },
+      {
+        "id": "PA1312",
+        "level": 2,
+        "name": {
+          "local": "Soná",
+          "en": "Sona",
+          "slug": "sona-pa1312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "7.984",
+      "lon": "-81.306"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
